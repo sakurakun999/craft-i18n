@@ -10,157 +10,373 @@
 # Clean room: every entry was written from the plain meaning of the English text in ordinary
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
+
 	  Fixed date (empty = update automatically):	  固定日 (空欄 = 自動更新):
 	  Footer text:	  フッターテキスト:
+	  Format:	  形式:
 	  Present  	  発表  
 	 (not checked)	 (未確認)
+	 (notes)	 (ノート)
 	 — Edited	 — 編集済み
+	(missing)	(見つかりません)
 	(no spelling suggestions)	(スペル候補なし)
 	+ Add	+ 追加
 	+ New Comment	+ 新規コメント
+	+ New Slide	+ 新しいスライド
 	+ Row	+ 行
 	+ Series	+ 系列
+	1 picture	画像 1 枚
+	1 picture with title	タイトルと画像 1 枚
+	1 slide per page	1 ページに 1 枚
+	1.5 lines	1.5 行
+	100% Stacked Bar	100% 積み上げ横棒
+	100% Stacked Column	100% 積み上げ縦棒
+	2 pictures	画像 2 枚
+	2 pictures with title	タイトルと画像 2 枚
+	2 slides per page	1 ページに 2 枚
+	3 slides per page	1 ページに 3 枚
 	3-D	3D
-	3-D Format	3D書式
-	3-D Rotation	3D回転
-	About DeckCraft	DeckCraftについて
+	3-D Format	3D 書式
+	3-D Rotation	3D 回転
+	4 Point Star	星: 4
+	4 pictures	画像 4 枚
+	4 pictures with title	タイトルと画像 4 枚
+	4 slides per page	1 ページに 4 枚
+	5 Point Star	星: 5
+	6 Point Star	星: 6
+	6 slides per page	1 ページに 6 枚
+	8 Point Star	星: 8
+	9 slides per page	1 ページに 9 枚
+	A fixed copy that keeps its layout on any device	どのデバイスでもレイアウトを保つ固定コピー
+	A photo album holds at most 48 pictures or text boxes	フォトアルバムに追加できる画像とテキストボックスは合計 48 個までです
+	ALL pictures black and white	すべての画像を白黒にする
+	About DeckCraft	DeckCraft について
+	Accent 1	アクセント 1
+	Accent 2	アクセント 2
+	Accent 3	アクセント 3
+	Accent 4	アクセント 4
+	Accent 5	アクセント 5
+	Accent 6	アクセント 6
 	Accept	承認
+	Accept All ({n})	すべて承諾 ({n})
 	Accept Revision	変更を承認
 	Accept\nAll	すべて\n承認
-	Accessibility Checker	アクセシビリティ・チェッカー
+	Accessibility Checker	アクセシビリティチェッカー
 	Account	アカウント
+	Across	横方向
 	Action	アクション
+	Action Button: {kind}	アクションボタン: {kind}
 	Action Buttons	アクションボタン
 	Action Settings	アクション設定
 	Action Settings…	アクション設定…
-	Add a title with a picture or some text to get layout ideas.	タイトルと画像またはテキストを追加すると、レイアウトのアイデアが表示されます。
+	Action on click	クリック時の動作
+	Action on mouse over	マウスオーバー時の動作
 	Add Animation	アニメーションを追加
+	Add Assistant	アシスタントを追加
+	Add Horizontal Guide	水平ガイドを追加
 	Add Pictures…	画像を追加…
 	Add Point	ポイントを追加
 	Add Section	セクションを追加
 	Add Shape	図形を追加
+	Add Shape Above	上に図形を追加
+	Add Shape After	後に図形を追加
+	Add Shape Before	前に図形を追加
+	Add Shape Below	下に図形を追加
+	Add Vertical Guide	垂直ガイドを追加
+	Add a category	カテゴリを追加
+	Add a picture or a text box first	先に画像またはテキストボックスを追加してください
+	Add a tag	タグを追加
+	Add a title	タイトルを追加
+	Add a title with a picture or some text to get layout ideas.	タイトルと画像またはテキストを追加すると、レイアウトのアイデアが表示されます。
+	Add an author	作成者を追加
+	Add comments	コメントを追加
+	Add to Quick Access Toolbar	クイックアクセスツールバーに追加
 	Add\nAnimation	アニメーションを\n追加
 	Address:	アドレス:
 	Adjust Shape	図形の調整
 	After	後
+	After Previous	直前の動作の後
+	After text	テキストの後
 	After:	後:
+	Airplane	紙飛行機
 	Album theme	アルバムテーマ
+	Align Bottom	下揃え
 	Align Cell Text	セル内のテキストを整列
+	Align Center	左右中央揃え
+	Align Middle	上下中央揃え
+	Align Selected Objects	選択したオブジェクトを整列
+	Align Top	上揃え
+	Align text to the bottom of the cell	セルの下端にテキストを揃える
+	Align text to the center of the cell	セルの中央にテキストを揃える
+	Align text to the top of the cell	セルの上端にテキストを揃える
+	Align to Slide	スライドに揃える
+	All Borders	すべての罫線
 	All caps	すべて大文字
-	ALL pictures black and white	すべての画像を白黒にする
+	All slides	すべてのスライド
+	All slides on	すべてのスライドでオン
 	Alt Text	代替テキスト
 	Alt text	代替テキスト
-	An open-source, clean-room project. Not affiliated with Microsoft.	オープンソースのクリーンルーム・プロジェクトです。Microsoftとは関係ありません。
-	Animation Painter (double-click to keep it on)	アニメーションペインター（ダブルクリックで固定）
+	Alt\nText	代替\nテキスト
+	An open-source, clean-room project. Not affiliated with Microsoft.	オープンソースのクリーンルームプロジェクトです。Microsoft とは関係ありません。
+	Animated GIF (.gif)	アニメーション GIF (.gif)
+	Animation Painter	アニメーションのコピー
+	Animation Painter (double-click to keep it on)	アニメーションペインター (ダブルクリックで固定)
+	Animation Pane	アニメーションウィンドウ
 	Animation Styles	アニメーションスタイル
+	Animation\nPainter	アニメーション\nコピー
 	Animation\nPane	アニメーション\nパネル
 	Animations	アニメーション
+	Appear	出現
 	Applies to this presentation's theme colours.	このプレゼンテーションのテーマの色に適用されます。
 	Apply Animation	アニメーションを適用
-	Apply Design Idea	デザイン アイデアを適用
+	Apply Design Idea	デザインアイデアを適用
+	Apply To All	すべてに適用
 	Apply only to this picture	この画像にのみ適用
 	Apply to All	すべてに適用
-	Apply To All	すべてに適用
 	Apply\nTo All	すべてに\n適用
+	Arcs	円弧
+	Arrow at end	終点に矢印
+	Arrow at start	始点に矢印
+	Arrows at both ends	両端に矢印
+	Art deco	アールデコ
 	Artistic Effects	アート効果
 	Artistic\nEffects	アート\n効果
+	As One Object	1 つのオブジェクトとして
 	As:	形式:
-	Audio from File…	ファイルからオーディオ…
+	At	位置
+	Audio from File…	ファイルからオーディオを挿入…
 	AutoCorrect	オートコレクト
-	AutoCorrect as you type	入力中にオートコレクト
 	AutoCorrect Options…	オートコレクトのオプション…
+	AutoCorrect as you type	入力中にオートコレクト
 	Autofit	オートフィット
 	Automatic bulleted and numbered lists	箇条書きと番号付きリストの自動作成
 	Available formats:	利用可能な形式:
 	Back	戻る
 	Back (Esc)	戻る (Esc)
+	Back 0.25 seconds	0.25 秒戻る
+	Back or Previous	戻る / 前へ
 	Background\nStyles	背景\nスタイル
+	Balanced	バランス
 	Banded Columns	縞模様の列
 	Banded Rows	縞模様の行
+	Basic Cycle	基本循環
+	Basic List	基本リスト
+	Basic Process	基本プロセス
+	Bean	ビーン
+	Before text	テキストの前
+	Begin arrow	始点の矢印
+	Begin size	始点のサイズ
+	Beginning	先頭
+	Bevel	ベベル
+	Black Pen	黒ペン
+	Black on	黒画面オン
 	Blank Presentation	空白のプレゼンテーション
+	Blinds	ブラインド
+	Blue Pen	青ペン
+	Body	本文
+	Body font	本文フォント
+	Body sample  {font}	本文サンプル  {font}
 	Body:	本文:
+	Bold Flash	太字点滅
+	Bottom Border	下罫線
+	Bottom bevel	下ベベル
+	Bottom left	左下
+	Bottom right	右下
+	Bounce	バウンス
+	Bounce Left	左にバウンス
+	Bounce Right	右にバウンス
+	Box	ボックス
+	Box and Whisker	箱ひげ図
+	Brick Scene	レンガの風景
+	Briefing	ブリーフィング
+	Bright room	明るい部屋
+	Brightness {pct}	明るさ {pct}
+	Brightness {pct}%	明るさ {pct}%
 	Bring\nForward	前面へ\n移動
+	Browse for Themes needs the desktop app for now	テーマの参照は現在デスクトップ版でのみ利用できます
 	Browse for Themes…	テーマの参照…
+	Browsed at a kiosk (full screen)	キオスク端末で閲覧 (全画面)
+	Browsed by an individual (window)	個人で閲覧 (ウィンドウ)
+	Bubble	バブル
+	Bulleted	箇条書き
 	Bullets	箇条書き
 	Bullets and Numbering	箇条書きと番号付け
 	Bullets and Numbering…	箇条書きと番号付け…
+	By	単位
+	By Paragraph	段落ごと
+	Cameo	カメオ
+	Camera	カメラ
 	Camera capture is not available yet	カメラ撮影はまだ利用できません
+	Cap type	線の先端
+	Capitalize Each Word	各単語の先頭を大文字にする
 	Capitalize first letter of sentences	文頭を大文字にする
 	Capitalize names of days	曜日の名前を大文字にする
 	Caps	すべて大文字
 	Captions under pictures	画像の下にキャプションを表示
+	Cartoon	カートゥーン
 	Cell Margins	セルの余白
+	Center Tab	中央揃えタブ
 	Change Chart Type	グラフの種類を変更
 	Change Colors	色を変更
 	Change File Type	ファイル形式を変更
 	Change Layout	レイアウトを変更
-	Change Picture	画像を置換
-	Change Picture…	画像を置換…
+	Change Picture	画像を変更
+	Change Picture…	画像を変更…
 	Change Shape	図形を変更
 	Change Spelling	スペルを変更
 	Change to:	変更先:
 	Change\nChart Type	グラフの種類を\n変更
 	Character Spacing	文字間隔
+	Character spacing must be a number	文字間隔は数値で指定してください
 	Chart	グラフ
-	Chart cell	グラフのセル
 	Chart Data	グラフデータ
 	Chart Design	グラフのデザイン
 	Chart Elements	グラフ要素
+	Chart cell	グラフのセル
 	Chart…	グラフ…
+	Check Accessibility	アクセシビリティチェック
+	Check for Issues	問題のチェック
 	Check for Updates…	アップデートを確認…
 	Check\nAccessibility	アクセシビリティを\n確認
+	Checking for updates…	更新を確認しています…
+	Chilly	寒色
+	Chime	チャイム
+	Choose a Diagram Graphic	図解グラフィックの選択
 	Choose a SmartArt Graphic	SmartArt グラフィックを選択
-	Choosing a presentation to reuse needs the desktop app	再利用するプレゼンテーションを選択するには、デスクトップ アプリが必要です
-	Choosing a sound file needs the desktop app	オーディオ ファイルを選択するには、デスクトップ アプリが必要です
+	Choose a body font.	本文フォントを選択してください。
+	Choose a font	フォントを選択
+	Choose a heading font.	見出しフォントを選択してください。
+	Choose a slide to show it, or press G to return.	表示するスライドを選択するか、G キーを押して戻ります。
+	Choose where to save	保存先を選択
+	Choosing a presentation to reuse needs the desktop app	再利用するプレゼンテーションを選択するには、デスクトップアプリが必要です
+	Choosing a sound file needs the desktop app	サウンドファイルを選択するには、デスクトップアプリが必要です
 	Clear All Formatting	すべての書式設定をクリア
+	Clear the tab at {pos}	{pos} のタブをクリア
+	Click	クリック
 	Click a colour in the picture to make it transparent	画像内の色をクリックして透明にする
-	Click a symbol to insert it at the insertion point.	シンボルをクリックして挿入位置に挿入します。
+	Click a symbol to insert it at the insertion point.	シンボルをクリックしてカーソル位置に挿入します。
+	Click icon to add SmartArt graphic	アイコンをクリックして図解グラフィックを追加
+	Click icon to add chart	アイコンをクリックしてグラフを追加
+	Click icon to add media	アイコンをクリックしてメディアを追加
+	Click icon to add picture	アイコンをクリックして画像を追加
+	Click icon to add table	アイコンをクリックして表を追加
+	Click the preview to zoom.	プレビューをクリックすると拡大します。
 	Click the slide to take the colour under the pointer	スライドをクリックしてポインター下の色を取得
+	Click the slide to zoom in. Esc cancels.	スライドをクリックして拡大します。Esc でキャンセルします。
+	Click to add first slide	クリックして最初のスライドを追加
 	Click to add notes	クリックしてノートを追加
+	Click to add subtitle	クリックしてサブタイトルを追加
 	Click to add text	クリックしてテキストを追加
-	Click to change this one; Shift-click to change all	クリックするとこれのみ変更、Shiftクリックですべて変更
+	Click to add title	クリックしてタイトルを追加
+	Click to change this one; Shift-click to change all	クリックするとこれのみ変更、Shift クリックですべて変更
+	Clock	時計
+	Clockwise	時計回り
 	Close Path	パスを閉じる
 	Close\nMaster View	マスタービューを\n閉じる
+	Clustered Bar	集合横棒
+	Clustered Column	集合縦棒
 	Collapse the Ribbon	リボンを折りたたむ
+	Color Pulse	色のパルス
+	Colorful	カラフル
+	Colorful Range - Accent Colors 2 to 3	カラフル範囲 - アクセント 2〜3
+	Colorful Range - Accent Colors 3 to 4	カラフル範囲 - アクセント 3〜4
+	Colorful Range - Accent Colors 4 to 5	カラフル範囲 - アクセント 4〜5
+	Colorful Range - Accent Colors 5 to 6	カラフル範囲 - アクセント 5〜6
 	Columns…	段組み…
+	Comb	くし形
+	Combo	組み合わせ
 	Command Palette	コマンドパレット
 	Community Links	コミュニティリンク
+	Compare needs the desktop app for now	比較機能は現在デスクトップ版でのみ利用できます
 	Compare this presentation with a revised copy from Review › Compare.	このプレゼンテーションを、[レビュー] › [比較] で修正済みのコピーと比較します。
+	Compared with {name}	{name} と比較中
 	Compare…	比較…
+	Complementary Color	補色
+	Compose Text	テキストを作成
+	Compound type	複合線種
 	Compress	圧縮
 	Compress Pictures	画像を圧縮
 	Compression options	圧縮オプション
 	Connect Shapes	図形をつなぐ
+	Content	コンテンツ
+	Contract	収縮
+	Contrast {pct}	コントラスト {pct}
+	Contrast {pct}%	コントラスト {pct}%
+	Contrasting	高コントラスト
+	Convert to Diagram	図解に変換
 	Convert to Shapes	図形に変換
-	Convert to SmartArt	SmartArtに変換
+	Convert to SmartArt	SmartArt に変換
 	Convert to Text	テキストに変換
+	Convex	凸型
+	Conveyor	コンベヤー
+	Cool slant	クールスラント
+	Copied the path	パスをコピーしました
 	Copy path	パスをコピー
-	Correct accidental use of cAPS LOCK key	Caps Lock キーの誤使用を修正
+	Coral Reef	サンゴ礁
+	Corner Point	角の頂点
 	Correct TWo INitial CApitals	先頭の 2 文字が大文字の単語を修正
-	Corrections	修正
-	Create a PDF Document	PDFドキュメントを作成
+	Correct accidental use of cAPS LOCK key	Caps Lock キーの誤使用を修正
+	Corrections	補正
+	Couldn't save AutoRecover information: {error}	自動回復情報を保存できませんでした: {error}
+	Counterclockwise	反時計回り
+	Cover	カバー
 	Create Handouts	配布資料を作成
 	Create New Theme Colors	新しいテーマの色を作成
 	Create New Theme Fonts	新しいテーマのフォントを作成
+	Create PDF	PDF を作成
+	Create PDF Document	PDF ドキュメントを作成
+	Create a PDF Document	PDF ドキュメントを作成
+	Crescent Moon	三日月
+	Crop 10% each side	各辺を 10% 切り抜き
+	Crop 20% each side	各辺を 20% 切り抜き
 	Crop to Shape	図形で切り抜き
-	Custom character:	カスタム文字:
+	Crush	押しつぶし
+	Cube	キューブ
+	Curtains	カーテン
+	Curved Segment	曲線セグメント
+	Curved Square	曲線四角形
+	Custom Path	カスタムパス
+	Custom Range	範囲指定
+	Custom Show	カスタムスライドショー
 	Custom Show 1	カスタムスライドショー 1
 	Custom Shows	カスタムスライドショー
+	Custom Show…	カスタムスライドショー…
 	Custom Slide Show	カスタムスライドショー
+	Custom character:	カスタム文字:
+	Custom width	カスタム幅
 	Custom\nShow	カスタム\nスライドショー
 	Customize Colors…	色のカスタマイズ…
 	Customize Fonts…	フォントのカスタマイズ…
 	Customize Quick Access Toolbar	クイックアクセスツールバーのカスタマイズ
-	Dark appearance	暗い外観
 	Dark Mode	ダークモード
+	Dark appearance	暗い外観
+	Dark downward diagonal	濃い右下がり斜線
+	Dark horizontal	濃い横線
+	Dark upward diagonal	濃い右上がり斜線
+	Dark vertical	濃い縦線
 	Dark\nMode	ダーク\nモード
 	Dash	ダッシュ
+	Dash Dot	一点鎖線
+	Dashed downward diagonal	破線の右下がり斜線
+	Dashed horizontal	破線の横線
+	Dashed upward diagonal	破線の右上がり斜線
+	Dashed vertical	破線の縦線
+	Dashes	破線
 	Date & Time	日付と時刻
-	Date &\nTime	日付 &\n時刻
+	Date &\nTime	日付と\n時刻
 	Date and time	日付と時刻
-	DeckCraft has no accounts: there is nothing to sign in to, and your presentations stay on your device.	DeckCraftにはアカウントがありません。サインインする必要はなく、プレゼンテーションはデバイス内に保持されます。
-	DeckCraft prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckCraftはPDF経由で印刷します。ブラウザまたはPDFビューアから、印刷可能な状態でダウンロードされます。
-	DeckCraft prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckCraftはPDF経由で印刷します。PDFビューアで開き、そこでプリンターを選択します。
+	Decaying Wave	減衰波
+	Decimal	小数点
+	Decimal Tab	小数点タブ
+	DeckCraft Presentation (*.deckcraft)	DeckCraft プレゼンテーション (*.deckcraft)
+	DeckCraft can't export “{format}”	DeckCraft では「{format}」を書き出せません
+	DeckCraft can't find “{text}”.	「{text}」が見つかりません。
+	DeckCraft has no accounts: there is nothing to sign in to, and your presentations stay on your device.	DeckCraft にはアカウントがありません。サインインする必要はなく、プレゼンテーションはデバイス内に保持されます。
+	DeckCraft prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckCraft は PDF 経由で印刷します。ブラウザーや PDF ビューアーから印刷できる PDF がダウンロードされます。
+	DeckCraft prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckCraft は PDF 経由で印刷します。PDF ビューアーで開いた後、プリンターを選択します。
+	DeckCraft's own format: everything is kept	DeckCraft 独自形式: すべての内容を保持
+	Decorative Text	装飾文字
+	Decorative Text style {n}	装飾文字スタイル {n}
 	Decrease List Level	リストのレベルを下げる
 	Decrease {label}	{label} を減らす
 	Default tab stops (in):	既定のタブ位置 (インチ):
@@ -168,130 +384,284 @@
 	Delay:	遅延:
 	Delete Columns	列を削除
 	Delete Comment	コメントを削除
-	Delete cropped areas of pictures	画像の切り抜き領域を削除
 	Delete Guide	ガイドを削除
 	Delete Layout	レイアウトを削除
 	Delete Point	ポイントを削除
-	Delete Repeated Word	繰り返しの単語を削除
+	Delete Repeated Word	重複した単語を削除
 	Delete Rows	行を削除
 	Delete Segment	セグメントを削除
 	Delete Slide	スライドを削除
-	Delete Table	テーブルを削除
+	Delete Surrounding Text	周囲のテキストを削除
+	Delete Table	表を削除
 	Delete Text	テキストを削除
+	Delete cropped areas of pictures	画像の切り抜き領域を削除
 	Demote	レベルを下げる
 	Design	デザイン
+	Design Ideas	デザインアイデア
 	Design\nIdeas	デザイン\nアイデア
+	Diagonal Down Border	右下がり斜め罫線
+	Diagonal Down Right	右斜め下へ
+	Diagonal Up Border	右上がり斜め罫線
+	Diagonal Up Right	右斜め上へ
+	Diagonal brick	斜めレンガ
+	Diagonal cross	斜め格子
+	Diagram	図解
+	Diagram Design	図解デザイン
+	Diagram Styles	図解スタイル
+	Diagram items	図解の項目
+	Diagram text	図解のテキスト
+	Diamonds From Left	左からひし形
+	Dictionary: {name}	辞書: {name}
+	Disappear	消去
 	Display drawing guides on screen	描画ガイドを画面に表示
 	Display grid on screen	グリッドを画面に表示
+	Dissolve	ディゾルブ
+	Dissolve In	ディゾルブイン
+	Dissolve Out	ディゾルブアウト
+	Distance from ground	床面からの距離
 	Distribute Columns	列の幅を揃える
 	Distribute Horizontally	水平方向に均等配置
 	Distribute Rows	行の高さを揃える
 	Distribute Vertically	垂直方向に均等配置
 	Distributed	均等割り付け
+	Divot	くぼみ
+	Dk edge	ダークエッジ
+	Do not Autofit	自動調整しない
 	Do not check spelling or grammar	スペルチェックと文法チェックを行わない
+	Do you want to save the changes you made to {what}?	{what} への変更を保存しますか?
+	Do you want to save the changes you made to “{name}”?	「{name}」への変更を保存しますか?
 	Don't show on title slide	タイトルスライドには表示しない
+	Doors	ドア
+	Dotted diamond	点線のひし形
+	Dotted grid	点線グリッド
 	Double	ダブル
+	Double Left	左 (二重)
+	Double Right	右 (二重)
+	Doughnut	ドーナツ
+	Download the file	ファイルをダウンロード
+	Downward diagonal	右下がり斜線
+	Drape	ドレープ
 	Draw Table	表を描画
+	Drum Roll	ドラムロール
 	Duplicate Selected Slides	選択したスライドを複製
 	Duplicate Slide	スライドを複製
+	Duration handle {n}	継続時間ハンドル {n}
 	Duration:	継続時間:
-	e.g. 1-3, 5	例: 1-3, 5
+	Dynamic Content	ダイナミックコンテンツ
+	E-mail (96 ppi): minimise document size for sharing	メール (96 ppi): 共有向けにドキュメントサイズを最小化
 	Edit Alt Text…	代替テキストを編集…
 	Edit Data	データを編集
+	Edit Diagram Text	図解テキストを編集
+	Edit Header & Footer	ヘッダーとフッターを編集
 	Edit Photo Album…	フォトアルバムを編集…
 	Edit Points	ポイントを編集
 	Edit SmartArt Text	SmartArt テキストを編集
 	Edit Text	テキストを編集
 	Edit the data: first row = series names, first column = categories.	データを編集: 最初の行 = 系列名、最初の列 = カテゴリ。
+	Edit\nData	データの\n編集
+	Edit\nShape	図形の\n編集
 	Effect Options	エフェクトオプション
 	Effect\nOptions	エフェクト\nオプション
+	Email Address	メールアドレス
 	Email address:	メールアドレス:
+	Ember	エンバー
+	Emphasis	強調
+	End	終了
 	End Review	レビューを終了
 	End Show	スライドショーを終了
+	End arrow	終点の矢印
+	End of slide show	スライドショーの終了
+	End of slide show, click to exit.	スライドショーが終了しました。クリックすると終了します。
+	End size	終点のサイズ
 	End trim (s):	終了トリム (秒):
 	End\nReview	レビューを\n終了
+	English (United Kingdom)	英語 (イギリス)
+	English (United States)	英語 (アメリカ)
+	Enter a scheme name.	配色名を入力してください。
+	Enter a zoom percent	拡大率 (%) を入力
+	Entrance	登場
 	Equation	数式
+	Evening Talk	夕べの対話
+	Exactly	固定値
+	Exciting	華やか
 	Exit Edit Points	ポイント編集を終了
-	Export the presentation as:	プレゼンテーションを次形式でエクスポート:
+	Export the presentation as:	プレゼンテーションを次の形式で書き出し:
+	Exported {name}	{name} を書き出しました
+	Extra Large (1920 px wide)	特大 (幅 1920 px)
+	Eyedropper: click the slide (Esc cancels)	スポイト: スライドをクリック (Esc でキャンセル)
+	Fade	フェード
 	Fade in (s):	フェードイン (秒):
 	Fade out (s):	フェードアウト (秒):
+	Fall Over	倒れる
+	Ferris Wheel	観覧車
+	Field Notes	フィールドノート
+	Fill & Line	塗りと線
+	Fill Color	塗りつぶしの色
+	Filled Radar	塗りつぶしレーダー
 	Find what:	検索:
 	Find whole words only	完全一致する単語のみを検索
 	First Column	最初の列
+	First Slide	最初のスライド
 	First line	最初の行
 	Fit slide to current window	スライドを現在のウィンドウに合わせる
 	Fit to Window	ウィンドウに合わせる
+	Fit to slide	スライドに合わせる
 	Fit to\nWindow	ウィンドウに\n合わせる
+	Float In	フロートイン
+	Float Out	フロートアウト
+	Flood	フラッド
+	Fly In	フライイン
+	Fly Out	フライアウト
+	Fly Through	フライスルー
 	Follow Path	パスに沿う
+	Follow the layout	レイアウトに従う
 	Font Color	フォントの色
 	Font name	フォント名
+	Font size must be a number	フォントサイズは数値で指定してください
 	Font…	フォント…
+	Football	フットボール
 	Footer	フッター
 	Footers	フッター
 	For rectangles and rounded rectangles	長方形および角丸長方形用
+	Foreground	前景
 	Format Background	背景の書式設定
 	Format Background…	背景の書式設定…
+	Format Painter	書式のコピー
 	Format Painter (double-click to keep it on)	書式のコピー (ダブルクリックで保持)
+	Format Shape	図形の書式設定
 	Format Shape…	図形の書式設定…
 	Format\nBackground	背景の\n書式設定
 	Format\nPane	書式設定\nパネル
-	Frame shape	枠の形
+	Forward 0.25 seconds	0.25 秒進む
+	Forward or Next	進む / 次へ
+	Fracture	破砕
+	Fragment	切り出し
 	Frame Slides	スライドに枠を付ける
+	Frame shape	枠の形
 	Freeform	フリーフォーム
+	Freezing	極寒
+	French (France)	フランス語 (フランス)
+	From Bottom	下から
+	From Bottom-Left	左下から
+	From Left	左から
+	From Right	右から
+	From Top	上から
+	From bottom left	左下から
+	From bottom right	右下から
+	From center	中央から
 	From slide:	開始スライド:
 	From the top-left corner of the slide	スライドの左上隅から
+	From top left	左上から
+	From top right	右上から
+	From\nBeginning	先頭\nから
 	From\nCurrent Slide	現在の\nスライドから
+	Full Page Slides	フルページスライド
+	Funnel	ファネル
+	Gallery	ギャラリー
+	Glitter	グリッター
 	Go to	移動
+	Go to slide	スライドへ移動
+	Go to slide {n}	スライド {n} へ移動
+	Grab bag	バラエティ
+	Gradient Range - Accent 1	グラデーション範囲 - アクセント 1
+	Gradient Range - Accent 2	グラデーション範囲 - アクセント 2
+	Gradient Range - Accent 3	グラデーション範囲 - アクセント 3
+	Gradient Range - Accent 4	グラデーション範囲 - アクセント 4
+	Gradient Range - Accent 5	グラデーション範囲 - アクセント 5
+	Gradient Range - Accent 6	グラデーション範囲 - アクセント 6
 	Gradient bar	グラデーションバー
+	Gradient fill	グラデーション塗り
+	Gradient stop {n}	グラデーションの分岐点 {n}
 	Gradient stops	グラデーションの分岐点
 	Gradient…	グラデーション…
 	Grid Options	グリッドオプション
 	Grid Options…	グリッドオプション…
+	Grid and Guides	グリッドとガイド
 	Grid\nOptions	グリッド\nオプション
 	Gridlines	グリッド線
 	Group Objects	オブジェクトをグループ化
-	Handout Master	ハンドアウトマスター
-	Handout Placeholders	ハンドアウトのプレースホルダー
-	Handout\nMaster	ハンドアウト\nマスター
+	Grow & Turn	拡大と回転
+	Grow/Shrink	拡大 / 縮小
+	HD (330 ppi): good quality for high-definition displays	HD (330 ppi): 高精細ディスプレイ向けの高画質
+	Half	半分
+	Handout Master	配布資料マスター
+	Handout Placeholders	配布資料のプレースホルダー
+	Handout\nMaster	配布資料\nマスター
+	Handouts (1 slide per page)	配布資料 (1 ページに 1 枚)
+	Handouts (2 slides per page)	配布資料 (1 ページに 2 枚)
+	Handouts (3 slides per page)	配布資料 (1 ページに 3 枚)
+	Handouts (4 slides per page)	配布資料 (1 ページに 4 枚)
+	Handouts (6 slides per page)	配布資料 (1 ページに 6 枚)
+	Handouts (9 slides per page)	配布資料 (1 ページに 9 枚)
 	Hanging	ぶら下げ
+	Harbor	港
+	Hard edge	ハードエッジ
+	Harsh	強い光
+	Has animation or transition	アニメーションまたはトランジションあり
 	Header &\nFooter	ヘッダーと\nフッター
+	Header Row	見出し行
 	Header and Footer	ヘッダーとフッター
 	Header and Footer…	ヘッダーとフッター…
-	Header Row	見出し行
 	Heading and body fonts for this presentation.	このプレゼンテーションの見出しと本文のフォント。
+	Heading font	見出しフォント
+	Heading sample  {font}	見出しサンプル  {font}
 	Heading:	見出し:
+	Heartbeat	鼓動
 	Heavy	太線
+	Height (in):	高さ (in):
 	Height ({abbr}):	高さ ({abbr}):
-	Hide background graphics	背景グラフィックを非表示にする
+	Hexagons From Top	上から六角形
+	Hidden slides	非表示スライド
 	Hide Background Graphics	背景グラフィックを非表示にする
 	Hide During Show	スライドショー中は非表示
 	Hide Slide	スライドを非表示にする
+	Hide background graphics	背景グラフィックを非表示にする
 	Hide\nSlide	スライドを\n非表示にする
+	Hierarchy	階層構造
 	Highlight click	クリックを強調
-	How would you describe this object and its context to someone who is blind or has low vision?	このオブジェクトとそのコンテキストを、視覚障害のある方や弱視の方にどのように説明しますか？
+	Highlighter	蛍光ペン
+	Honeycomb	ハニカム
+	Horizontal (in):	水平 (in):
+	Horizontal Figure 8	横 8 の字
+	Horizontal brick	横レンガ
+	How would you describe this object and its context to someone who is blind or has low vision?	このオブジェクトとその文脈を、視覚障害のある方や弱視の方にどのように説明しますか?
+	Hyperlink to:	ハイパーリンク先:
 	Icons	アイコン
+	In	イン
 	Include hidden slides	非表示のスライドを含める
 	Increase List Level	リストのレベルを上げる
 	Increase {label}	{label} を増やす
+	Indent after text must be a number of inches	テキスト後のインデントは数値 (in) で指定してください
+	Indent before text must be a number of inches	テキスト前のインデントは数値 (in) で指定してください
 	Indentation	インデント
+	Information	情報
+	Ink to Math	インクから数式
 	Ink to Math (coming soon)	インクを数式に変換 (近日公開)
 	Ink to Shape	インクを図形に変換
 	Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	インクを図形に変換: 手描きの線、長方形、楕円、三角形を図形に変換します
+	Ink to Text	インクからテキスト
 	Ink to Text (coming soon)	インクをテキストに変換 (近日公開)
+	Ink to\nMath	インクから\n数式
+	Ink to\nShape	インクから\n図形
+	Ink to\nText	インクから\nテキスト
+	Inner	内側
 	Insert Above	上に挿入
 	Insert Below	下に挿入
 	Insert Hyperlink	ハイパーリンクを挿入
 	Insert Layout	レイアウトを挿入
 	Insert Left	左に挿入
 	Insert Picture	画像を挿入
-	Insert picture from file…	ファイルから画像を挿入…
-	Insert Picture in SmartArt	SmartArtに画像を挿入
-	Insert Picture in SmartArt…	SmartArtに画像を挿入…
+	Insert Picture in Diagram	図解に画像を挿入
+	Insert Picture in Diagram…	図解に画像を挿入…
+	Insert Picture in SmartArt	SmartArt に画像を挿入
+	Insert Picture in SmartArt…	SmartArt に画像を挿入…
 	Insert Placeholder	プレースホルダーを挿入
 	Insert Right	右に挿入
 	Insert Synonym	類義語を挿入
 	Insert Table	表を挿入
 	Insert Table…	表を挿入…
+	Insert picture from file…	ファイルから画像を挿入…
+	Insert slides from {name} after the current slide:	現在のスライドの後に {name} のスライドを挿入:
 	Insert\nAbove	上に\n挿入
 	Insert\nBelow	下に\n挿入
 	Insert\nLayout	レイアウトを\n挿入
@@ -299,43 +669,114 @@
 	Insert\nPlaceholder	プレースホルダーを\n挿入
 	Insert\nRight	右に\n挿入
 	Insert…	挿入…
+	Inset	インセット
+	Inside Borders	内罫線
+	Inside Horizontal Border	横罫線 (内側)
+	Inside Vertical Border	縦罫線 (内側)
+	Inspect Presentation	プレゼンテーションの検査
+	Intense Effect	強い効果
 	Interface language:	インターフェース言語:
 	Interface size	インターフェースサイズ
-	Join our community on Discord	Discordでコミュニティに参加
-	Join the ArtCraft community on Discord	DiscordでArtCraftコミュニティに参加する
-	Justify low	両端揃え (下)
+	Isometric bottom down	等角投影 (下・下向き)
+	Isometric bottom up	等角投影 (下・上向き)
+	Isometric left down	等角投影 (左・下向き)
+	Isometric left up	等角投影 (左・上向き)
+	Isometric right down	等角投影 (右・下向き)
+	Isometric right up	等角投影 (右・上向き)
+	Isometric top down	等角投影 (上・下向き)
+	Isometric top up	等角投影 (上・上向き)
+	JPEG Picture (*.jpg)	JPEG 画像 (*.jpg)
+	JPEG image (current slide)	JPEG 画像 (現在のスライド)
+	JPEG images (all slides)	JPEG 画像 (すべてのスライド)
+	Join our community on Discord	Discord でコミュニティに参加
+	Join the ArtCraft community on Discord	Discord で ArtCraft コミュニティに参加
+	Join type	線の結合
+	Justify low	両端揃え (低)
+	Keep Source Formatting	元の書式を保持
+	Keep Text Only	テキストのみ保持
+	Keep mouse cursor visible	マウスカーソルを表示したままにする
 	Keep source formatting	元の書式を保持
 	Keeps the layout, fonts and pictures	レイアウト、フォント、画像を保持します
+	Landscape Orientation	横向き
 	Language for All Text	すべてのテキストの言語
+	Large (1280 px wide)	大 (幅 1280 px)
+	Large checkerboard	大きい市松模様
+	Large confetti	大きい紙吹雪
+	Large grid	大きいグリッド
+	Laser	レーザー
 	Last Column	最後の列
+	Last Slide	最後のスライド
+	Last Slide Viewed	最後に表示したスライド
 	Layout Placeholders	レイアウトプレースホルダー
+	Layouts	レイアウト
 	Learn\nMore	詳細を\n表示
-	Leave the slide background out: only what is on the slide is drawn	スライドの背景を除外：スライド上のコンテンツのみを描画
+	Leave the slide background out: only what is on the slide is drawn	スライドの背景を除外: スライド上のコンテンツのみを描画
+	Left Border	左罫線
+	Left Tab	左揃えタブ
+	Legacy wireframe	従来のワイヤーフレーム
 	Less Brightness	明るさを下げる
 	Less Contrast	コントラストを下げる
+	Lesson	レッスン
+	Light downward diagonal	薄い右下がり斜線
+	Light horizontal	薄い横線
+	Light upward diagonal	薄い右上がり斜線
+	Light vertical	薄い縦線
 	Light/Dark appearance	ライト/ダークモード
+	Line Color	線の色
 	Line Spacing	行間
 	Line Spacing Options…	行間のオプション…
+	Line spacing must be a number	行間は数値で指定してください
+	Line with Markers	マーカー付き折れ線
+	Link…	リンク…
 	Lock aspect ratio	アスペクト比を固定
+	Long Dash	長破線
+	Long Dash Dot	長一点鎖線
+	Loop Until Next Sound	次のサウンドまで繰り返す
 	Loop continuously until 'Esc'	'Esc' を押すまで繰り返し
+	Loop de Loop	宙返り
 	Loop forever	無限に繰り返す
 	Loop until Stopped	停止するまで繰り返す
-	Margins (pt)	余白 (pt)
-	Mark as decorative	装飾としてマーク
-	Match case	大文字と小文字を区別
-	Maximize content (else ensure fit)	コンテンツを最大化（またはフィットさせる）
-	Measurement units:	測定単位:
-	Media position	メディアの位置
-	Merge Shapes	図形を結合
+	Loops	ループ
+	Loose	広め
 	MIT OR Apache-2.0 · © 2026 ArtCraft Team and the DeckCraft contributors	MIT OR Apache-2.0 · © 2026 ArtCraft Team and the DeckCraft contributors
-	Month names and AM/PM are listed for English. Other languages list the numeric date and 24-hour time.	英語では月名と AM/PM が表示されます。その他の言語では、日付は数値、時刻は24時間制で表示されます。
+	Manage Presentation	プレゼンテーションの管理
+	Map	マップ
+	Margins (pt)	余白 (pt)
+	Mark all text in the presentation as:	プレゼンテーション内のすべてのテキストの言語:
+	Mark as decorative	装飾としてマーク
+	Mark selected text as:	選択したテキストの言語:
+	Masters	マスター
+	Match case	大文字と小文字を区別
+	Match {n} of {total} on slide {slide} (notes).	スライド {slide} (ノート) で一致 ({n} / {total} 件目)。
+	Match {n} of {total} on slide {slide}.	スライド {slide} で一致 ({n} / {total} 件目)。
+	Maximize content (else ensure fit)	コンテンツを最大化 (または全体が収まるよう調整)
+	Meadow	草原
+	Measurement units	測定単位
+	Measurement units:	測定単位:
+	Media	メディア
+	Media control	メディアコントロール
+	Media position	メディアの位置
+	Medium (960 px wide)	中 (幅 960 px)
+	Merge Shapes	図形を結合
+	Merge\nCells	セルの\n結合
+	Merge\nShapes	図形の\n結合
+	Metal	メタル
+	Mirror type	ミラーの種類
+	Missing alternative text	代替テキストがありません
+	Missing slide title	スライドタイトルがありません
+	Month names and AM/PM are listed for English. Other languages list the numeric date and 24-hour time.	英語では月名と AM/PM が表示されます。その他の言語では、日付は数値、時刻は 24 時間制で表示されます。
 	More Brightness	明るさを上げる
 	More Colors… #	その他の色… #
 	More Columns…	その他の段組み…
-	More Contrast	コントラストを強める
+	More Contrast	コントラストを上げる
 	More presentations	その他のプレゼンテーション
 	More templates	その他のテンプレート
 	More themes	その他のテーマ
+	Morning	朝
+	Morph	モーフィング
+	Motion Paths	モーションパス
+	Mouse Click	マウスクリック
+	Mouse Over	マウスオーバー
 	Move Guide	ガイドを移動
 	Move Handle	ハンドルを移動
 	Move Point	ポイントを移動
@@ -343,125 +784,266 @@
 	Move Section Down	セクションを下に移動
 	Move Section Up	セクションを上に移動
 	Move Slide	スライドを移動
+	Multiple	倍数
+	Mute	ミュート
+	Narrow	狭い
+	Narrow horizontal	間隔の狭い横線
+	Narrow vertical	間隔の狭い縦線
+	Neutron	ニュートロン
 	New Comment	新しいコメント
 	New Photo Album…	新しいフォトアルバム…
-	New show name:	新しいスライドショー名:
+	New Presentation	新規プレゼンテーション
 	New Slide	新しいスライド
 	New Slide (⇧⌘N)	新しいスライド (⇧⌘N)
 	New Text Box	新しいテキストボックス
+	New Window needs a slide	新しいウィンドウを開くにはスライドが必要です
+	New Window needs an open presentation	新しいウィンドウを開くにはプレゼンテーションを開いている必要があります
+	New show name:	新しいスライドショー名:
 	New\nComment	新しい\nコメント
 	New\nSlide	新しい\nスライド
 	New\nWindow	新しい\nウィンドウ
-	No accessibility issues found. People with disabilities should not have difficulty reading this document.	アクセシビリティの問題は見つかりませんでした。障がいを持つ方もこのドキュメントを問題なく読むことができます。
+	Next Slide	次のスライド
+	Next ▶	次へ ▶
+	No Border	罫線なし
+	No Fill	塗りなし
+	No Glow	グローなし
+	No Outline	枠線なし
+	No Recolor	色の変更なし
+	No Reflection	反射なし
+	No Shadow	影なし
+	No Soft Edges	ソフトエッジなし
+	No Transform	変形なし
+	No accessibility issues found. People with disabilities should not have difficulty reading this document.	アクセシビリティの問題は見つかりませんでした。障害のある方もこのドキュメントを問題なく読めます。
 	No comments.	コメントはありません。
 	No contributor data was built into this copy.	このコピーには寄稿者のデータは含まれていません。
 	No differences left.	差異はありません。
-	No Glow	グローなし
+	No fill	塗りなし
+	No glow	光彩なし
 	No icons match.	一致するアイコンはありません。
+	No line	線なし
 	No model credits were built into this copy.	このコピーにはモデルのクレジットは含まれていません。
 	No notes.	ノートはありません。
 	No pictures yet	画像はまだありません
 	No presentation is open.	プレゼンテーションは開かれていません。
+	No recent presentations match “{query}”.	「{query}」に一致する最近のプレゼンテーションはありません。
+	No slides.	スライドがありません。
+	No soft edges	ソフトエッジなし
+	No synonyms for "{word}".	「{word}」の類義語はありません。
+	No themes or templates match “{query}”.	「{query}」に一致するテーマやテンプレートはありません。
+	No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	{lang} の辞書がインストールされていないため、一般的なスペルミスのみ検出されます。Hunspell の .aff/.dic ペアを {folder} に配置してください。
+	Nocturne	ノクターン
 	Not a copy of this presentation: slides are matched by position.	このプレゼンテーションのコピーではありません。スライドは位置に基づいて照合されます。
 	Not saved yet	まだ保存されていません
 	Notes	ノート
 	Notes Master	ノートマスター
 	Notes Page	ノートページ
+	Notes Pages	ノート
 	Notes Placeholders	ノートのプレースホルダー
 	Notes\nMaster	ノート\nマスター
+	Notes\nPage	ノート\nページ
 	Nothing to print: every slide in the range is hidden.	印刷するものはありません。範囲内のすべてのスライドが非表示になっています。
 	Nudge	微調整
+	Number must be a whole number from 1 to 16	1 から 16 の整数で入力してください
 	Number of columns:	列の数:
 	Number of rows:	行の数:
 	Number:	数:
+	Numbered	段落番号
 	Numbering	段落番号付け
+	Object Color	オブジェクトの色
+	Objects	オブジェクト
+	Oblique bottom left	斜め (左下)
+	Oblique bottom right	斜め (右下)
+	Oblique top left	斜め (左上)
+	Oblique top right	斜め (右上)
+	Offset X	X オフセット
+	Offset Y	Y オフセット
+	Offset bottom	下オフセット
+	Offset left	左オフセット
+	Offset right	右オフセット
+	Offset top	上オフセット
+	On Click	クリック時
+	On Click of {name}	{name} のクリック時
 	On Click of… (none)	…をクリックしたとき (なし)
 	On Mouse Click	クリック時
-	Open a presentation from a folder (Ctrl+O)	フォルダからプレゼンテーションを開く (Ctrl+O)
-	Open another window on this presentation	このプレゼンテーションの別のウィンドウを開く
+	Open Arrow	開いた矢印
 	Open Dialog	ダイアログを開く
-	Open file location	ファイルの場所を開く
 	Open Path	パスを開く
+	Open a presentation from a folder (Ctrl+O)	フォルダーからプレゼンテーションを開く (Ctrl+O)
+	Open another window on this presentation	このプレゼンテーションの別のウィンドウを開く
+	Open file location	ファイルの場所を開く
 	Open source under MIT OR Apache-2.0. Not affiliated with Microsoft.	MIT または Apache-2.0 ライセンスのオープンソース。Microsoft との提携関係はありません。
-	Opens on any device with a PDF viewer	PDF ビューアを搭載したあらゆるデバイスで開けます
+	Opened the presentation as a PDF to print	印刷用にプレゼンテーションを PDF として開きました
+	Opening {name}…	{name} を開いています…
+	Opens in PowerPoint and other presentation apps	PowerPoint や他のプレゼンテーションアプリで開けます
+	Opens on any device with a PDF viewer	PDF ビューアーを搭載したあらゆるデバイスで開けます
+	Orbit	オービット
 	Order Objects	オブジェクトの順序
 	Ordinals (1st) with superscript	序数 (1st) を上付き文字に
+	Origami	折り紙
+	Orthographic front	平行投影 (正面)
 	Other Sound…	その他のサウンド…
+	Out	外へ
+	Outer	外側
+	Outline (*.txt)	アウトライン (*.txt)
+	Outline (.txt)	アウトライン (.txt)
 	Outline View	アウトライン表示
+	Outline/RTF (*.rtf)	アウトライン/RTF (*.rtf)
+	Outline/RTF (.rtf)	アウトライン/RTF (.rtf)
+	Outline\nView	アウトライン\n表示
+	Outlined diamond	白抜きひし形
+	Outside Borders	外枠
+	Oval ends	丸矢印
+	PDF (*.pdf)	PDF (*.pdf)
+	PDF document (.pdf)	PDF 文書 (.pdf)
+	PNG Picture (*.png)	PNG 画像 (*.png)
+	PNG images (all slides)	PNG 画像 (すべてのスライド)
+	PNG images (current slide)	PNG 画像 (現在のスライド)
+	Page Curl	ページめくり
+	Page Number	ページ番号
 	Page Setup…	ページ設定…
+	Pan	パン
+	Pane	ペイン
 	Paper size	用紙サイズ
 	Paragraph…	段落…
+	Parallelogram	平行四辺形
+	Particles Out	パーティクル拡散
+	Pass pictures to insert.photoAlbum	insert.photoAlbum に画像を渡してください
 	Paste (⌘V)	貼り付け (⌘V)
-	Paste and Match Formatting	貼り付け先の書式に合わせる
 	Paste Formatting	書式を貼り付け
-	Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	アウトラインを貼り付けるか入力してください。インデントされていない行はスライドのタイトルになり、タブでインデントされた行は箇条書きになります。
 	Paste Special…	形式を選択して貼り付け…
+	Paste and Match Formatting	貼り付け先の書式に合わせる
+	Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	アウトラインを貼り付けるか入力してください。インデントされていない行はスライドのタイトルになり、タブでインデントされた行は箇条書きになります。
+	Pattern fill	パターン塗り
 	Pause animated GIF	アニメーション GIF を一時停止
+	Peanut	ピーナッツ
+	Peek In	ピークイン
+	Peek Out	ピークアウト
+	Peel Off	ピールオフ
+	Pen Color	ペンの色
+	Pen Style	ペンのスタイル
+	Pen Weight	ペンの太さ
 	Percent:	パーセント:
+	Perspective above	透視投影 (上)
+	Perspective above left facing	透視投影 (上・左向き)
+	Perspective above right facing	透視投影 (上・右向き)
+	Perspective below	透視投影 (下)
+	Perspective contrasting left facing	透視投影 (強調・左向き)
+	Perspective contrasting right facing	透視投影 (強調・右向き)
+	Perspective front	透視投影 (正面)
+	Perspective heroic extreme left facing	透視投影 (強仰角・左向き)
+	Perspective heroic extreme right facing	透視投影 (強仰角・右向き)
+	Perspective heroic left facing	透視投影 (仰角・左向き)
+	Perspective heroic right facing	透視投影 (仰角・右向き)
+	Perspective left	透視投影 (左)
+	Perspective relaxed	透視投影 (ゆるやか)
+	Perspective relaxed moderately	透視投影 (ややゆるやか)
+	Perspective right	透視投影 (右)
 	Photo Album	フォトアルバム
 	Photo Album options	フォトアルバムのオプション
 	Photo Album…	フォトアルバム…
 	Photo\nAlbum	フォト\nアルバム
 	Pick a design for this slide. Ideas are generated on your device.	このスライドのデザインを選択してください。アイデアはデバイス上で生成されます。
-	Pick a graphic; type one item per line.	グラフィックを選択してください。1行につき1つの項目を入力します。
+	Pick a graphic; type one item per line.	グラフィックを選択してください。1 行につき 1 つの項目を入力します。
 	Picture	画像
+	Picture (PNG)	画像 (PNG)
 	Picture Border	画像の枠線
-	Picture Format	画像フォーマット
+	Picture Format	画像の書式
+	Picture Styles	画像スタイル
 	Picture from File…	ファイルから画像を読み込み…
 	Picture layout	画像レイアウト
+	Picture or texture fill	画像またはテクスチャ塗り
 	Picture source	画像ソース
-	Picture Styles	画像スタイル
 	Pictures	画像
+	Pictures are already at or below that resolution	画像はすでに指定の解像度以下です
 	Pictures in album	アルバム内の画像
+	Pie	円
+	Pitch	ピッチ
+	Plan\nBuild\nLaunch	計画\n構築\n公開
+	Plastic	プラスチック
 	Play Across Slides	スライド全体で再生
-	Play animated GIF	アニメーションGIFを再生
-	Play from\nCurrent Slide	現在のスライドから\n再生
-	Play from\nStart	最初から\n再生
 	Play Full Screen	全画面で再生
 	Play Narrations	ナレーションを再生
+	Play animated GIF	アニメーション GIF を再生
+	Play from Current Slide	現在のスライドから再生
+	Play from Start	最初から再生
+	Play from\nCurrent Slide	現在のスライドから\n再生
+	Play from\nStart	最初から\n再生
+	Play or pause media	メディアを再生または一時停止
+	Play the shape's media	図形のメディアを再生
 	Play this slide's animations on the canvas	キャンバス上でこのスライドのアニメーションを再生
+	Play this slide's transition	このスライドのトランジションを再生
 	Playback	再生
+	Plus	プラス
 	Point Type	ポイントタイプ
-	Position and Size	位置とサイズ
+	Polished	ポリッシュ
+	Portrait Orientation	縦向き
 	Position Objects	オブジェクトの配置
+	Position and Size	位置とサイズ
 	Post	投稿
 	Poster Frame	ポスターフレーム
+	Powder	パウダー
+	PowerPoint Presentation (*.pptx)	PowerPoint プレゼンテーション (*.pptx)
+	PowerPoint Presentation (.pptx)	PowerPoint プレゼンテーション (.pptx)
+	Present	発表
+	Presentation Views	プレゼンテーションの表示
 	Presentations	プレゼンテーション
-	Presentations and slide shows, rebuilt from scratch in pure Rust.	プレゼンテーションとスライドショー。純粋なRustでゼロから再構築されました。
+	Presentations and slide shows, rebuilt from scratch in pure Rust.	プレゼンテーションとスライドショー。純粋な Rust でゼロから再構築されました。
 	Presentations you open show up here. Use Open to browse for one.	開いたプレゼンテーションがここに表示されます。「開く」からファイルを選択してください。
+	Presented by a speaker (full screen)	発表者として表示 (全画面)
 	Presenter View	発表者ビュー
+	Presenter View — DeckCraft	発表者ビュー — DeckCraft
 	Presenter\nView	発表者\nビュー
 	Preset gradients	プリセットグラデーション
+	Prestige	プレステージ
 	Preview Animations	アニメーションプレビュー
+	Previewing animations	アニメーションをプレビュー中
+	Previous Slide	前のスライド
+	Print (220 ppi): excellent quality on most printers and screens	印刷 (220 ppi): ほとんどのプリンターと画面で高品質
+	Print All Slides	すべてのスライドを印刷
+	Print Current Slide	現在のスライドを印刷
 	Print Hidden Slides	非表示のスライドを印刷
 	Print layout	印刷レイアウト
 	Print layout:	印刷レイアウト:
 	Print range	印刷範囲
-	Print them for your audience	視聴者向けに印刷する
+	Print them for your audience	聴衆向けに印刷
 	Product Information	製品情報
 	Program:	プログラム:
 	Promote	レベルを上げる
+	Pulse	パルス
+	Push	プッシュ
 	Put a picture in the selected node's picture placeholder	選択したノードのプレースホルダーに画像を挿入
+	Quarterly	四半期
 	Quick Access Toolbar	クイックアクセスツールバー
 	Quick Styles	クイックスタイル
-	Reading View	読書ビュー
+	Quick\nStyles	クイック\nスタイル
+	Radar	レーダー
+	Random Bars	ランダムバー
+	Reading View	閲覧ビュー
+	Reading the file: {seconds} s	ファイル読み込み中: {seconds} 秒
+	Reading\nView	閲覧\nビュー
 	Recolor	再配色
 	Record	記録
-	Recording narration needs audio capture (coming soon)	ナレーションの録音にはオーディオキャプチャが必要です（近日公開）
+	Recording narration needs audio capture (coming soon)	ナレーションの録音にはオーディオキャプチャが必要です (近日公開)
 	Recover Unsaved Presentations	保存されていないプレゼンテーションを復元
+	Red Pen	赤ペン
 	Reflection	反射
 	Regroup	再グループ化
-	Rehearse\nTimings	リハーサル\nタイミング
+	Rehearse\nTimings	タイミングの\nリハーサル
 	Reject	拒否
+	Reject All ({n})	すべて却下 ({n})
+	Relaxed inset	ゆるやかなインセット
 	Remove All Animations	すべてのアニメーションを削除
 	Remove All Sections	すべてのセクションを削除
 	Remove Animation	アニメーションを削除
+	Remove Less (tighter)	削除範囲を狭める (厳密)
+	Remove More (looser)	削除範囲を広げる (緩め)
+	Remove Section	セクションを削除
+	Remove Section & Slides	セクションとスライドを削除
+	Remove Section && Slides	セクションとスライドを削除
+	Remove Shape	図形を削除
 	Remove bullets and numbering	箇条書きと段落番号を削除
 	Remove from Quick Access Toolbar	クイックアクセスツールバーから削除
 	Remove from Recent	最近使った項目から削除
-	Remove Section	セクションを削除
-	Remove Section & Slides	セクションとスライドを削除
-	Remove Shape	図形を削除
 	Remove stop	分岐点を削除
 	Remove the picture style	画像のスタイルを削除
 	Remove\nBackground	背景を\n削除
@@ -481,35 +1063,74 @@
 	Replace straight quotes with smart quotes	直線的な引用符をスマート引用符に置換
 	Replace text as you type	入力中にテキストを置換
 	Replace with:	置換後の文字列:
+	Replaced “{font}” with “{replacement}”.	「{font}」を「{replacement}」に置換しました。
 	Replace…	置換…
 	Reply…	返信…
 	Rescan Installed Fonts	インストール済みのフォントを再スキャン
-	Reset 3-D	3Dをリセット
+	Reset 3-D	3D をリセット
 	Reset Background	背景をリセット
+	Reset Crop	切り抜きをリセット
 	Reset Effects	エフェクトをリセット
 	Reset Picture	画像をリセット
 	Reset Slide	スライドをリセット
 	Reset Slide Background	スライドの背景をリセット
 	Reset Style	スタイルをリセット
-	Reset to Defaults	デフォルトにリセット
+	Reset to Defaults	既定値にリセット
+	Resize shape to fit text	テキストに合わせて図形のサイズを調整
 	Resolve	解決
 	Resolve Thread	スレッドを解決
+	Return	戻る
+	Return to the audience window to resume the connection.	接続を再開するには観客用ウィンドウに戻ってください。
 	Reuse Slides	スライドを再利用
+	Reuse Slides (Keep Source Formatting)…	スライドを再利用 (元の書式を保持)…
+	Reuse Slides needs the desktop app	スライドの再利用にはデスクトップアプリが必要です
 	Reuse Slides…	スライドを再利用…
+	Reveal	リビール
+	Revisions	変更履歴
 	Rewind after Playing	再生後に巻き戻す
 	Ribbon Tab	リボンタブ
+	Riblet	リブレット
+	Right Border	右罫線
+	Right Tab	右揃えタブ
+	Right Triangle	直角三角形
 	Right-click any ribbon button to add it.	リボンの任意のボタンを右クリックすると追加できます。
 	Right-to-Left Text Direction	右から左へのテキスト方向
+	Ripple	リップル
+	Rise Up	ライズアップ
 	Rotate Left	左に回転
-	Rotate Left 90°	左に90°回転
+	Rotate Left 90°	左に 90° 回転
 	Rotate Right	右に回転
-	Rotate Right 90°	右に90°回転
+	Rotate Right 90°	右に 90° 回転
+	Rotate all text 270°	すべてのテキストを 270° 回転
+	Rotate all text 90°	すべてのテキストを 90° 回転
 	Rotate with shape	図形と一緒に回転
+	Rotation (°):	回転 (°):
+	Rotation {rot}°, brightness {brightness}, contrast {contrast}	回転 {rot}°、明るさ {brightness}、コントラスト {contrast}
+	Round Dot	丸点
+	Rounded	角丸
+	Run program:	プログラムの実行:
+	S Curve 1	S 字カーブ 1
+	S Curve 2	S 字カーブ 2
+	Sample deck: Northern Lights	サンプルスライド: オーロラ
+	Saturation {pct}	彩度 {pct}
+	Saturation {pct}%	彩度 {pct}%
 	Save as type	ファイル形式
+	Save to the page	ページに保存
+	Saved {name}	{name} を保存しました
+	Saving a copy needs a file picker, which this window doesn't have.	コピーを保存するにはファイル選択ダイアログが必要ですが、このウィンドウにはありません。
+	Scale Height	高さの倍率
+	Scale Width	幅の倍率
+	Scale X	X 倍率
+	Scale Y	Y 倍率
+	Scale height	高さの倍率
+	Scale height (%):	高さの倍率 (%):
+	Scale width	幅の倍率
+	Scale width (%):	幅の倍率 (%):
+	Scatter	散布図
 	Scheme name	スキーム名
-	Screenshot	スクリーンショット
-	Screenshot (not available yet)	スクリーンショット（未対応）
 	ScreenTip:	スクリーンチップ:
+	Screenshot	スクリーンショット
+	Screenshot (not available yet)	スクリーンショット (未対応)
 	Scroll ribbon left	リボンを左にスクロール
 	Scroll ribbon right	リボンを右にスクロール
 	Search commands (⇧⌘P)	コマンドを検索 (⇧⌘P)
@@ -519,139 +1140,373 @@
 	Search for themes and templates	テーマとテンプレートを検索
 	Search icons	アイコンを検索
 	Seconds per slide:	スライドごとの秒数:
+	Seconds per slide: enter {min} to {max}	スライドあたりの秒数: {min} から {max} を入力してください
 	Section	セクション
+	Section Zoom	セクションズーム
 	Segment Type	セグメントの種類
-	Select a chart first.	まずグラフを選択してください。
-	Select a shape to format it.	図形を選択して書式設定します。
+	Select None	選択解除
+	Select a Diagram graphic to edit its text.	テキストを編集するには図解を選択してください。
 	Select a SmartArt graphic to edit its text.	SmartArt グラフィックを選択してテキストを編集します。
+	Select a chart first.	まずグラフを選択してください。
+	Select a picture to rotate it or change brightness and contrast	回転や明るさ・コントラストを変更するには画像を選択してください
+	Select a shape to format it.	図形を選択して書式設定します。
 	Select a word on the slide, or type one above.	スライド上の単語を選択するか、上に単語を入力してください。
 	Select an object on the slide and add an animation from the Animations tab.	スライド上のオブジェクトを選択し、アニメーションタブからアニメーションを追加します。
-	Select None	選択解除
+	Selected text	選択中のテキスト
+	Selection Pane	選択ウィンドウ
+	Selection Pane…	選択ウィンドウ…
 	Selection\nPane	選択\nパネル
-	Send\nBackward	後ろへ\n移動
-	Set as Default Shape	既定の図形に設定
+	Send\nBackward	背面へ\n移動
+	Sentence case.	文頭のみ大文字
 	Set Text	テキストを設定
 	Set Transparent Color	透明色を設定
+	Set Transparent Color: click the colour in the picture (Esc cancels)	透明色を設定: 画像内の色をクリック (Esc でキャンセル)
+	Set Up Show…	スライドショーの設定…
 	Set Up Slide Show	スライドショーの設定
+	Set Up Slide Show…	スライドショーの設定…
 	Set Up\nSlide Show	スライドショーの\n設定
 	Set Zoom	ズームを設定
-	Several slides on each page of a PDF	PDFの各ページに複数のスライド
+	Set as Default Shape	既定の図形に設定
+	Several slides on each page of a PDF	PDF の各ページに複数のスライド
 	Shading	シェーディング
 	Shape Fill	図形の塗りつぶし
 	Shape Format	図形の書式
 	Shape Outline	図形の枠線
 	Shape\nStyles	図形の\nスタイル
 	Show Media Controls	メディアコントロールを表示
+	Show Slide	スライドを表示
 	Show smart guides	スマートガイドを表示
 	Show type	スライドショーの種類
 	Show without animation	アニメーションなしで表示
 	Show without narration	ナレーションなしで表示
 	Show/Hide	表示/非表示
 	Show\nComments	コメントを\n表示
+	Shred	シュレッド
+	Shrink & Turn	縮小と回転
+	Shrink text on overflow	あふれた場合にテキストを縮小
+	Simple Fill	単色塗り
+	Simple, white	シンプル (白)
+	Sine Wave	正弦波
 	Single	シングル
+	Single Left	シングル (左)
+	Single Right	シングル (右)
+	Sink Down	シンクダウン
+	Size & Properties	サイズとプロパティ
 	Size (% of text):	サイズ (テキストの %):
 	Size and Position	サイズと位置
 	Size and Position…	サイズと位置…
+	Slate	スレート
+	Slide	スライド
+	Slide Image	スライド画像
 	Slide Master	スライドマスター
-	Slide number	スライド番号
 	Slide Number	スライド番号
 	Slide Show	スライドショー
 	Slide Size	スライドのサイズ
 	Slide Sorter	スライド一覧
+	Slide Zoom	スライドズーム
+	Slide background fill	スライドの背景の塗り
+	Slide inserted after {slide}	スライド {slide} の後に挿入しました
+	Slide number	スライド番号
+	Slide show	スライドショー
+	Slide text	スライドテキスト
+	Slide timings recorded.	スライドのタイミングを記録しました。
+	Slide title	スライドタイトル
+	Slide {number}	スライド {number}
+	Slide {n}	スライド {n}
+	Slide {n} of {N}	スライド {n} / {N}
 	Slide {n} of {total}	スライド {n} / {total}
+	Slide {n}: {issue}	スライド {n}: {issue}
+	Slide {n}: {issue} — {name}	スライド {n}: {issue} — {name}
+	Slide {n}: “{word}”	スライド {n}: 「{word}」
+	Slide {slide}   Total {total}	スライド {slide}   合計 {total}
+	Slide {slide} changed	スライド {slide} を変更しました
+	Slide {slide} deleted	スライド {slide} を削除しました
+	Slide {slide} of {count}	スライド {slide} / {count}
 	Slide\nMaster	スライド\nマスター
 	Slide\nNumber	スライド\n番号
 	Slide\nSize	スライド\nサイズ
+	Slide\nSorter	スライド\n一覧
 	Slides	スライド
 	Slides (e.g. 1,3,5):	スライド (例: 1,3,5):
+	Slides Per\nPage: {n}	1 ページあたり\nスライド数: {n}
 	Slides from Outline	アウトラインからスライドを作成
 	Slides from Outline…	アウトラインからスライドを作成…
 	Slides per page	ページあたりのスライド数
 	Slides sized for:	スライドのサイズ:
 	Slides:	スライド:
+	Slides: choose a range from 1 to {n}	スライド: 1 から {n} の範囲で指定してください
+	Slide…	スライド…
+	Slope	スロープ
+	Small (640 px wide)	小 (幅 640 px)
 	Small caps	スモールキャップ
+	Small checkerboard	小さな市松模様
+	Small confetti	小さな紙吹雪
+	Small grid	小さなグリッド
 	SmartArt Design	SmartArt デザイン
-	SmartArt items	SmartArt 要素
 	SmartArt Styles	SmartArt スタイル
+	SmartArt items	SmartArt 要素
 	SmartArt text	SmartArt テキスト
 	Smooth Corners	角を丸める
+	Smooth Point	滑らかな頂点
+	Smoothly	滑らかに
 	Snap	スナップ
 	Snap objects to grid	オブジェクトをグリッドにスナップ
 	Snap objects to other objects	オブジェクトを他のオブジェクトにスナップ
 	Soft Edges	ソフトエッジ
+	Soft edge	ソフトエッジ
+	Soft round	ソフトラウンド
+	Softmetal	ソフトメタル
+	Solid	実線
+	Solid diamond	塗りつぶしひし形
+	Solid fill	単色の塗り
+	Solid line	実線
+	Sound	サウンド
+	Sound:	サウンド:
+	Source on GitHub	GitHub のソース
 	Spacing (in):	間隔 (インチ):
 	Spacing (pt):	間隔 (pt):
+	Spacing after	段落後
+	Spacing after must be a number	段落後の間隔は数値で入力してください
+	Spacing before	段落前
+	Spacing before must be a number	段落前の間隔は数値で入力してください
+	Spacing must be from 0 to 22 inches	間隔は 0 から 22 インチの範囲で入力してください
+	Special indent must be a number of inches	最初の行のインデントは数値 (インチ) で入力してください
+	Specify the company	会社名を入力してください
+	Specify the subject	件名を入力してください
 	Spelling is checked for languages marked (dictionary).	(dictionary) とマークされた言語のスペルチェックが行われます。
+	Spin	スピン
+	Spinner	スピナー
+	Spiral Left	左渦巻き
+	Spiral Right	右渦巻き
 	Split Cells	セルの分割
 	Split\nCells	セルの\n分割
+	Spring	スプリング
+	Square Dot	四角点
+	Stacked Area	積み上げ面
+	Stacked Bar	積み上げ横棒
+	Stacked Column	積み上げ縦棒
+	Stacked Line	積み上げ折れ線
+	Stairs Down	階段 (下り)
+	Standard (4:3)	標準 (4:3)
 	Standard Colors	標準色
+	Start After Previous	直前の動作の後に開始
 	Start Automatically	自動開始
+	Start On Click	クリック時に開始
+	Start With Previous	直前の動作と同時に開始
+	Start from Beginning	最初から開始
 	Start time (s):	開始時間 (秒):
+	Start:	開始:
+	Stealth end	ステルス矢印
+	Still opening {name}	{name} を引き続き開いています
+	Stock	株価
+	Stopped opening {name}	{name} を開くのを中止しました
+	Straight Point	直線頂点
+	Straight Segment	直線
+	Strips	ストリップ
+	Style {n}	スタイル {n}
+	Subtle	控えめ
+	Subtle Effect	控えめなエフェクト
+	Summary Zoom	サマリーズーム
+	Sunrise	サンライズ
+	Sunset	サンセット
+	Surface	サーフェス
+	Swedish	スウェーデン語
+	Switch	スイッチ
+	Swivel	スイベル
+	Swoosh	スウッシュ
 	System language	システム言語
 	Tab stop position (in):	タブ位置 (インチ):
 	Tab stops:	タブ位置:
-	Table Design	テーブルデザイン
+	Table Design	表のデザイン
 	Table Eraser	表の消しゴム
-	Table Style Options	テーブルスタイルオプション
-	Table Styles	テーブルスタイル
-	Table…	テーブル…
+	Table Style Options	表のスタイルオプション
+	Table Styles	表のスタイル
+	Table…	表…
 	Tabs…	タブ…
 	Task Pane	タスクパネル
+	Teardrop	涙型
+	Teeter	揺れ
 	Text Box	テキストボックス
 	Text Box Margins	テキストボックスの余白
-	Text box:	テキストボックス:
 	Text Direction	テキストの方向
 	Text Effects	テキスト効果
 	Text Fill	テキストの塗り
 	Text Highlight Color	テキストのハイライトカラー
+	Text Options	文字のオプション
 	Text Outline	テキストの輪郭
-	Text ruler	テキスト定規
+	Text Pane	テキストペイン
 	Text Shadow	テキストの影
 	Text Transform	テキストの変形
 	Text Transparency	テキストの透明度
+	Text box:	テキストボックス:
+	Text boxes have no picture options	テキストボックスには画像オプションがありません
+	Text is longer than 400 characters	テキストが 400 文字を超えています
+	Text ruler	テキスト定規
 	Text\nBox	テキスト\nボックス
 	Text\nPane	テキスト\nパネル
+	That file is empty	ファイルが空です
+	That picture is larger than 32 MB	画像が 32 MB を超えています
+	The Eyedropper takes colours from a slide	スポイトはスライドから色を取得します
+	The audience window has closed.	観客用ウィンドウが閉じられました。
+	The audience window is not responding.	観客用ウィンドウが応答していません。
+	The current slide as a compressed picture	現在のスライド (圧縮画像)
+	The current slide as a picture	現在のスライド (画像)
+	The picture list is invalid	画像リストが無効です
+	The presentation has no sections. Add one with Home › Section.	プレゼンテーションにセクションがありません。「ホーム › セクション」から追加してください。
 	The presentation keeps its own file	プレゼンテーションは独自のファイルとして保持されます
+	The slide titles and bullet text as plain text	スライドのタイトルと箇条書きのプレーンテキスト
+	The slide titles and bullet text for word processors	ワープロ用のスライドタイトルと箇条書きテキスト
 	The spelling check is complete. No issues found.	スペルチェックが完了しました。問題は見つかりませんでした。
+	The web build inserts album pictures from data passed to insert.photoAlbum	Web 版では insert.photoAlbum に渡されたデータからアルバム画像を挿入します
 	Theme Colors	テーマカラー
 	Themes	テーマ
-	Themes (whole presentation)	テーマ（プレゼンテーション全体）
-	This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	このプレゼンテーションにはカスタムスライドショー（スライドショー → カスタムスライドショー）がありません。
-	Three a page leaves lines for notes	1 ページに 3 枚の場合はメモ用の罫線が入ります
+	Themes (whole presentation)	テーマ (プレゼンテーション全体)
+	There are no unsaved changes.	未保存の変更はありません。
+	There are no unsaved presentations to recover	復元できる未保存のプレゼンテーションはありません
+	Thesaurus	類義語辞典
+	Thick Thin	太・細二重線
+	Thin Thick	細・太二重線
+	This Document	このドキュメント
+	This presentation has never been saved.	このプレゼンテーションはまだ保存されていません。
+	This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	このプレゼンテーションにはカスタムスライドショー (スライドショー ▸ カスタムスライドショー) がありません。
+	This presentation has unsaved changes. Revert goes back to the saved file.	このプレゼンテーションには未保存の変更があります。復帰すると保存済みのファイルに戻ります。
+	This slide has no animations	このスライドにはアニメーションがありません
+	This slide has no title placeholder.	このスライドにはタイトルプレースホルダーがありません。
+	Three a page leaves lines for notes	1 ページに 3 枚の場合はノート用の罫線が入ります
+	Three pt	3 pt
+	Through Black	ブラック経由
+	Tick at least one slide to insert	挿入するスライドを 1 つ以上チェックしてください
+	Tight	狭め
 	Tile picture as texture	画像をテクスチャとしてタイル表示
 	Timing	タイミング
+	Timing bar {n}	タイミングバー {n}
 	To slide:	終了スライド:
+	Top Border	上罫線
+	Top Left Corner	左上角
+	Top bevel	上ベベル
+	Top left	左上
+	Top right	右上
 	Total Row	合計行
-	Transition	画面切り替え
-	Transitions	画面切り替え
-	Translation needs a language model (not bundled)	翻訳には言語モデルが必要です（同梱されていません）
+	Transition	トランジション
+	Transitions	トランジション
+	Translation needs a language model (not bundled)	翻訳には言語モデルが必要です (同梱されていません)
+	Translucent powder	半透明パウダー
 	Transparent background	透明な背景
+	Trapezoid	台形
 	Trigger	トリガー
 	Trim	トリミング
 	Trim Media	メディアをトリミング
-	Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	数式を線形形式で入力してください (例: a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a)。
-	Type and organise the diagram's text	図のテキストを入力して整理
+	Turns	ターン
+	Two pt	2 pt
 	Type Text	テキストを入力
+	Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	数式を線形形式で入力してください (例: a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a)。
+	Type and organise the diagram's text	図解のテキストを入力して整理
+	Type the text for the new text box	新しいテキストボックスのテキストを入力
 	Type your text here	ここにテキストを入力
+	URL…	URL…
+	Uncover	アンカバー
 	Update automatically	自動更新
+	Upward diagonal	右上がり斜線
+	Use Destination Theme	貼り付け先のテーマを使用
 	Use Timings	タイミングを使用
 	Use timings, if present	タイミングがある場合は使用
 	User Information	ユーザー情報
 	Variants	バリエーション
+	Vertical (in):	垂直 (in):
+	Vertical Figure 8	縦 8 の字
+	Vertical In	縦方向 (内へ)
 	Vertical alignment	垂直方向の整列
+	Very Loose	かなり広め
+	Very Tight	かなり狭め
+	Very loose	かなり広め
+	Very tight	かなり狭め
 	Video from File…	ファイルからビデオを読み込み…
 	Volume	音量
+	Vortex	ボルテックス
+	Waiting for the audience window…	観客用ウィンドウを待機中…
+	Warm matte	ウォームマット
+	Waterfall	ウォーターフォール
 	Wavy	波線
+	Web (150 ppi): good for web pages and projectors	Web (150 ppi): Web ページやプロジェクターに最適
+	Web Page or File	Web ページまたはファイル
+	Wedge	ウェッジ
+	Wheel	ホイール
+	White Outline	白の枠線
+	White on	白画面 オン
+	Whole presentation	プレゼンテーション全体
+	Whoosh	ウッシュ
+	Wide	広め
+	Wide downward diagonal	幅広い右下がり斜線
+	Wide upward diagonal	幅広い右上がり斜線
 	Widescreen (16:9)	ワイドスクリーン (16:9)
+	Width (in):	幅 (in):
 	Width (pixels):	幅 (ピクセル):
 	Width ({abbr}):	幅 ({abbr}):
 	Width: 	幅: 
+	Width: enter {min} to {max} pixels	幅: {min} から {max} ピクセルで入力してください
+	Wind	風
 	Window title bar	ウィンドウのタイトルバー
+	Wipe	ワイプ
+	With	同時
+	With Previous	直前の動作と同時
 	With:	置換後:
-	Wrap text in shape	図形内にテキストを折り返す
-	Wrap Text in Shape	図形内にテキストを折り返す
+	WordArt style {n}	装飾文字スタイル {n}
+	Wrap Text in Shape	図形内でテキストを折り返す
+	Wrap text in shape	図形内でテキストを折り返す
+	X Rotation	X 回転
+	Y Rotation	Y 回転
+	Your name (comments)	名前 (コメント用)
 	Your name (comments):	名前 (コメント):
+	Z Rotation	Z 回転
+	Zig zag	ジグザグ
+	Zigzag	ジグザグ
+	Zoom and Rotate	ズームと回転
 	Zoom level	ズームレベル
+	Zoom on	ズーム オン
 	Zoom to	ズーム倍率
+	Zoom…	ズーム…
+	[No Sound]	[サウンドなし]
+	[Stop Previous Sound]	[前のサウンドを停止]
+	a dictionaries folder	辞書フォルダー
+	e.g. 1-3, 5	例: 1-3, 5
+	in	in
+	nothing to print: no presentation is open	印刷するものがありません: プレゼンテーションが開かれていません
+	open a presentation first	先にプレゼンテーションを開いてください
+	open the presentation to compare first	先に比較するプレゼンテーションを開いてください
+	picking a Diagram picture needs the desktop app	図解の画像の選択にはデスクトップアプリが必要です
+	pt	pt
+	size (pt)	サイズ (pt)
+	tOGGLE cASE	大文字と小文字を反転
+	updates are handled by the browser: reload the page	更新はブラウザーで管理されています。ページを再読み込みしてください
+	{char}  Bullet	{char}  箇条書き記号
+	{color} hex	{color} (16 進)
+	{kind} (click to change)	{kind} (クリックで変更)
+	{label} color	{label} の色
 	{label} value	{label} の値
+	{language} (not checked)	{language} (未チェック)
+	{name}  (dictionary)	{name} (辞書)
+	{name} Slide Master	{name} スライドマスター
 	{name} options	{name} のオプション
+	{n} pt glow	{n} pt 光彩
+	{path} — this file can't be found	{path} — このファイルが見つかりません
+	{radius} pt glow	{radius} pt 光彩
+	{radius} pt soft edges	{radius} pt ソフトエッジ
+	{title} — Edited	{title} — 編集済み
+	“{font}” isn't used explicitly.	「{font}」は明示的に使用されていません。
+	“{name}”	「{name}」
+	“{name}” is not available yet.	「{name}」はまだ利用できません。
+	■ Stop	■ 停止
+	▶ Play All	▶ すべて再生
+	▶ Play From	▶ ここから再生
+	◀ Previous	◀ 前へ
+	◉ on	◉ オン
+	✏ on	✏ オン
+@plural	First {n} slide|First {n} slides	最初の {n} スライド
+@plural	Inserted {n} slide|Inserted {n} slides	{n} スライドを挿入しました
+@plural	Replaced {n} occurrence.|Replaced {n} occurrences.	{n} 件を置換しました。
+@plural	{name} ({n} slide)|{name} ({n} slides)	{name} ({n} スライド)
+@plural	{n} Column|{n} Columns	{n} 列
+@plural	{n} Slide|{n} Slides	{n} スライド
+@plural	{n} contributor|{n} contributors	{n} 人の貢献者
+@plural	{n} presentation|{n} presentations	{n} 件のプレゼンテーション
+dash style	Dash	破線

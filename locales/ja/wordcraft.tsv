@@ -15,56 +15,79 @@
 	(All)	(すべて)
 	(Custom)	(ユーザー設定)
 	(no style)	(スタイルなし)
-	(no suggestions)	（候補なし）
-	(none)	(なし)
+	(no suggestions)	(候補なし)
 	(normal text)	(標準テキスト)
-	(not matched)	（未対応）
-	(picture or object)	（画像またはオブジェクト）
+	(not matched)	(一致なし)
+	(picture or object)	(画像またはオブジェクト)
+	*Bold* and _italic_ as real formatting	*太字* と _斜体_ を実際の書式に変換
 	0 or More Characters	0 文字以上の文字列
 	1. Formatting restrictions	1. 書式の制限
 	1.5 Line Spacing	1.5 行
 	1/4 Em Space	1/4 em スペース
+	100%	100%
+	1×2 Empty Matrix	1×2 空行列
+	1×3 Empty Matrix	1×3 空行列
 	2. Editing restrictions	2. 編集の制限
+	2×1 Empty Matrix	2×1 空行列
+	2×2 Determinant	2×2 行列式
+	2×2 Empty Matrix	2×2 空行列
+	2×2 Identity Matrix	2×2 単位行列
+	2×2 Identity Matrix (sparse)	2×2 単位行列 (疎)
+	2×2 Matrix in Brackets	角括弧付き 2×2 行列
+	2×2 Matrix in Double Bars	二重縦線付き 2×2 行列
+	2×2 Matrix in Parentheses	丸括弧付き 2×2 行列
+	2×3 Empty Matrix	2×3 空行列
 	3-D	立体
 	3. Start enforcement	3. 保護の開始
+	3×1 Empty Matrix	3×1 空行列
+	3×2 Empty Matrix	3×2 空行列
+	3×3 Empty Matrix	3×3 空行列
+	3×3 Identity Matrix	3×3 単位行列
+	3×3 Identity Matrix (sparse)	3×3 単位行列 (疎)
 	<< Less	<< 表示を減らす
 	<< Remove	<< 削除
-	a drawing canvas can't be ungrouped	描画キャンバスはグループ解除できません
-	a drawing canvas can't go inside a text box	描画キャンバスはテキスト ボックス内に配置できません
+	<<Selection in document>>	<<文書内の選択範囲>>
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	メイン辞書と併用するカスタム辞書ファイル (.dic またはプレーンテキスト)。空欄の場合は custom-dictionary.txt を使用します。
 	A file dialog is already open.	ファイル ダイアログが既に開いています。
 	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Rust でゼロから書かれた、無料のオープンソース ワープロです。\nArtCraft チームの Crafting Apps のひとつです。
-	a group holding Word ink can't be ungrouped yet	Word のインクを含むグループはまだグループ解除できません
 	A mail merge field	差し込み用のフィールド
 	A numbered sequence (figures, tables…)	連番 (図、表…)
 	A password is required to open this document.	この文書を開くにはパスワードが必要です。
 	A table of contents	目次
+	A window for “{name}” could not be opened, so that document has no window.	“{name}” のウィンドウを開けなかったため、この文書にはウィンドウがありません。
+	A xor B	A xor B
 	A, B, C, …	A, B, C, …
-	a, b, c, …	a, b, c, …
+	APA	APA
+	ASAP	至急
+	AaBbCcDd	AaBbCcDd
 	AaBbYyZz	AaBbYyZz あア亜
 	About	情報
 	About WordCraft	WordCraft について
 	Above Chart	グラフの上
 	Above the item	項目の上
+	Above/below	上下
+	Absolute value cases	絶対値の場合分け
 	Accent	アクセント
 	Accent Gradient	アクセントのグラデーション
 	Accent with Reflection	アクセントと反射
 	Accent {n}	アクセント {n}
+	Accents	アクセント記号
 	Accept	承諾
 	Accept All Changes	すべての変更を承諾
+	Accept All Changes and Stop Tracking	すべての変更を承諾して記録を停止
 	Accept This Change	この変更を承諾
+	Accept and Move to Next	承諾して次へ移動
 	Accessed on	アクセス日
 	Accessibility Pane	アクセシビリティ ウィンドウ
+	Accessibility findings	アクセシビリティの検出結果
 	Account	アカウント
+	Acute	鋭アクセント
 	Add >>	追加 >>
-	Add a comment	コメントを追加
-	Add a Table	表を追加
-	Add at least one field.	フィールドを1つ以上追加してください。
+	Add Blank Paragraphs Between	間に空段落を追加
 	Add Chart Element	グラフ要素の追加
 	Add Condition	条件の追加
 	Add Field	フィールドの追加
 	Add Font…	フォントの追加…
-	Add gradient stop	分岐点を追加
-	Add line numbering	行番号を追加する
 	Add New Source…	新しい資料文献の追加…
 	Add Object to Selection	オブジェクトを選択範囲に追加
 	Add Pen	ペンの追加
@@ -72,11 +95,19 @@
 	Add Series	系列の追加
 	Add Shape	図形の追加
 	Add Space Before Paragraph	段落前に間隔を追加
+	Add Text	テキストの追加
+	Add a Table	表を追加
+	Add a language	言語を追加
+	Add a language…	言語を追加…
+	Add a period with double-space	スペース 2 回でピリオドを入力
+	Add at least one field.	フィールドを 1 つ以上追加してください。
+	Add gradient stop	分岐点を追加
+	Add line numbering	行番号を追加する
 	Add space between Asian and Latin text	アジア文字と欧文の間隔を空ける
 	Add space between Asian text and numbers	アジア文字と数字の間隔を空ける
 	Add tab stop at:	タブ位置を追加:
-	Add Text	テキストの追加
 	Add the chapter number	章番号を付ける
+	Add to AutoCorrect	オートコレクトに追加
 	Add to Document	文書に追加
 	Add to Quick Access Toolbar	クイック アクセス ツール バーに追加
 	Add to Style Gallery	スタイル ギャラリーに追加
@@ -92,16 +123,24 @@
 	Address	住所
 	Address Block	住所ブロック
 	Address labels	宛名ラベル
+	Address part	住所要素
+	Address parts	住所要素
 	Address:	アドレス:
 	Address\nBlock	住所ブロック
 	Advanced	詳細
 	Advanced Find	高度な検索
 	Advanced Find…	高度な検索…
+	Advanced Properties…	詳細プロパティ…
+	Afrikaans	アフリカーンス語
+	After	後
 	After:	段落後:
 	Agents	エージェント
+	Agents can't open or save files: there is no agent folder. Choose one below.	エージェントはファイルを開いたり保存したりできません。エージェントフォルダーが未設定です。下で選択してください。
+	Agents can't open or save files: {error}	エージェントはファイルを開いたり保存したりできません: {error}
 	Agents connected to WordCraft can show you messages through the Assistant. Muted, they're told you'd rather not.	WordCraft に接続したエージェントは、アシスタントを通じてメッセージを表示できます。ミュートすると、エージェントには受け取りたくないことが伝えられます。
-	Ah, Latin. The language of deadlines.	おっ、ラテン語。しめ切り直前によく使われる言語ですね。
-	Ah, the editing phase. My favourite. Very decisive.	おっ、編集の時間ですね。わたしのお気に入りです。決めるのが早い。
+	Ah, Latin. The language of deadlines.	おっ、ラテン語。締め切り直前によく使われる言語ですね。
+	Ah, the editing phase. My favourite. Very decisive.	おっ、編集の時間ですね。わたしのお気に入りです。思い切りがいいですね。
+	Albanian	アルバニア語
 	Align	配置
 	Align Bottom Center	下揃え (中央)
 	Align Bottom Left	下揃え (左)
@@ -114,47 +153,61 @@
 	Align Top Right	上揃え (右)
 	Aligned at:	配置位置:
 	Alignment	配置
+	All - Linear	すべて - 行形式
+	All - Professional	すべて - 整形形式
 	All Borders	格子
-	All caps	すべて大文字
 	All Commands	すべてのコマンド
-	All documents based on the Normal template?	通常テンプレートを基にしたすべての文書?
 	All Fonts	すべてのフォント
 	All Levels	すべてのレベル
 	All Markup	すべての変更履歴
+	All caps	すべて大文字
+	All documents based on the Normal template?	通常テンプレートを基にしたすべての文書?
 	All pages in the range	範囲内のすべてのページ
 	All symbol sets	すべての記号セット
 	All system fonts are already available.	すべてのシステムフォントは既に使用可能です。
-	Allow hanging punctuation	句読点のぶら下げを行う
 	Allow Latin text to wrap in the middle of a word	欧文を単語の途中で折り返す
+	Allow hanging punctuation	句読点のぶら下げを行う
 	Allow line breaks	改行を許可する
 	Allow row to break across pages	ページ間で行を分割する
 	Alphabetical	アルファベット順
 	Alt Text	代替テキスト
-	Alt text	代替テキスト
 	Alt Text Pane	代替テキスト ウィンドウ
+	Alt text	代替テキスト
 	Alt:	代替テキスト:
 	Alt\nText	代替\nテキスト
-	an agent	エージェント
+	An installed Language pack is used after this folder.	インストール済みの言語パックは、このフォルダーの後に参照されます。
 	And	かつ
+	Angle Brackets	山括弧
+	Angle Brackets with Separator	区切り付き山括弧
+	Angle Brackets with Two Separators	2 重区切り付き山括弧
+	Angola	アンゴラ
 	Animate the caret (it glides and fades)	カーソルをアニメーション表示する（滑らかに移動してフェードする）
+	Animation effects are turned off because the window is drawn using software rendering.	ソフトウェアレンダリングでウィンドウを描画しているため、アニメーション効果は無効です。
 	Animation effects:	アニメーション効果:
+	Annotation Reference	注釈参照
+	Annotation Subject	注釈の件名
+	Annotation Text	注釈テキスト
 	Annoying	しつこく
 	Another file	別のファイル
 	Any Character	任意の 1 文字
 	Any Digit	任意の数字
-	Any field	任意のフィールド
 	Any Letter	任意の英字
+	Any field	任意のフィールド
 	Anyone can open this document. Encrypt it with a password to keep it private.	この文書は誰でも開けます。パスワードで暗号化すると内容を保護できます。
 	Anyone who opens the document will need this password.	この文書を開くすべての人にこのパスワードが必要になります。
-	Apply as you type	入力中に適用
+	Applies the next time WordCraft starts.	次回の WordCraft 起動時に適用されます。
 	Apply Asian line-breaking rules (kinsoku)	アジア文字の禁則処理を行う
-	Apply formatting to:	書式の適用先:
 	Apply Style	スタイルを適用
 	Apply Styles	スタイルを選んで適用
-	Arabic	アラビア
+	Apply as you type	入力中に適用
+	Apply formatting to:	書式の適用先:
+	Apply to the whole document	文書全体に適用
+	Arabic	アラビア語
 	Arch Down	下向きアーチ
 	Arch Up	上向きアーチ
 	Area	面
+	Argentina	アルゼンチン
+	Armenian	アルメニア語
 	Arrange	配置
 	Arrange All	整列
 	Arrange\nAll	整列
@@ -162,8 +215,8 @@
 	Artistic Effects	アート効果
 	As Recommended	推奨順
 	As you type	入力中
-	Asian text font:	アジア文字のフォント:
 	Asian Typography	アジア文字の組版
+	Asian text font:	アジア文字のフォント:
 	Assign	割り当て
 	Assistant	アシスタント
 	Assistant Suggestions	アシスタントの提案
@@ -173,27 +226,20 @@
 	Atmosphere	大気
 	Attach Template	テンプレートの添付
 	Attach…	添付…
+	Australia	オーストラリア
+	Austria	オーストリア
+	Auto orientation	自動向き
 	AutoCorrect	オートコレクト
 	AutoCorrect Options	オートコレクトのオプション
+	AutoCorrect Options…	オートコレクトのオプション…
 	AutoFit	自動調整
-	AutoFit behavior	自動調整
 	AutoFit Column by Double-Clicking	ダブルクリックで列の幅を自動調整
 	AutoFit Contents	文字列の幅に合わせる
+	AutoFit Window	ウィンドウ幅に合わせる
+	AutoFit behavior	自動調整
 	AutoFit to contents	文字列の幅に合わせる
 	AutoFit to window	ウィンドウ幅に合わせる
-	AutoFit Window	ウィンドウ幅に合わせる
 	AutoFormat As You Type	入力オートフォーマット
-	Automatic ({language})	自動（{language}）
-	Automatic ({region})	自動 ({region})
-	Automatic bulleted lists	箇条書き (自動)
-	Automatic follows your system's language. Menus and commands change; your documents don't.	「自動」はシステムの言語に従います。メニューとコマンドの表示が変わり、文書の内容は変わりません。
-	Automatic numbered lists	段落番号 (自動)
-	Automatic Table 1 (3 levels)	自動目次 1（3 レベル）
-	Automatic Table 2 (2 levels)	自動目次 2（2 レベル）
-	Automatically hyphenate document	文書を自動的にハイフネーションする
-	Automatically Update Document Styles	文書のスタイルを自動的に更新
-	Automatically update document styles	文書のスタイルを自動的に更新する
-	AutoSave	自動保存
 	AutoSave documents you have saved in WordCraft	WordCraft で保存した文書を自動保存する
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	自動保存できませんでした: {error}。文書を保存し直すと、自動保存が再開します。
 	AutoSave isn't available in the browser: it can't write to your files. Save downloads a copy.	ブラウザーでは自動保存を使えません（ファイルに書き込めないため）。保存するとコピーがダウンロードされます。
@@ -201,74 +247,132 @@
 	AutoSave saves every change to the file (needs a saved document)	自動保存は変更のたびにファイルへ保存します（保存済みの文書が必要です）
 	AutoSave writes your changes to the file a moment after you stop typing.	自動保存は、入力を止めて少したつと変更をファイルに書き込みます。
 	AutoText	定型句
+	Automatic ({language})	自動 ({language})
+	Automatic ({region})	自動 ({region})
+	Automatic Table 1 (3 levels)	自動目次 1 (3 レベル)
+	Automatic Table 2 (2 levels)	自動目次 2 (2 レベル)
+	Automatic bulleted lists	箇条書き (自動)
+	Automatic follows your system's language. Menus and commands change; your documents don't.	「自動」はシステムの言語に従います。メニューとコマンドの表示が変わり、文書の内容は変わりません。
+	Automatic numbered lists	段落番号 (自動)
+	Automatically Update Document Styles	文書のスタイルを自動的に更新
+	Automatically add words to list (First Letter)	自動的にリストへ単語を追加 (先頭文字)
+	Automatically add words to list (INitial CAps)	自動的にリストへ単語を追加 (先頭 2 文字の大文字)
+	Automatically as you type	入力時に自動で変換
+	Automatically hyphenate document	文書を自動的にハイフネーションする
+	Automatically update document styles	文書のスタイルを自動的に更新する
+	B4 (JIS)   10.12" × 14.33"	B4 (JIS)   10.12" × 14.33"
+	B5 (JIS)   7.17" × 10.12"	B5 (JIS)   7.17" × 10.12"
 	Balloons	吹き出し
-	Banded Columns	縞模様（列）
-	Banded Rows	縞模様（行）
+	Banded Columns	縞模様 (列)
+	Banded Rows	縞模様 (行)
 	Base text:	親文字:
 	Based on: {style}	基準: {style}
+	Baseline Dots	ベースラインドット
 	Basic Cycle	基本循環
 	Basic List	基本リスト
+	Basic Math	基本数学
 	Basic Matrix	基本マトリックス
-	Basic Process	基本ステップ
+	Basic Process	基本プロセス
 	Basic Pyramid	基本ピラミッド
 	Basic Radial	基本放射
 	Basic Venn	基本ベン図
+	Bayes' rule	ベイズの定理
+	Before	前
 	Before:	段落前:
 	Beginning of Word	単語の先頭
 	Behind Text	背面
+	Belarus	ベラルーシ
+	Belarusian	ベラルーシ語
+	Belgium	ベルギー
 	Below text	本文の直後
 	Below the item	項目の下
 	Between	段落の間
 	Bibliography	参考文献
 	Binary assets added	追加したバイナリ アセット
 	Binary assets removed	削除したバイナリ アセット
+	Binomial Coefficient	二項係数
+	Binomial Coefficient (angle)	二項係数 (山括弧)
+	Binomial Coefficient with Angle Brackets	山括弧付き二項係数
+	Binomial expansion of (x+a)ⁿ	(x+a)ⁿ の二項展開
 	Blank	空白
-	Blank (Three Columns)	空白（3 列）
-	Blank document	白紙の文書
+	Blank (Three Columns)	空白 (3 列)
 	Blank Page	空白のページ
+	Blank document	白紙の文書
 	Block\nAuthors	作成者のブロック
 	Blue:	青:
 	Body Text	本文
+	Body text in a short paragraph to show spacing.	間隔を確認するための短い本文段落です。
 	Bold choice. Ctrl+Z is right there if you need it.	なかなかの選択ですね。必要なら Ctrl+Z はすぐそこです。
+	Bolivia	ボリビア
 	Book	書籍
+	Book Title	書籍タイトル
 	Book title	書籍名
+	Booklets: duplex on the short edge. Blank pages are added at the end.	小冊子: 短辺とじで両面印刷します。末尾に白紙ページが追加されます。
 	Bookmark	ブックマーク
 	Bookmark name:	ブックマーク名:
-	Border lines	罫線
+	Bookmark text	ブックマークテキスト
+	Bookmark:	ブックマーク:
+	Bookmarks	ブックマーク
 	Border Painter	罫線の書式設定
+	Border lines	罫線
 	Border\nPainter	罫線の書式設定
 	Borders	罫線
 	Borders and Shading	罫線と網かけ
 	Borders and Shading…	罫線と網かけ…
+	Bosnia and Herzegovina	ボスニア・ヘルツェゴビナ
+	Bosnian	ボスニア語
 	Both Sides	両側
 	Bottom Border	下罫線
 	Bottom Left Cell	左下のセル
 	Bottom Margin	下余白
-	Bottom of Page	ページの下部
 	Bottom Right Cell	右下のセル
+	Bottom of Page	ページの下部
 	Box	囲み
+	Boxed Formula	囲み数式
+	Boxed Formula (example)	囲み数式 (例)
+	Boxed Formulas	囲み数式
+	Braces	波括弧
+	Braces with Separator	区切り付き波括弧
 	Bracket	かっこ
+	Brackets	角括弧
+	Brackets with Separators	区切り付き角括弧
+	Brazil	ブラジル
 	Break Link	リンクの解除
 	Breaks	区切り
+	Breve	ブレーヴェ
+	Bright Green	明るい緑
+	Brighter +20%	明るく +20%
+	Brightness, contrast and sharpness	明るさ、コントラスト、シャープ
 	Bring Forward	前面へ移動
 	Browse in WordCraft…	WordCraft で参照…
 	Building Block Gallery Content Control	構成要素ギャラリー コンテンツ コントロール
+	Built in	内蔵
 	Built-In	組み込み
+	Built-in Heading styles	組み込みの見出しスタイル
 	Built-in style	組み込みスタイル
 	Built-in styles can't be deleted.	組み込みスタイルは削除できません。
+	Bulgarian	ブルガリア語
 	Bullet	行頭文字
 	Bullet Library	行頭文字ライブラリ
+	Bullet character	箇条書き記号
 	Bullets	箇条書き
 	By author	校閲者別
+	CONFIDENTIAL	社外秘
+	Cabo Verde	カーボベルデ
 	Calendar	カレンダー
 	Can't be deleted	削除できない
+	Can't find a command? Press Alt+Q and type what you want to do.	コマンドが見つかりませんか? Alt+Q を押して実行したい操作を入力してください。
 	Can't find a command? Press {key} and type what you want to do.	コマンドが見つかりませんか? {key} を押して、やりたいことを入力してください。
-	can't split at the first row	先頭の行では表を分割できません
+	Canada	カナダ
+	Cancel printing	印刷をキャンセル
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	この画面ではキャンセルを確認できませんでした。プリンタードライバーがジョブを処理中の可能性があります。システムの印刷キューに表示されている場合は、そちらでキャンセルしてください。
 	Canvas Member	キャンバス内の図形
+	Cap type	線端の種類
 	Capitalize Each Word	各単語の先頭を大文字にする
 	Capitalize first letter of sentences	文の先頭文字を大文字にする
 	Capitalize first letter of table cells	表のセルの先頭文字を大文字にする
 	Capitalize names of days	曜日の先頭文字を大文字にする
+	Capitalize the first word of a sentence	文頭の単語を大文字にする
 	Caption	図表番号
 	Caption Numbering	図表番号の書式
 	Caption text	図表番号の文字列
@@ -277,15 +381,22 @@
 	Careful, any further back and we'll undo the invention of paper.	気をつけて。これ以上戻ると、紙の発明まで元に戻してしまいます。
 	Caret Character	キャレット記号
 	Case changes	大文字/小文字の変更
+	Cases (Three Conditions)	場合分け (3 条件)
+	Cases (Two Conditions)	場合分け (2 条件)
+	Cases and Stacks	場合分けと積上
+	Catalan	カタルーニャ語
+	Catalan (Valencian)	カタルーニャ語 (バレンシア語)
 	Categories	カテゴリ
 	Categories:	分類:
 	Category {n}	カテゴリ {n}
+	Ceiling	天井関数
 	Cell	セル
 	Cell Margins	セルの余白
 	Cell Size	セルのサイズ
 	Cell\nMargins	セルの余白
 	Center	中央揃え
 	Center Glow	中央の光彩
+	Centered as Group	グループとして中央揃え
 	Change Case	大文字/小文字の変換
 	Change Chart Type	グラフの種類の変更
 	Change Colors	色の変更
@@ -296,55 +407,84 @@
 	Change Picture…	図の変更…
 	Change Shape	図形の変更
 	Change Structure	構造の変更
+	Change in y over change in x	x の変化量に対する y の変化量
 	Change to Display	別行表示に変更
 	Change to Inline	行内表示に変更
-	Change\nChart Type	グラフの種類\nの変更
+	Change to Level 1	レベル 1 に変更
+	Change to Level 2	レベル 2 に変更
+	Change to Level 3	レベル 3 に変更
+	Change to Level 4	レベル 4 に変更
+	Change to Level 5	レベル 5 に変更
+	Change to Level 6	レベル 6 に変更
+	Change to Level 7	レベル 7 に変更
+	Change to Level 8	レベル 8 に変更
+	Change to Level 9	レベル 9 に変更
+	Change to Level {n}	レベル {n} に変更
+	Change to:	修正候補:
+	Change\nChart Type	グラフの\n種類の変更
 	Change\nColors	色の\n変更
 	Changed lines:	変更された行:
 	Changes	変更箇所
+	Change…	変更…
 	Chapter 1	第 1 章
 	Chapter in a book	書籍の章
 	Chapters begin at:	章の開始:
 	Character Border	文字の罫線
-	Character code:	文字コード:
-	Character in Range	範囲内の文字
-	Character level	文字単位
 	Character Position	文字位置
 	Character Scale	文字の拡大/縮小
 	Character Shading	文字の網かけ
 	Character Spacing	文字間隔
+	Character code:	文字コード:
+	Character in Range	範囲内の文字
+	Character level	文字単位
 	Character spacing	文字間隔
 	Character style	文字スタイル
 	Characters	文字
-	Characters (no spaces)	文字数（スペースを含めない）
-	Characters (with spaces)	文字数（スペースを含める）
+	Characters (no spaces)	文字数 (スペースを含めない)
+	Characters (with spaces)	文字数 (スペースを含める)
 	Characters per line:	1 行の文字数:
 	Chart	グラフ
 	Chart Design	グラフのデザイン
 	Chart Layouts	グラフのレイアウト
 	Chart Title	グラフ タイトル
-	charts and diagrams can't be moved or resized yet	グラフと図はまだ移動やサイズ変更ができません
+	Chart data	グラフデータ
+	Chart types	グラフの種類
+	Check	チェック
 	Check Accessibility	アクセシビリティ チェック
+	Check Again	再チェック
 	Check Box Content Control	チェック ボックス コンテンツ コントロール
 	Check Compatibility	互換性チェック
-	Check for Errors	エラーのチェック
 	Check Spelling as You Type	入力時にスペル チェックを行う
+	Check box	チェックボックス
+	Check for Errors	エラーのチェック
+	Check for\nUpdates…	更新を\n確認…
 	Check spelling as you type	入力中にスペル チェックを行う
 	Check\nAccessibility	アクセシビリティ チェック
-	Checked styles are allowed:	チェックしたスタイルを使用可能:
+	Checked styles are allowed:	チェックしたスタイルを許可:
 	Checked symbol	オンの記号
+	Checking for updates…	更新を確認中…
 	Chevron Down	下向き山形
 	Chevron Up	上向き山形
-	Chinese (Simplified)	中国語（簡体字）
-	Chinese (Traditional)	中国語（繁体字）
+	Chicago	Chicago
+	Chile	チリ
+	China	中国
+	Chinese (Simplified)	中国語 (簡体字)
+	Chinese (Traditional)	中国語 (繁体字)
+	Choose List Item	リスト項目を選択
 	Choose a command	コマンドを選択
 	Choose a shortcut	ショートカットを選択
-	Choose List Item	リスト項目を選択
+	Choose date	日付を選択
+	Choose item	項目を選択
 	Choose the sheet that holds the recipients.	宛先が入っているシートを選んでください。
 	Circle	円
+	Circle area from its radius	半径から求める円の面積
+	Circled Dot	丸付きドット
+	Circled Plus	丸付きプラス
+	Circled Times	丸付き乗算
+	Citation Provider	引用プロバイダー
 	Citation Style	引用文献のスタイル
 	Citations	引用文献
-	Citations & Bibliography	引用文献と文献目録
+	Citations & Bibliography	引用文献と参考文献
 	Clear All Formatting	すべての書式をクリア
 	Clear Character Formatting	文字の書式をクリア
 	Clear Character Style	文字スタイルをクリア
@@ -358,18 +498,21 @@
 	Clipboard Contents	クリップボードの内容
 	Clipboard Items	クリップボードの項目
 	Clipboard Pane	クリップボード ウィンドウ
+	Close Document	文書を閉じる
 	Close Equation	数式を閉じる
 	Close Header and Footer	ヘッダーとフッターを閉じる
 	Close Outline View	アウトライン表示を閉じる
-	Close Outline\nView	アウトライン表示\nを閉じる
+	Close Outline\nView	アウトライン\n表示を閉じる
+	Close\nOutline View	アウトライン表示を\n閉じる
 	Clustered Bar	集合横棒
 	Clustered Column	集合縦棒
-	cm	cm
 	Col #:	段:
 	Collapse	折りたたみ
 	Collapse Selection	選択範囲を縮小
 	Collate copies	部単位で印刷
 	Collect entries from:	項目の取得元:
+	Colombia	コロンビア
+	Colon Equal	コロン等号
 	Color model:	カラー モデル:
 	Color only	色のみ
 	Color: {color}	色: {color}
@@ -388,15 +531,24 @@
 	Combo Box Content Control	コンボ ボックス コンテンツ コントロール
 	Commands	コマンド
 	Commas	カンマ
-	Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text.	PDF、印刷、画像では各ページの横にコメントと変更履歴を表示し、Web ページ、Markdown、テキストでは末尾にコメント一覧を付けます。
+	Comment edits paused. Reopen the comment with the draft.	コメントの編集を一時停止しました。下書き付きでコメントを再度開いてください。
 	Comments Pane	コメント ウィンドウ
+	Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text.	PDF、印刷、画像では各ページの横にコメントと変更履歴を表示し、Web ページ、Markdown、テキストでは末尾にコメント一覧を付けます。
+	Common Accent Objects	よく使うアクセント記号
+	Common Brackets	よく使う括弧
+	Common Fractions	よく使う分数
+	Common Functions	よく使う関数
+	Common Large Operators	よく使う大型演算子
+	Common Operator Structures	よく使う演算子構造
+	Common Operators	よく使う演算子
+	Common Radicals	よく使う根号
+	Common Subscripts and Superscripts	よく使う上付き・下付き文字
 	Communication	コミュニケーション
 	Community\nDiscord	コミュニティ\nDiscord
 	Compact	コンパクト
-	Company	会社
 	Compare Documents	文書の比較
 	Compare to	比較する値
-	Compared: {changes} changes	比較しました: 変更 {changes} 件
+	Compared: {changes} changes	比較完了: 変更 {changes} 件
 	Comparing with another file needs the desktop app.	別のファイルとの比較にはデスクトップ版が必要です。
 	Comparison settings	比較の設定
 	Compress Pictures	図の圧縮
@@ -405,65 +557,104 @@
 	Conference paper	会議論文
 	Confirm password:	パスワードの確認:
 	Connect Shapes	図形をつなぐ
+	Connection sites	接続ポイント
 	Container Title	掲載元の名前
-	Content Control at Selection	選択位置のコンテンツ コントロール
 	Content Control Properties	コンテンツ コントロールのプロパティ
+	Content Control at Selection	選択位置のコンテンツ コントロール
+	Content controls	コンテンツコントロール
 	Contents can't be edited	内容を編集できない
 	Context	コンテキスト
+	Context Menu	コンテキストメニュー
+	Contextual Tabs	コンテキストタブ
 	Continue from previous section	前のセクションから続ける
+	Continue without restoring	復元せずに続行
 	Continuous	現在の位置から開始
 	Continuous numbering	通し番号
+	Contour Integral	周回積分
+	Contour Integral with Limits	上下限付き周回積分
+	Contour Integral with Stacked Limits	上下積上付き周回積分
+	Contour Integrals	周回積分
 	Controls	コントロール
 	Conversions	変換
+	Convert Indents to Spaces	インデントをスペースに変換
+	Convert Line Breaks to Paragraphs	改行を段落に変換
 	Convert Notes	注の変換
+	Convert Spaces to Indentation	スペースをインデントに変換
 	Convert Text to Table	文字列を表にする
 	Convert Text to Table…	文字列を表にする…
+	Convert between built-up and linear form	整形形式と行形式を切り替え
 	Convert to Shapes	図形に変換
 	Convert to Text	表の解除
+	Coproduct	余積
+	Coproduct with Limits	上下限付き余積
+	Coproduct with Lower Limit	下限付き余積
+	Coproduct with Subscript-Superscript Limits	添字上下限付き余積
 	Copy Formatting	書式のコピー
-	Copy of the text a bookmark marks	ブックマークの文字列
 	Copy Styles	スタイルのコピー
+	Copy of the text a bookmark marks	ブックマークの文字列
 	Copy to	コピー先
 	Copyright	著作権記号
 	Copyright Sign	著作権記号
-	Correct accidental usage of cAPS LOCK key	Caps Lock キーの押し間違いを修正する
+	Corporate Author	団体著者
 	Correct TWo INitial CApitals	先頭 2 文字の大文字を修正する
+	Correct accidental usage of cAPS LOCK key	Caps Lock キーの押し間違いを修正する
 	Corrections	修整
+	Cosecant Function	余割関数
+	Cosine 2x	cos 2x
+	Cosine Function	余弦関数
+	Costa Rica	コスタリカ
+	Cotangent Function	余接関数
+	Could not check for updates:\n{error}	更新を確認できませんでした:\n{error}
+	Could not save the preferences: {error}	環境設定を保存できませんでした: {error}
 	Couldn't download {name}: {error}	{name} をダウンロードできませんでした: {error}
+	Couldn't get the list of languages: {error}	言語一覧を取得できませんでした: {error}
+	Couldn't install: {error}	インストールできませんでした: {error}
 	Couldn't make WordCraft the default: {error}	WordCraft を既定のアプリにできませんでした: {error}
 	Couldn't open {path}: {error}	{path} を開けませんでした: {error}
+	Couldn't remove: {error}	削除できませんでした: {error}
+	Couldn't save {name}, so it is still open and nothing was lost: {error}	{name} を保存できなかったため、開いたままになっています。内容は失われていません: {error}
+	Couldn't turn on downloading: {error}	ダウンロードを有効にできませんでした: {error}
 	Count by:	増分:
 	Count words in text boxes and notes	テキスト ボックス、脚注、文末脚注の単語も数える
 	Courtesy Title	敬称
 	Cover Page	表紙
 	Craft	クラフト
-	Create a Style	スタイルの作成
-	Create an interactive outline of your document.\n\nIt's a great way to keep track of where you are or quickly move your content around.\n\nTo get started, go to the Home tab and apply Heading styles to the headings in your document.	文書の対話型アウトラインを作成します。\n\n今どこを編集しているかを把握したり、内容をすばやく移動したりするのに便利です。\n\nまず [ホーム] タブで、文書の見出しに見出しスタイルを適用してください。
 	Create Graphic	グラフィックの作成
 	Create Link	リンクの作成
 	Create New Style	新しいスタイルの作成
 	Create Source	資料文献の作成
+	Create a Style	スタイルの作成
+	Create an interactive outline of your document.\n\nIt's a great way to keep track of where you are or quickly move your content around.\n\nTo get started, go to the Home tab and apply Heading styles to the headings in your document.	文書の対話型アウトラインを作成します。\n\n今どこを編集しているかを把握したり、内容をすばやく移動したりするのに便利です。\n\nまず [ホーム] タブで、文書の見出しに見出しスタイルを適用してください。
 	Croatian	クロアチア語
 	Crop	トリミング
+	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	ページ上の切り抜きは回転していない画像で動作します。先に回転を 0° にするか、切り抜き欄を使ってください
 	Cross-reference	相互参照
+	Cross-reference text:	相互参照テキスト:
 	Cross-reference:	相互参照:
-	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} で新しいページを始められます。ページが変わるまで Enter を押し続けるより、ずっとスマートです。
-	{key} finds and replaces text, formatting and special characters.	{key} で文字列、書式、特殊文字を検索して置換できます。
-	{key} turns the selected text into a link.	{key} で選択した文字列をリンクにできます。
-	{key} counts your words, characters and paragraphs.	{key} で単語数、文字数、段落数を数えられます。
+	Ctrl+Enter starts a new page. Much tidier than pressing Enter until it happens.	Ctrl+Enter で新しいページを開始できます。Enter を連打するよりずっと整います。
+	Ctrl+H finds and replaces text, formatting and special characters.	Ctrl+H でテキスト、書式、特殊文字を検索・置換できます。
+	Ctrl+K turns the selected text into a link.	Ctrl+K で選択したテキストをリンクにできます。
+	Ctrl+Shift+G counts your words, characters and paragraphs.	Ctrl+Shift+G で単語数、文字数、段落数をカウントできます。
+	Cuba	キューバ
+	Cube Root	立方根
+	Current - Linear	現在の数式 - 行形式
+	Current - Professional	現在の数式 - 整形形式
+	Current Document	現在の文書
 	Current Position	現在の位置
 	Current record	現在のレコード
 	Current style: {style}	現在のスタイル: {style}
-	Curved Arrow Connector	曲線矢印コネクタ
-	Curved Connector	曲線コネクタ
-	Custom dictionary	ユーザー辞書
+	Curved Arrow Connector	曲線矢印コネクター
+	Curved Connector	曲線コネクター
+	Custom Document Properties	カスタム文書プロパティ
 	Custom Margins…	ユーザー設定の余白…
-	Custom mark:	独自の記号:
-	Custom range	ページ範囲を指定
-	Custom size	ユーザー定義サイズ
+	Custom Properties	カスタムプロパティ
 	Custom Table of Contents…	ユーザー設定の目次…
 	Custom Watermark	ユーザー設定の透かし
 	Custom Watermark…	ユーザー設定の透かし…
+	Custom dictionary	ユーザー辞書
+	Custom mark:	独自の記号:
+	Custom range	ページ範囲を指定
+	Custom size	ユーザー定義サイズ
 	Customize	ユーザー設定
 	Customize Keyboard	キーボードのユーザー設定
 	Customize Quick Access Toolbar	クイック アクセス ツール バーのユーザー設定
@@ -472,111 +663,170 @@
 	Customize the Ribbon…	リボンのユーザー設定…
 	Customize…	ユーザー設定…
 	Cycle	循環
+	Cyprus	キプロス
 	Czech	チェコ語
+	DO NOT COPY	複写厳禁
+	DOI	DOI
+	DRAFT	下書き
 	Danish	デンマーク語
+	Dark Blue	濃い青
 	Dark Mode	ダーク モード
-	Dark page (white text on black)	ダーク ページ (黒地に白い文字)
+	Dark Red	濃い赤
 	Dark Variations	暗いバリエーション
+	Dark Yellow	濃い黄
+	Dark page (white text on black)	ダーク ページ (黒地に白い文字)
 	Dark with Shadow	暗い色と影
+	Darker −20%	暗く −20%
 	Darkroom	暗室
+	Dash type	破線の種類
 	Data Labels	データ ラベル
 	Date & Time	日付と時刻
-	Date formats:	日付の形式:
 	Date Picker Content Control	日付選択コンテンツ コントロール
+	Date formats:	日付の形式:
 	Day	日
 	Decimal	小数点揃え
+	Decorative Text	装飾文字
+	Decorative Text Styles	装飾文字のスタイル
 	Decorative objects only add visual interest: screen readers skip them.	装飾用のオブジェクトは見た目を整えるだけなので、スクリーン リーダーは読み上げません。
 	Decrease Font Size	フォント サイズの縮小
 	Decrease Indent	インデントを減らす
 	Deep	ディープ
+	Default (field language)	既定 (フィールドの言語)
+	Default Paragraph Font	既定の段落フォント
+	Default format saved.	既定の書式を保存しました。
 	Default formatting	既定の書式
 	Default tab stops:	既定のタブ間隔:
 	Define New Bullet	新しい行頭文字の定義
+	Define New Bullet…	新しい行頭文字の定義…
 	Define New Multilevel List	新しいアウトラインの定義
 	Define New Multilevel List…	新しいアウトラインの定義…
 	Define New Number Format	新しい番号書式の定義
 	Deflate	収縮
+	Delete All Comments in Document	文書内のすべてのコメントを削除
+	Delete All Resolved Comments	解決済みのコメントをすべて削除
 	Delete Around Caret in Equation	数式内でカーソル周辺を削除
 	Delete Back in Equation	数式内で前を削除
+	Delete Blank Paragraphs	空段落を削除
+	Delete Blank Paragraphs in the Whole Document	文書全体の空段落を削除
 	Delete Bookmark	ブックマークの削除
 	Delete Cells	セルの削除
 	Delete Clipboard Item	クリップボードの項目を削除
 	Delete Columns	列の削除
 	Delete Comment	コメントの削除
-	Delete in Equation	数式内で削除
-	Delete Label	ラベル削除
+	Delete Label	ラベルの削除
 	Delete Next Word	次の単語を削除
+	Delete Previous Sentence	前の文を削除
 	Delete Previous Word	前の単語を削除
 	Delete Rows	行の削除
 	Delete Selected Ink	選択したインクを削除
 	Delete Style	スタイルの削除
 	Delete Table	表の削除
 	Delete Table Style	表スタイルの削除
+	Delete in Equation	数式内で削除
 	Deletions:	削除された箇所:
 	Delivery address:	宛先:
+	Delta Equal To	デルタ等号
+	Delta over arrow	矢印上のデルタ
 	Demote	レベル下げ
 	Demote to Body Text	本文に設定
-	Describe what this object shows, for people who can't see it.	このオブジェクトが示す内容を、見ることができない人のために説明してください。
-	Describe what this table shows, for people who can't see it.	この表が示す内容を、見ることができない人のために説明してください。
+	Derivative as a limit	極限としての導関数
+	Describe what this object shows, for people who can't see it.	見えない人のために、このオブジェクトの内容を説明してください。
+	Describe what this table shows, for people who can't see it.	見えない人のために、この表の内容を説明してください。
 	Design	デザイン
 	Design Mode	デザイン モード
 	Detach Template	テンプレートの解除
 	Detect language automatically	言語を自動的に検出する
 	Developer	開発
-	development build	開発ビルド
 	Diagonal	対角線
+	Diagonal Dots	斜めドット
+	Diagram	図解
+	Diagram Design	図解のデザイン
+	Diagram Styles	図解のスタイル
 	Dictate	ディクテーション
 	Dictionaries	辞書
 	Dictionaries folder:	辞書フォルダー:
+	Dictionary file:	辞書ファイル:
+	Dictionary files	辞書ファイル
 	Different First Page	先頭ページのみ別指定
 	Different Odd & Even Pages	奇数/偶数ページ別指定
+	Differential	微分
+	Differential theta	微分 θ
+	Differential x	微分 x
+	Differential y	微分 y
+	Differentials	微分記号
 	Direct formatting	直接の書式
 	Directory	ディレクトリ
+	Discard recovery copy	復元用コピーを破棄
+	Discard the recovery copy of {name}?	{name} の復元用コピーを破棄しますか?
+	Discard…	破棄…
 	Discord community	Discord コミュニティ
 	Display for Review	変更内容の表示
+	Display server:	ディスプレイサーバー:
 	Display text	表示テキスト
 	Distance from text	本文からの距離
 	Distance from text:	本文からの距離:
 	Distribute Columns	列の幅を揃える
-	Distribute letters	文字を均等に配置
 	Distribute Rows	行の高さを揃える
+	Distribute letters	文字を均等に配置
 	Distribute spacing	間隔を均等に配置
 	Distributed	均等割り付け
 	Do Not Check Spelling or Grammar	スペル チェックと文章校正を行わない
-	Do not check spelling or grammar	スペルチェックと文章校正を行わない
 	Do Not Show in TOC	目次に表示しない
+	Do not check spelling or grammar	スペル チェックと文章校正を行わない
 	Do you want to save changes to {name}?	{name} への変更を保存しますか?
+	Dock Left	左にドッキング
+	Dock Right	右にドッキング
 	Document End	文書の末尾
-	Document Formatting	ドキュメントの書式設定
+	Document Formatting	文書の書式設定
 	Document Grid	文書グリッド
 	Document Information	文書の情報
-	Document name	ドキュメント名
 	Document Property	文書のプロパティ
 	Document Start	文書の先頭
-	Document template:	文書テンプレート:
 	Document Text	文書のテキスト
 	Document Title	文書のタイトル
+	Document name	文書名
+	Document template:	文書テンプレート:
 	Document1	文書 1
 	Document\nPreferences	文書の\n設定
 	Documents you open will show up here.	開いた文書がここに表示されます。
 	Does not contain	含まない
-	DOI	DOI
+	Dominican Republic	ドミニカ共和国
 	Don't add space between paragraphs of the same style	同じスタイルの段落間に間隔を追加しない
 	Don't capitalize after:	次の後は大文字にしない:
 	Don't hyphenate	ハイフネーションなし
-	Don't read Zotero, Mendeley or EndNote citations and bibliographies	Zotero、Mendeley、EndNote の引用と参考文献は読み上げません
+	Don't read Zotero, Mendeley or EndNote citations and bibliographies	Zotero、Mendeley、EndNote の引用と参考文献を読み込まない
 	Don't show me this tip again	このヒントを今後表示しない
+	Don't show this again	今後表示しない
 	Dot dash	一点鎖線
 	Dot-dash	一点鎖線
 	Dot-dot-dash	二点鎖線
 	Double	二重線
+	Double Bar	二重バー
 	Double Closing Quote	二重引用符 (閉じ)
+	Double Dot	二重ドット
+	Double Integral	二重積分
+	Double Integral with Limits	上下限付き二重積分
+	Double Integral with Stacked Limits	上下積上付き二重積分
+	Double Left Arrow with Text Above	上に文字付き二重左矢印
+	Double Left Arrow with Text Below	下に文字付き二重左矢印
+	Double Left Right Arrow with Text Above	上に文字付き二重左右矢印
+	Double Left Right Arrow with Text Below	下に文字付き二重左右矢印
 	Double Opening Quote	二重引用符 (開き)
+	Double Right Arrow with Text Above	上に文字付き二重右矢印
+	Double Right Arrow with Text Below	下に文字付き二重右矢印
 	Double Spacing	2 行
+	Double Square Brackets	二重角括弧
 	Double Strikethrough	二重取り消し線
-	Double strikethrough	二重取り消し線
 	Double Underline	二重下線
+	Double Vertical Bars	二重縦線
+	Double strikethrough	二重取り消し線
+	Double summation	二重総和
 	Doughnut	ドーナツ
+	Download fetches the dictionary from LibreOffice's dictionary collection into the dictionaries folder. Each keeps its own licence (GPL, LGPL or MPL) and stays a separate file that WordCraft only reads.	LibreOffice の辞書コレクションから辞書をダウンロードし、辞書フォルダーに保存します。各辞書は独自のライセンス (GPL、LGPL、または MPL) を保持し、WordCraft が読み取るだけの別ファイルとして保存されます。
+	Download the font. If it comes as a .zip file, unpack it.	フォントをダウンロードします。.zip ファイルの場合は展開してください。
+	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	ダウンロードはオフです。「言語を追加…」または「インストール」をクリックするとオンになり、WordCraft が GitHub から言語パックとフォントをダウンロードします。
+	Downloading the {language} dictionary…	{language} 辞書をダウンロード中…
+	Downloading…	ダウンロード中…
 	Draft	下書き
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	四角形をドラッグして表を描くか、セルを横切る線を引いて分割します。Esc で終了します。
 	Draw Ink	インクで描く
@@ -586,13 +836,15 @@
 	Drawing Tools	描画ツール
 	Drawing\nCanvas	描画キャンバス
 	Drop Cap	ドロップ キャップ
-	Drop cap	ドロップ キャップ
 	Drop Cap Options…	ドロップ キャップのオプション…
-	drop caps can't go in a table	ドロップキャップは表の中に入れられません
+	Drop cap	ドロップ キャップ
 	Drop-Down List Content Control	ドロップダウン リスト コンテンツ コントロール
 	Dropped	本文内に表示
 	Drops all formatting and pastes plain text.	書式をすべて取り除き、プレーン テキストとして貼り付けます。
+	Dutch, Nederlands or nl	オランダ語、Nederlands または nl
 	E-mail Messages	電子メール
+	East	東
+	Ecuador	エクアドル
 	Edit Comment	コメントを編集
 	Edit Data	データの編集
 	Edit Document	文書の編集
@@ -601,55 +853,72 @@
 	Edit Field…	フィールドの編集…
 	Edit Footer	フッターの編集
 	Edit Header	ヘッダーの編集
-	Edit Individual Documents…	個々のドキュメントを編集…
+	Edit Individual Documents…	個々の文書を編集…
 	Edit Items	項目の編集
-	Edit Recipient List	アドレス帳の編集
+	Edit Recipient List	宛先リストの編集
 	Edit Source	資料文献の編集
 	Edit\nData	データの\n編集
-	Edit\nRecipient List	アドレス帳の編集
+	Edit\nRecipient List	宛先リストの編集
 	Edited	編集済み
 	Editing endnote	文末脚注を編集中
 	Editing footnote	脚注を編集中
 	Editing header/footer	ヘッダー/フッターを編集中
 	Editing in this document is restricted.	この文書の編集は制限されています。
+	Editing is blocked in Viewing mode.	閲覧モードでは編集できません。
 	Editing — edit the document directly	編集 — 文書を直接編集します
 	Edition	版
 	Editor	エディター
 	Effects	文字飾り
+	Egypt	エジプト
+	El Salvador	エルサルバドル
 	Elbow Arrow Connector	カギ線矢印コネクタ
 	Elbow Connector	カギ線コネクタ
-	Em Dash	エム ダッシュ
+	Em Dash	em ダッシュ
 	Em Space	em スペース
 	Emboss	浮き出し
+	Emphasis	強調
+	Emphasis Mark	傍点
+	Empty Matrices	空行列
 	En Dash	en ダッシュ
 	En Space	en スペース
 	Enclose Characters	囲い文字
 	Enclosure	囲い
 	Encrypt with Password	パスワードを使用して暗号化
 	Encrypt with Password…	パスワードを使用して暗号化…
+	End of Word	単語の末尾
 	End of document	文書の最後
 	End of section	セクションの最後
-	End of Word	単語の末尾
+	Endnote Reference	文末脚注参照
+	Endnote Text	文末脚注テキスト
 	Endnotes	文末脚注
 	Endnotes to footnotes	文末脚注を脚注に変換
-	English (Australia)	英語（オーストラリア）
-	English (Canada)	英語（カナダ）
-	English (India)	英語（インド）
-	English (Ireland)	英語（アイルランド）
-	English (New Zealand)	英語（ニュージーランド）
-	English (South Africa)	英語（南アフリカ）
-	English (United Kingdom)	英語（英国）
-	English (United States)	英語（米国）
+	English (Australia)	英語 (オーストラリア)
+	English (Canada)	英語 (カナダ)
+	English (India)	英語 (インド)
+	English (Ireland)	英語 (アイルランド)
+	English (New Zealand)	英語 (ニュージーランド)
+	English (South Africa)	英語 (南アフリカ)
+	English (United Kingdom)	英語 (英国)
+	English (United States)	英語 (米国)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	英語、この文書の言語、およびインストール済みのすべての言語パックです。言語パックにはスペル チェック用の辞書とハイフネーションが含まれます。
 	Engrave	浮き彫り
 	Enlarge symbol	記号を拡大
 	Enter a number.	数値を入力してください。
+	Enter bookmark name:	ブックマーク名を入力:
 	Enter formatting for number:	番号の書式:
 	Enter in Equation	数式内で Enter
 	Enter page number:	ページ番号を入力:
+	Entire caption	図表番号全体
 	Entry marked.	項目を登録しました。
 	Envelope #10	封筒 #10
+	Envelope #10   4.12" × 9.50"	封筒 #10   4.12" × 9.50"
+	Envelope Address	封筒の宛先
+	Envelope DL   4.33" × 8.66"	封筒 DL   4.33" × 8.66"
+	Envelope Return	封筒の差出人
 	Envelope size:	封筒サイズ:
 	Envelopes	封筒
+	Equal Equal	二重等号
+	Equal by Definition	定義による等号
 	Equal column width	段の幅を均等にする
 	Equal to	等しい
 	Equals:	等しい値:
@@ -658,11 +927,16 @@
 	Equation Info	数式の情報
 	Equation Number	数式番号
 	Equation Options	数式のオプション
+	Equation frame	数式枠
+	Equation options	数式オプション
+	Equatorial Guinea	赤道ギニア
 	Erase Ink	インクを消す
 	Errors ({n})	エラー ({n})
+	Esperanto	エスペラント語
 	Estonian	エストニア語
-	Even Banded Columns	偶数の縞模様（列）
-	Even Banded Rows	偶数の縞模様（行）
+	Euler's identity	オイラーの等式
+	Even Banded Columns	偶数の縞模様 (列)
+	Even Banded Rows	偶数の縞模様 (行)
 	Even Page	偶数ページから開始
 	Every change is recorded as a tracked change.	すべての変更が変更履歴として記録されます。
 	Every command is available to scripts and AI agents: run `wordcraft-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	すべてのコマンドはスクリプトと AI エージェントから利用できます。`wordcraft-cli mcp` で MCP サーバーを起動するか、`--control <port>` を付けてアプリを起動すると JSON 制御チャネルが使えます。
@@ -672,73 +946,91 @@
 	Exactly {n}	固定値 {n}
 	Exceptions (optional)	例外 (省略可能)
 	Exceptions…	例外…
+	Executive   7.25" × 10.50"	エグゼクティブ   7.25" × 10.50"
 	Existing File or Web Page	既存のファイル/Web ページ
-	Expand	拡大
+	Exit Focus	集中モードを終了
+	Exit Focus (Esc)	集中モードを終了 (Esc)
 	Expand or Collapse Heading	見出しの展開/折りたたみ
-	Export	エクスポート
-	Export a copy to share (PDF, Word document)	共有用にコピーをエクスポート（PDF、Word 文書）
-	Export Page as PNG	ページを PNG としてエクスポート
-	Export PDF	PDF にエクスポート
-	Exported {path}	{path} にエクスポートしました
+	Exponential	指数関数
+	Exponential series	指数級数
+	Export Page as PNG	ページを PNG として書き出し
+	Export a copy to share (PDF, Word document)	共有用にコピーを書き出し (PDF、Word 文書)
+	Exported {path}	{path} に書き出しました
 	Extend Selection	選択範囲の拡張
 	Extend Selection by Units	単位ごとに選択範囲を拡張
-	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} で直前の操作を繰り返せます。見出し 10 個の書式設定も、1 クリックと 9 回のキー操作で完了。
-	{key} checks the spelling and grammar of the whole document.	{key} で文書全体のスペル チェックと文章校正を行います。
+	Extra space	追加スペース
+	F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps.	F4 で直前の操作を繰り返せます。10 個の見出しの書式設定も、1 回のクリックと 9 回のキー操作で済みます。
+	F7 checks the spelling and grammar of the whole document.	F7 で文書全体のスペルと文法をチェックできます。
 	Faster: {command} is {key} on the keyboard.	時短ワザ: {command} はキーボードの {key} でできます。
-	Field code:	フィールド コード:
+	Field Code	フィールドコード
 	Field Codes	フィールド コード
+	Field code:	フィールド コード:
+	Field codes	フィールドコード
 	Field codes:	フィールド コード:
 	Field name	フィールド名
 	Field name:	フィールド名:
 	Field names must be different.	フィールド名は重複できません。
-	Field names:	フィールドの名前:
+	Field names:	フィールド名:
 	Field:	フィールド:
 	Field…	フィールド…
 	Figure	図
 	File locations	ファイルの場所
 	File name:	ファイル名:
-	File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here.	[ファイル] › [新規] の [個人用] に、ここにある .dotx と .dotm のテンプレートが表示されます。[Word テンプレートとして保存] はここから始まります。
+	File type	ファイルの種類
+	File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here.	[ファイル] › [新規] の [個人用] に、ここにある .dotx と .dotm のテンプレートが表示されます。[Word テンプレートとして保存] でも最初にこのフォルダーが開きます。
 	Fill	塗りつぶし
 	Fill color:	塗りつぶしの色:
 	Filling in forms	フォームへの入力
 	Film	映画
-	Filter and Sort	フィルターと並べ替え
 	Filter Recipients	宛先のフィルター
-	Find in list:	リスト内を検索:
+	Filter and Sort	フィルターと並べ替え
 	Find Next Editable Region	次の編集可能な範囲を検索
 	Find Previous	前を検索
 	Find Recipient	宛先の検索
-	Find What Expression	検索した式
-	Find What Text	検索した文字列
+	Find What Expression	検索する式
+	Find What Text	検索する文字列
+	Find in list:	リスト内を検索:
 	Find what:	検索する文字列:
+	Find “{text}” in the document	文書内で “{text}” を検索
 	Find:	検索:
 	Finding printers…	プリンターを検索しています…
 	Finish & Merge	完了と差し込み
 	Finish &\nMerge	完了と差し込み
 	Finished	完了
+	Finland	フィンランド
 	Finnish	フィンランド語
 	First Column	最初の列
-	First line	最初の行
-	First line:	最初の行:
 	First Name	名
 	First Record	最初のレコード
+	First line	最初の行
+	First line:	最初の行:
 	First row of data contains column headers	データの先頭行を列見出しとして使う
 	Fit	サイズに合わせる
+	Fit One Page	1 ページに収める
+	Fit\nOne Page	1 ページに\n収める
 	Fix Position on Page	ページ上で位置を固定する
 	Fixed Column Width	列の幅を固定する
+	Flat OpenDocument Text (*.fodt)	フラット OpenDocument テキスト (*.fodt)
+	Float	フローティング
+	Floor	床関数
+	Folder path	フォルダーパス
 	Follow number with:	番号に続く文字:
 	Font Color	フォントの色
-	Font color	フォントの色
-	Font color:	フォントの色:
 	Font Dialog	フォント ダイアログ
 	Font Size	フォント サイズ
+	Font color	フォントの色
+	Font color:	フォントの色:
 	Font: {font}	フォント: {font}
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	フォントにはライセンス条件があります。ダウンロードページで配布元の条件を確認し、各自で遵守してください。
 	Font…	フォント…
 	Footer	フッター
+	Footnote Reference	脚注参照
+	Footnote Text	脚注テキスト
 	Footnote and Endnote	脚注と文末脚注
 	Footnotes	脚注
 	Footnotes and endnotes	脚注と文末脚注
 	Footnotes to endnotes	脚注を文末脚注に変換
+	For which item:	対象項目:
 	Format	書式
 	Format Page Numbers	ページ番号の書式設定
 	Format Page Numbers…	ページ番号の書式設定…
@@ -759,64 +1051,96 @@
 	Forward	早送り
 	Fraction	分数
 	Fractions (1/2) as fraction characters (½)	分数 (1/2) を分数文字 (½) に
-	French (France)	フランス語（フランス）
+	Frames and effects	枠線と効果
+	France	フランス
+	French (France)	フランス語 (フランス)
 	From Bottom Left Corner	左下の角から
 	From Bottom Right Corner	右下の角から
 	From Center	中央から
-	From text:	本文からの距離:
 	From Top Left Corner	左上の角から
 	From Top Right Corner	右上の角から
-	from Unicode (hex)	Unicode (16 進)
+	From text:	本文からの距離:
 	From {name}	{name} から
 	From:	開始:
-	Full page of the same label	同じラベルで 1 ページ全体
+	Full Saturation 100%	最大彩度 100%
 	Full Screen	全画面表示
 	Full Screen View	全画面ビュー
+	Full page of the same label	同じラベルで 1 ページ全体
 	Full\nScreen	全画面\n表示
-	Fun fact: a blank page is just a draft that hasn't been told yet.	ちなみに: 白紙とは、まだ何も言われていない下書きのことです。
+	Fun fact: a blank page is just a draft that hasn't been told yet.	豆知識: 白紙とは、まだ語られていないだけの下書きです。
 	Function	関数
+	GB/T 7714	GB/T 7714
+	GOST (name sort)	GOST (名前順)
+	GOST (title sort)	GOST (タイトル順)
+	Galician	ガリシア語
 	Gallery	ギャラリー
 	General	全般
-	German (Germany)	ドイツ語（ドイツ）
-	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	Georgian	ジョージア語
+	German (Germany)	ドイツ語 (ドイツ)
+	Germany	ドイツ
+	Get the Missing Fonts	不足フォントを取得
+	Get the Missing Fonts…	不足フォントを取得…
+	Get the list of languages again	言語一覧を再取得
+	Gets the list of Language packs, then this language's pack if there is one.	言語パックの一覧を取得し、この言語のパックがあれば続けて取得します。
+	Getting the list of languages…	言語一覧を取得中…
 	Glow	光彩
 	Glow Colors	光彩の色
 	Go Back	前の編集位置に戻る
 	Go To	ジャンプ
-	Go to	移動
 	Go To (⌘⌥G)	ジャンプ (⌘⌥G)
+	Go To…	ジャンプ…
+	Go to	移動
 	Go to Record	レコードへ移動
 	Go to what:	移動先:
-	Go To…	ジャンプ…
-	Gone! Like it was never written. Mostly because it now wasn't.	消えた! 最初から書かれなかったみたいに。というか、今は本当に書かれていないんですけど。
+	Gone! Like it was never written. Mostly because it now wasn't.	消えた! 最初から書かれていなかったみたいに。というか、今は本当に書かれていないんですけど。
 	Good afternoon	こんにちは
 	Good evening	こんばんは
 	Good morning	おはようございます
 	Grab bag	ランダム表示
 	Gradient fill	グラデーションの塗りつぶし
 	Gradient stops	グラデーションの分岐点
+	Grammar built in	文法チェック内蔵
 	Graphic	図
+	Grave	重アクセント
+	Gray 0%	グレー 0%
+	Gray-25%	グレー 25%
+	Gray-50%	グレー 50%
 	Greater than	より大きい
 	Greater than or equal	以上
 	Greek	ギリシャ語
+	Greek Letters	ギリシャ文字
 	Green:	緑:
 	Greeting Line	あいさつ文
 	Greeting\nLine	あいさつ文
+	Grid Table 1 Light	グリッド表 1 (淡色)
+	Grid Table 4 – Blue	グリッド表 4 – 青
+	Grid Table 4 – Green	グリッド表 4 – 緑
+	Grid Table 4 – Orange	グリッド表 4 – オレンジ
+	Grid Table 4 – Purple	グリッド表 4 – 紫
 	Gridlines	グリッド線
 	Group	グループ化
+	Grouping Character Above	上のグループ化記号
+	Grouping Character Below	下のグループ化記号
 	Grow Font 1 Point	フォントを 1 ポイント拡大
+	Guatemala	グアテマラ
+	Gujarati	グジャラート語
 	H:	高さ:
+	HTML Format	HTML 形式
 	Hanging Indent	ぶら下げインデント
+	Harvard (Anglia)	Harvard (Anglia)
+	Hat	ハット
 	Header	ヘッダー
 	Header & Footer	ヘッダーとフッター
 	Header Row	タイトル行
 	Header row	見出し行あり
 	Header/Footer Position	ヘッダー/フッターの位置
 	Headers and footers	ヘッダーとフッター
+	Heading	見出し
 	Heading 1	見出し 1
 	Heading 2	見出し 2
 	Heading 3	見出し 3
 	Heading styles (levels 1–{n})	見出しスタイル (レベル 1–{n})
+	Heading text	見出しテキスト
 	Heading {n}	見出し {n}
 	Hebrew	ヘブライ語
 	Hex:	16 進数:
@@ -824,41 +1148,59 @@
 	Hidden	隠し文字
 	Hidden bookmarks	隠しブックマーク
 	Hidden text	隠し文字
+	Hidden text is not shown unless you display it.	隠し文字は表示設定を有効にしない限り表示されません。
 	Hide	非表示
 	Hide Codes	コードを隠す
-	Hide from style lists	スタイルの一覧に表示しない
 	Hide Ink	インクを隠す
-	Hide Quick Access Toolbar	クイック アクセス ツール バーを非表示にする
+	Hide Quick Access Toolbar	クイック アクセス ツールバーを非表示にする
 	Hide White Space	余白を非表示
+	Hide from style lists	スタイルの一覧に表示しない
 	Hide\nInk	インクを\n隠す
 	Hierarchy	階層構造
 	Highlight	蛍光ペン
 	Highlight Merge Fields	差し込みフィールドの強調表示
 	Highlight\nMerge Fields	差し込みフィールドの強調表示
 	Highlighter	蛍光ペン
-	Hindi	ヒンディー
+	Hindi	ヒンディー語
 	Hollow	中抜き
 	Home folder	ホーム フォルダー
+	Honduras	ホンジュラス
+	Hong Kong SAR	香港特別行政区
 	Horizontal Line	横線
 	How many pages the whole document has	文書のページ数
 	How many pages this section has	セクションのページ数
 	How many words the document holds	文書の単語数
-	HTML Format	HTML 形式
-	Hue:	色合い:
+	Hue:	色相:
+	Hungarian	ハンガリー語
 	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	このフォルダーの Hunspell .aff と .dic ファイル (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) は、システムのものより優先して使われます。
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder.	このフォルダー内の Hunspell ファイル (.aff および .dic: pl_PL, pt_BR, it_IT, hr_HR, tr_TR) はシステムのものより優先して使用されます。\nインストール済みの言語パックはこのフォルダーの次に使用されます。
+	Hyperbolic Cosecant Function	双曲線余割関数
+	Hyperbolic Cosine Function	双曲線余弦関数
+	Hyperbolic Cotangent Function	双曲線余接関数
+	Hyperbolic Functions	双曲線関数
+	Hyperbolic Secant Function	双曲線正割関数
+	Hyperbolic Sine Function	双曲線正弦関数
+	Hyperbolic Tangent Function	双曲線正接関数
+	Hyperlink	ハイパーリンク
 	Hyphenate at:	ハイフネーション位置:
 	Hyphenate words in CAPS	大文字の単語をハイフネーションする
 	Hyphenation Options…	ハイフネーションのオプション…
 	Hyphenation zone:	ハイフネーション領域:
 	Hyphens (--) as dashes (—)	ハイフン (--) をダッシュ (—) に
+	Hypotenuse	斜辺
 	I promise it's saved. I checked. Twice.	ちゃんと保存されてますって。確かめました。2 回も。
 	I'd write something myself, but I'm all nib and no ink.	自分でも何か書きたいんですが、なにしろペン先だけで、インクが空なんです。
 	I, II, III, …	I, II, III, …
-	i, ii, iii, …	i, ii, iii, …
+	IEEE	IEEE
+	ISO 690 (author-date)	ISO 690 (著者-発行年)
+	ISO 690 (numerical)	ISO 690 (番号順)
+	Icelandic	アイスランド語
 	Icon Color	アイコンの色
 	Icons	アイコン
+	Identity Matrices	単位行列
 	If…Then…Else	条件 (If…Then…Else)
 	If…Then…Else…	条件 (If…Then…Else)…
+	Ignore Once	1 回だけ無視
 	Ignore punctuation characters	句読点を無視する
 	Ignore web and file addresses	Web アドレスとファイル パスを無視する
 	Ignore white-space characters	空白文字を無視する
@@ -868,11 +1210,12 @@
 	Immersive	イマーシブ
 	Immersive Reader	イマーシブ リーダー
 	Immersive\nReader	イマーシブ リーダー
-	Import…	インポート…
-	In Default apps, choose WordCraft for the document types you want it to open.	既定のアプリで、WordCraft で開きたい文書の種類ごとに WordCraft を選んでください。
-	In equations, typing a name after a backslash replaces it with its symbol.	数式では、円記号 (バックスラッシュ) の後に名前を入力すると記号に置き換わります。
+	Imported 1 source	1 件の文献を読み込みました
+	Imported {n} sources	{n} 件の文献を読み込みました
+	In Default apps, choose WordCraft for the document types you want it to open.	[既定のアプリ] で、WordCraft で開きたい文書の種類ごとに WordCraft を選択してください。
 	In Front of Text	前面
 	In Line with Text	行内
+	In equations, typing a name after a backslash replaces it with its symbol.	数式では、円記号 (バックスラッシュ) の後に名前を入力すると記号に置き換わります。
 	In margin	余白に表示
 	In the margin	余白に表示
 	Include label and number	ラベルと番号を含める
@@ -881,13 +1224,19 @@
 	Increase Font Size	フォント サイズの拡大
 	Increase Indent	インデントを増やす
 	Indent	インデント
+	Indent Leading Spaces	先頭スペースをインデント化
+	Indent from left	左からのインデント
 	Indent from left:	左インデント:
 	Indentation	インデント
 	Indented	インデント
 	Indents	インデント
 	Indents and Spacing	インデントと間隔
+	Indents to Leading Spaces	インデントを先頭スペースに変換
 	Index	索引
+	Index Heading	索引見出し
 	Index and Tables	索引と目次
+	Index {n}	索引 {n}
+	India	インド
 	Indonesian	インドネシア語
 	Initial column width:	列の幅の初期値:
 	Initials:	イニシャル:
@@ -899,9 +1248,9 @@
 	Ink\nReplay	インクの再生
 	Inline	行内
 	Input Format	入力形式
-	Insert a new equation (Alt+=)	新しい数式を挿入 (Alt+=)
 	Insert Above	上に行を挿入
 	Insert Below	下に行を挿入
+	Insert Blank Paragraphs Between	間に空段落を挿入
 	Insert Caption	図表番号の挿入
 	Insert Caption…	図表番号の挿入…
 	Insert Chart	グラフの挿入
@@ -909,6 +1258,7 @@
 	Insert Columns to the Left	左に列を挿入
 	Insert Columns to the Right	右に列を挿入
 	Insert Date Field	日付フィールドの挿入
+	Insert Diagram	図解を挿入
 	Insert Endnote	文末脚注の挿入
 	Insert Footnote	脚注の挿入
 	Insert Hyperlink	ハイパーリンクの挿入
@@ -917,7 +1267,6 @@
 	Insert Merge Field	差し込みフィールドの挿入
 	Insert Merge\nField	差し込みフィールドの挿入
 	Insert New Equation	新しい数式の挿入
-	Insert one text or another, depending on a field's value.	フィールドの値に応じて、どちらかのテキストを挿入します。
 	Insert Page Field	ページ フィールドの挿入
 	Insert Right	右に列を挿入
 	Insert Row or Column by Clicking	クリックで行または列を挿入
@@ -933,10 +1282,14 @@
 	Insert Table of Figures	図表目次の挿入
 	Insert Table…	表の挿入…
 	Insert Time Field	時刻フィールドの挿入
+	Insert a new equation (Alt+=)	新しい数式を挿入 (Alt+=)
+	Insert one text or another, depending on a field's value.	フィールドの値に応じて、どちらかのテキストを挿入します。
+	Insert reference to:	参照先:
 	Insert\nAbove	上に行を挿入
 	Insert\nCaption	図表番号の挿入
 	Insert\nCitation	引用文献の挿入
 	Insert\nFootnote	脚注の挿入
+	Inserted	挿入済み
 	Insertions and Deletions	挿入と削除
 	Insertions:	挿入された箇所:
 	Inside Borders	内側の罫線
@@ -945,28 +1298,73 @@
 	Inside:	内側:
 	Inspect Document	ドキュメント検査
 	Inspect Styles at Selection	選択箇所のスタイルを調べる
+	Install	インストール
+	Install ({size})	インストール ({size})
+	Install Language Pack	言語パックをインストール
+	Install spelling ({size})	スペル チェックをインストール ({size})
+	Installed	インストール済み
+	Installing turns on downloading of fonts and Language packs from GitHub.	インストールを行うと、GitHub からのフォントおよび言語パックのダウンロードが有効になります。
+	Installing… {percent}%	インストール中… {percent}%
 	Institution	機関
 	Integral	積分
+	Integral of e^(−x²)	e^(−x²) の積分
+	Integral with Limits	上下限付き積分
+	Integral with Stacked Limits	上下積上付き積分
+	Integrals	積分
+	Intense Emphasis	強い強調
+	Intense Quote	強い引用
+	Intense Reference	強い参照
 	Interface language:	表示言語:
 	Interface size:	表示サイズ:
 	Interface theme:	表示テーマ:
 	Interface\nTheme	表示テーマ
 	Internet addresses as links	インターネットのアドレスをリンクに
-	Intersection	Intersection
+	Intersection	交差
+	Intersection with Limits	上下限付き共通部分
+	Intersection with Lower Limit	下限付き共通部分
+	Intersection with Subscript-Superscript Limits	添字上下限付き共通部分
+	Inverse	逆関数
+	Inverse Cosecant Function	逆余割関数
+	Inverse Cosine Function	逆余弦関数
+	Inverse Cotangent Function	逆余接関数
+	Inverse Functions	逆関数
+	Inverse Hyperbolic Cosecant Function	逆双曲線余割関数
+	Inverse Hyperbolic Cosine Function	逆双曲線余弦関数
+	Inverse Hyperbolic Cotangent Function	逆双曲線余接関数
+	Inverse Hyperbolic Functions	逆双曲線関数
+	Inverse Hyperbolic Secant Function	逆双曲線正割関数
+	Inverse Hyperbolic Sine Function	逆双曲線正弦関数
+	Inverse Hyperbolic Tangent Function	逆双曲線正接関数
+	Inverse Secant Function	逆正割関数
+	Inverse Sine Function	逆正弦関数
+	Inverse Tangent Function	逆正接関数
 	Ionosphere	電離圏
+	Iraq	イラク
+	Ireland	アイルランド
+	Irish	アイルランド語
 	Is blank	空白
 	Is not blank	空白ではない
 	Issue	号
 	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	手紙を書いているようですね。封筒を用意しますか? それともレター テンプレートから始めますか?
+	Italy	イタリア
+	Item Color	項目の色
+	Its dictionary couldn't be read: {reason}	辞書を読み込めませんでした: {reason}
+	Its licence limits who may use it: read the terms first.	ライセンスにより利用対象が制限されています。先に条件を確認してください。
+	Jamaica	ジャマイカ
+	Join Lines	行を結合
 	Join the ArtCraft community on Discord	Discord の ArtCraft コミュニティに参加
-	Join us on Discord: discord.gg/artcraft	Discord で参加: discord.gg/artcraft
+	Join us on Discord: discord.gg/artcraft	Discord に参加: discord.gg/artcraft
+	Jordan	ヨルダン
 	Journal	学術誌
+	Journal article	学術論文
 	Justification	配置
+	Justification of a display equation	独立数式の配置
 	Justified	両端揃え
+	Kazakhstan	カザフスタン
 	Keep Lines Together	段落を分割しない
+	Keep Text Only	テキストのみ保持
 	Keep lines together	段落を分割しない
 	Keep me around	近くにいて
-	Keep Text Only	テキストのみ保持
 	Keep the password somewhere safe: without it nobody, WordCraft included, can open the document. Leave both boxes empty to remove the password.	パスワードは安全な場所に保管してください。パスワードがないと、WordCraft を含め誰も文書を開けません。パスワードを削除するには両方のボックスを空にします。
 	Keep with Next	次の段落と分離しない
 	Keep with next	次の段落と分離しない
@@ -974,67 +1372,104 @@
 	Kerning for fonts:	カーニングを行う:
 	Keyboard shortcuts:	キーボード ショートカット:
 	Keys for this command:	このコマンドのキー:
+	Kuwait	クウェート
 	Label changes with:	変更者のラベル:
 	Label:	ラベル:
+	Language Packs	言語パック
 	Language Preferences…	言語の設定…
+	Language data	言語データ
+	Language packs	言語パック
+	Language packs aren't available in the browser	言語パックはブラウザー版では利用できません
+	Language packs aren't available in the browser.	言語パックはブラウザー版では利用できません。
+	Language packs come from a test source: {source}	言語パックはテストソースから取得されます: {source}
+	Language packs need the font store folder, and there is none on this computer.	言語パックにはフォント保存フォルダーが必要ですが、このコンピューターには存在しません。
+	Languages	言語
 	Large\nOperator	大型\n演算子
 	Largest Only	広い側のみ
 	Lasso	なげなわ
 	Lasso Select	なげなわ選択
+	Lasso selection	投げ縄選択
 	Last Column	最後の列
 	Last Modified	最終更新
 	Last Name	姓
 	Last Record	最後のレコード
 	Last, First; Last, First	姓, 名; 姓, 名
 	Latin text font:	ラテン文字のフォント:
+	Latvian	ラトビア語
+	Layout & Properties	レイアウトとプロパティ
 	Layout Summary	レイアウトの概要
 	Layouts	レイアウト
 	Leader	リーダー
-	Leave a recipient out of the merge when a field has this value.	フィールドがこの値のとき、その宛先を差し込みから除外します。
 	Leave Equation	数式を終了
+	Leave a recipient out of the merge when a field has this value.	フィールドがこの値のとき、その宛先を差し込みから除外します。
 	Leave out the date and time of comments and tracked changes when saving	保存時にコメントと変更履歴の日時を含めない
 	Leave the equation (Esc)	数式を終了 (Esc)
-	leave the equation first	先に数式から出てください
 	Leave the label out of the caption	ラベルを図表番号に含めない
+	Lebanon	レバノン
+	Left Arrow with Text Above	上に文字付き左矢印
+	Left Arrow with Text Below	下に文字付き左矢印
 	Left Border	左罫線
-	Left border	左罫線
-	Left indent	左インデント
+	Left Bracket Twice	左角括弧 ×2
 	Left Margin	左余白
 	Left Only	左側のみ
-	Left-to-right	左から右
+	Left Right Arrow Above	上の左右矢印
+	Left Right Arrow with Text Above	上に文字付き左右矢印
+	Left Right Arrow with Text Below	下に文字付き左右矢印
+	Left Subscript-Superscript	左の上付き・下付き
+	Left border	左罫線
+	Left indent	左インデント
 	Left-to-Right Text Direction	左から右への文字方向
+	Left-to-right	左から右
+	Leftwards Arrow Above	上の左向き矢印
+	Leftwards Harpoon Above	上の左向き片矢印
+	Legal   8.50" × 14.00"	リーガル   8.50" × 14.00"
 	Legal style numbering	正規形式で番号付け
 	Legend	凡例
+	Less Contrast −20%	コントラスト弱 −20%
 	Less than	より小さい
 	Less than or equal	以下
+	Letter   8.50" × 11.00"	レター   8.50" × 11.00"
 	Letter headings	文字見出し
 	Letter template	レター テンプレート
+	Letter-Like Symbols	文字様記号
 	Letters	レター
+	Level 5	レベル 5
+	Level 6	レベル 6
+	Level 7	レベル 7
+	Level 8	レベル 8
+	Level 9	レベル 9
 	Level {n}	レベル {n}
 	Levels:	レベル:
+	Licence: {licence}. Source: {source}	ライセンス: {licence}。ソース: {source}
+	Liechtenstein	リヒテンシュタイン
 	Light Variations	明るいバリエーション
 	Light with Outline	明るい色と輪郭
+	Limit	極限
+	Limit Example	極限の例
+	Limit and	極限と
 	Limit and\nLog	極限と\n対数
 	Limit consecutive hyphens to:	連続するハイフンの上限:
 	Limit formatting to a selection of styles	書式を選択したスタイルに制限する
-	Line and Page Breaks	改ページと改行
-	Line and Paragraph Spacing	行と段落の間隔
-	Line between	境界線を引く
 	Line Break	改行
-	Line breaking	行の分割
 	Line End	行末
+	Line Number	行番号
 	Line Numbering Options…	行番号のオプション…
 	Line Numbers	行番号
 	Line Spacing	行間
 	Line Spacing Options…	行間のオプション…
-	Line spacing:	行間:
 	Line Start	行頭
+	Line and Page Breaks	改ページと改行
+	Line and Paragraph Spacing	行と段落の間隔
+	Line between	境界線を引く
+	Line breaking	行の分割
+	Line spacing:	行間:
 	Linear	線形形式
 	Linear Diagonal - Bottom Left to Top Right	線形 (斜め) - 左下から右上
 	Linear Diagonal - Bottom Right to Top Left	線形 (斜め) - 右下から左上
 	Linear Diagonal - Top Left to Bottom Right	線形 (斜め) - 左上から右下
 	Linear Diagonal - Top Right to Bottom Left	線形 (斜め) - 右上から左下
 	Linear Down	線形 下方向
+	Linear Fraction	1 行表記の分数
 	Linear Left	線形 左方向
 	Linear Right	線形 右方向
 	Linear Up	線形 上方向
@@ -1052,20 +1487,40 @@
 	Linked style (paragraph and character)	リンク スタイル (段落と文字)
 	Links and References	リンクと参照
 	Link…	リンク…
+	Linux display server	Linux ディスプレイサーバー
 	List Definition	リストの定義
+	List Paragraph	箇条書き段落
+	List Table 3 – Blue	リスト表 3 – 青
+	List Table 3 – Green	リスト表 3 – 緑
+	List Table 3 – Orange	リスト表 3 – オレンジ
+	List Table 3 – Purple	リスト表 3 – 紫
 	List entries	リストの項目
 	Lit from Bottom	下から照明
 	Lit from Top	上から照明
+	Lithuanian	リトアニア語
 	Load System Installed Fonts…	インストール済みシステムフォントを読み込む…
 	Loaded {count} system fonts.	{count} 個のシステムフォントを読み込みました。
 	Local font access is not supported by your browser.	お使いのブラウザーはローカルフォントへのアクセスに対応していません。
 	Local font access was denied.	ローカルフォントへのアクセスが拒否されました。
+	Local recovery is unavailable or still loading.	ローカル復元は利用できないか、読み込み中です。
 	Location: {path}	場所: {path}
-	Lock aspect ratio	縦横比を固定する
 	Lock Fields	フィールドのロック
+	Lock aspect ratio	縦横比を固定する
+	Log	log
+	Logarithm	対数
+	Logarithm with Base	底付き対数
+	Logical AND	論理積 (AND)
+	Logical AND with Limits	上下限付き論理積
+	Logical OR	論理和 (OR)
+	Logical OR with Limits	上下限付き論理和
 	Lorem ipsum: because the real words are still at the café.	Lorem ipsum: 本物の文章は、まだカフェでのんびりしているので。
-	lowercase	小文字
-	Lum:	明るさ:
+	Lum:	輝度:
+	Luxembourg	ルクセンブルク
+	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0。Copyright (c) 2026 ArtCraft チームおよび WordCraft の貢献者。
+	MLA	MLA
+	Macao SAR	マカオ特別行政区
+	Macedonian	マケドニア語
+	Macro name:	マクロ名:
 	Macros	マクロ
 	Made from the author and year when empty	空欄なら著者と年から作成
 	Magazine or newspaper article	雑誌・新聞の記事
@@ -1073,71 +1528,88 @@
 	Mailings	差し込み文書
 	Main entry:	主項目:
 	Make WordCraft the default for Word documents…	WordCraft を Word 文書の既定のアプリにする…
-	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	リボン、メニュー、ダイアログを拡大または縮小します。自動はシステムの表示倍率に従います。100% は 1 ポイントあたり画面の 1 ピクセルです。文書のズームは別に設定します。
+	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	リボン、メニュー、ダイアログを拡大または縮小します。[自動] はシステムの表示倍率に従います。100% では 1 ポイントが画面の 1 ピクセルに相当します。文書のズームは別に設定します。
+	Malaysia	マレーシア
 	Manage Sources	資料文献の管理
 	Manage Styles	スタイルの管理
 	Manage Styles…	スタイルの管理…
 	Manual Hyphenation	手動ハイフネーション
-	Manual hyphenation is complete.	手動ハイフネーションが完了しました。
 	Manual Line Break	手動の改行
 	Manual Page Break	手動の改ページ
+	Manual hyphenation is complete.	手動ハイフネーションが完了しました。
 	Manual…	手動…
 	Many pages	複数ページ
 	Mark	登録
 	Mark All	すべて登録
-	Mark as decorative	装飾用にする
 	Mark Citation	引用文のマーク
 	Mark Entry	索引登録
 	Mark Entry…	索引登録…
-	Mark grammar errors as you type	入力中に文法の誤りに印を付ける
 	Mark Index Entry	索引登録
+	Mark as decorative	装飾用にする
+	Mark grammar errors as you type	入力中に文法の誤りに印を付ける
 	Mark selected text as:	選択した文字列の言語:
+	Mark the whole document as:	文書全体の言語設定:
 	Mark\nCitation	引用文のマーク
 	Mark\nEntry	索引登録
 	Markdown (*.md)	Markdown (*.md)
-	Match case	大文字と小文字を区別する
+	Markdown Source	Markdown ソース
+	Markdown Source takes up to 2 MB of text	Markdown ソースは最大 2 MB のテキストに対応しています
 	Match Fields	フィールドの対応
+	Match case	大文字と小文字を区別する
 	Match prefix	語頭が一致する
 	Match suffix	語尾が一致する
 	Matches: {count}	一致: {count} 件
 	Math AutoCorrect	数式オートコレクト
+	Matrices with Brackets	括弧付き行列
 	Matrix	行列
-	Maximum	Maximum
+	Maximum	最大
+	Maximum Example	最大値の例
+	Measured By	測定者
 	Measurement units:	単位:
-	Merge cells before split	分割する前にセルを結合する
 	Merge Formatting	書式を結合
 	Merge Record #	差し込みレコード番号
+	Merge cells before split	分割する前にセルを結合する
 	Mesosphere	中間圏
+	Mexico	メキシコ
+	Midline Dots	中点ドット
+	Minus Equal	マイナス等号
 	Mirror indents	左右対称のインデント
 	Mirror margins	見開きページ
 	Mirrored	見開きページ
-	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0。Copyright (c) 2026 ArtCraft チームおよび WordCraft の貢献者。
-	mm	mm
+	Missing Fonts	不足フォント
+	Missing fonts	不足フォント
 	Moderate	やや狭い
 	Modify Style	スタイルの変更
 	Modify Table Style	表スタイルの変更
 	Modify Table Style…	表スタイルの変更…
 	Modify…	変更…
 	Mon	月
+	Monaco	モナコ
+	Montenegro	モンテネグロ
 	Month	月
 	More >>	オプション >>
 	More Colors…	その他の色…
 	More Columns…	段組みの詳細設定…
 	More Commands…	その他のコマンド…
+	More Contrast +20%	コントラスト強 +20%
 	More Gradients…	その他のグラデーション…
 	More Paper Sizes…	その他の用紙サイズ…
 	More Symbols…	その他の記号…
+	More Underlines…	その他の下線…
+	More options	その他のオプション
 	More tabs	その他のタブ
 	More templates →	その他のテンプレート →
-	More Underlines…	その他の下線…
-	Move in Equation	数式内で移動
-	Move or Resize	移動またはサイズ変更
+	Morocco	モロッコ
+	Mouse wheel scroll speed:	マウスホイールのスクロール速度:
+	Move Pane: {title}	ペインの移動: {title}
 	Move Paragraph Down	段落を下へ移動
 	Move Paragraph Up	段落を上へ移動
 	Move Past Citation	引用の後ろへ移動
-	Move Past\nCitation	引用の後ろ\nへ移動
+	Move Past\nCitation	引用の後ろへ\n移動
 	Move Selected Ink	選択したインクを移動
 	Move Table by Dragging	ドラッグで表を移動
+	Move in Equation	数式内で移動
+	Move or Resize	移動またはサイズ変更
 	Move with Text	文字列と一緒に移動する
 	Moved from	移動元
 	Moved from:	移動元:
@@ -1145,40 +1617,48 @@
 	Moved to	移動先
 	Moved to:	移動先:
 	Moves	移動
+	Mozambique	モザンビーク
 	Multilevel List	アウトライン
 	Multilevel List Library	アウトライン ライブラリ
 	Multiple Pages	複数ページ
 	Mute agent messages	エージェントのメッセージをミュート
+	Muted 50%	彩度低下 50%
 	My list has	範囲の先頭行
 	Name of the file this document is saved as	文書のファイル名
 	Narrow	狭い
 	Narrow  {size} all	狭い  上下左右 {size}
+	Natural Logarithm	自然対数
 	Nature	自然
 	Navigation Pane	ナビゲーション ウィンドウ
+	Navigation views	ナビゲーション表示
+	Negated Relations	否定関係記号
+	Netherlands	オランダ
 	New Comment	新しいコメント
-	New comments and tracked changes are recorded under this name and these initials.	新しいコメントと変更履歴は、この名前とイニシャルで記録されます。
 	New Document	新規文書
-	New document	新規文書
 	New Documents Based on This Template	このテンプレートを基にした新しい文書
-	New documents based on this template	このテンプレートを基にした新しい文書
-	New documents will use this font.	新しい文書ではこのフォントが使われます。
-	New documents will use this page setup.	新しい文書ではこのページ設定が使われます。
-	New documents will use this paragraph formatting.	新しい文書ではこの段落書式が使われます。
-	New documents will use this style.	新しい文書ではこのスタイルが使われます。
-	New documents will use WordCraft's built-in formatting.	新しい文書では WordCraft の組み込みの書式が使われます。
-	New documents will use WordCraft's built-in formatting. Your saved defaults can't be recovered. Reset?	新しい文書では WordCraft の組み込みの書式が使われます。保存した既定の設定は元に戻せません。リセットしますか?
 	New Drawing Canvas	新しい描画キャンバス
 	New Entry	新しいエントリ
 	New Group	新しいグループ
 	New Label	新しいラベル
-	New Label…	ラベル名…
+	New Label…	新しいラベル…
 	New Paragraph	新しい段落
-	New shortcut:	新しいショートカット:
 	New Style…	新しいスタイル…
 	New Tab	新しいタブ
 	New Table Style	新しい表スタイル
 	New Table Style…	新しい表スタイル…
 	New Window	新しいウィンドウ
+	New Zealand	ニュージーランド
+	New blank documents are written in this language	新しい白紙の文書にはこの言語が適用されます
+	New comments and tracked changes are recorded under this name and these initials.	新しいコメントと変更履歴は、この名前とイニシャルで記録されます。
+	New document	新規文書
+	New documents based on this template	このテンプレートを基にした新しい文書
+	New documents will use WordCraft's built-in formatting.	新しい文書では WordCraft の組み込みの書式が使われます。
+	New documents will use WordCraft's built-in formatting. Your saved defaults can't be recovered. Reset?	新しい文書では WordCraft の組み込みの書式が使われます。保存した既定の設定は元に戻せません。リセットしますか?
+	New documents will use this font.	新しい文書ではこのフォントが使われます。
+	New documents will use this page setup.	新しい文書ではこのページ設定が使われます。
+	New documents will use this paragraph formatting.	新しい文書ではこの段落書式が使われます。
+	New documents will use this style.	新しい文書ではこのスタイルが使われます。
+	New shortcut:	新しいショートカット:
 	New word	新しい単語
 	New\nComment	新しいコメント
 	New\nWindow	新しいウィンドウ
@@ -1188,56 +1668,73 @@
 	Next Footnote	次の脚注
 	Next Page	次のページから開始
 	Next Record	次のレコード
-	Next Section	次へ
+	Next Section	次のセクション
 	Next Sentence	次の文
 	Next sentence	次の文
-	Nib floats over the window with tips and the occasional remark.	Nib はヒントや時々ひと言を添えて、ウィンドウの上に浮かんでいます。
+	Next sheet	次のシート
+	Nib floats over the window with tips and the occasional remark.	Nib がウィンドウの上に浮かび、ヒントやちょっとしたひと言を伝えます。
 	Nib, your assistant. Drag to move; right-click for options.	アシスタントの Nib です。ドラッグで移動、右クリックでオプション。
-	No accessibility issues found.	アクセシビリティの問題は見つかりませんでした。
+	Nicaragua	ニカラグア
 	No Border	枠なし
-	No changes (read only)	変更不可 (読み取り専用)
 	No Color	色なし
-	No contributor data was built into this copy.	このビルドには貢献者のデータが含まれていません。
-	No document is open. Create a document or open one first.	開いている文書がありません。先に文書を作成するか開いてください。
-	no equation at the caret	カーソル位置に数式がありません
-	No errors found: every merge field is in the recipient list.	エラーは見つかりませんでした。すべての差し込みフィールドが宛先リストにあります。
 	No Fill	塗りつぶしなし
-	No fill	塗りつぶしなし
 	No Glow	光彩なし
 	No Gradient	グラデーションなし
+	No Markup	変更履歴/コメントなし
+	No Outline	輪郭なし
+	No Paragraph Space	段落間隔なし
+	No Reflection	反射なし
+	No Scaling	拡大縮小なし
+	No Shadow	影なし
+	No Soft Edges	ぼかしなし
+	No Spacing	行間なし
+	No Transform	変形なし
+	No accessibility issues found.	アクセシビリティの問題は見つかりませんでした。
+	No changes (read only)	変更不可 (読み取り専用)
+	No contributor data was built into this copy.	このビルドには貢献者のデータが含まれていません。
+	No document is open. Create a document or open one first.	開いている文書がありません。先に文書を作成するか開いてください。
+	No errors found: every merge field is in the recipient list.	エラーは見つかりませんでした。すべての差し込みフィールドが宛先リストにあります。
+	No fill	塗りつぶしなし
 	No grid	グリッドなし
 	No header row	見出し行なし
 	No icons match your search.	検索に一致するアイコンはありません。
-	No Markup	変更履歴/コメントなし
+	No items to show.	表示する項目はありません。
+	No language matches your search.	検索に一致する言語はありません。
+	No languages to show yet.	表示できる言語はまだありません。
+	No line	線なし
 	No model credits were built into this copy.	このビルドにはモデルのクレジットが含まれていません。
+	No new sources in that file	そのファイルに新しい文献はありません
 	No other WordCraft windows are open.	ほかに開いている WordCraft のウィンドウはありません。
-	No Outline	輪郭なし
-	No Paragraph Space	段落間隔なし
-	No printers found. Configure a system printer or export a PDF.	プリンターが見つかりません。システムにプリンターを設定するか、PDF をエクスポートしてください。
-	No Reflection	反射なし
-	No Shadow	影なし
-	No Soft Edges	ぼかしなし
+	No printers found. Configure a system printer or export a PDF.	プリンターが見つかりません。システムにプリンターを設定するか、PDF を書き出してください。
+	No recovery copies.	復元用コピーはありません。
 	No sources yet.	資料文献はまだありません。
-	No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	{language}のスペルチェック辞書がインストールされていないため、チェックされません。WordCraft は Hunspell 辞書 {name} を WORDCRAFT_DICTIONARIES フォルダーと通常のシステムの場所から探します。
+	No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	{language} のスペルチェック辞書がインストールされていないため、チェックされません。WordCraft は Hunspell 辞書 {name} を WORDCRAFT_DICTIONARIES フォルダーとシステムの標準の場所から探します。
 	No templates match your search.	検索に一致するテンプレートはありません。
-	No Transform	変形なし
+	No watermark	透かしなし
 	No words yet. Add to Dictionary on a misspelled word puts it here.	まだ単語はありません。スペルミスの単語で [辞書に追加] を選ぶと、ここに追加されます。
 	No-Width Non Break	幅なし改行禁止
 	No-Width Optional Break	幅なし任意改行
 	Nonbreaking Hyphen	改行なしハイフン
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	この文書で不足しているフォントは、いずれも配布元から無料でダウンロードできません。
 	Normal  {size} all	標準  上下左右 {size}
-	Normal speed	標準の速度
+	Normal Indent	標準インデント
 	Normal Style	標準スタイル
+	Normal Table	標準の表
 	Normal Text	標準テキスト
 	Normal Word Document	通常の文書
+	Normal probability density	正規確率密度
+	Normal speed	標準の速度
 	North	北
-	Norwegian (Bokmål)	ノルウェー語（ブークモール）
+	Norwegian (Bokmål)	ノルウェー語 (ブークモール)
+	Norwegian (Nynorsk)	ノルウェー語 (ニーノシュク)
 	Not	否定
 	Not available right now	現在は使用できません
-	not editing an equation	数式を編集していません
+	Not available yet	まだ利用できません
 	Not equal to	等しくない
+	Not in Dictionary	辞書にない単語
+	Not installed — shown as	未インストール — 代替表示
 	Not linked: click a text box	リンクされていません: テキスト ボックスをクリックしてください
-	Not now	今はいい
+	Not now	今はしない
 	Not saved	未保存
 	Not saved yet	まだ保存されていません
 	Not set	未設定
@@ -1246,26 +1743,30 @@
 	Not {name}	{name} なし
 	Nothing	なし
 	Nothing collected yet. Items you copy or cut appear here.	まだ何もありません。コピーまたは切り取った項目がここに表示されます。
-	nothing is selected	何も選択されていません
+	Nothing of this type in the document.	文書内にこの種類の項目はありません。
 	Now used by {command}	現在の割り当て: {command}
 	Nudge	少しずつ移動
 	Num Occurrences	繰り返し回数
 	Number	番号
 	Number alignment:	番号の配置:
 	Number format	番号書式
+	Number of columns	列数
 	Number of columns:	列数:
+	Number of rows	行数
 	Number of rows:	行数:
 	Number of the page the field sits on	現在のページ番号
 	Number of the section the field sits in	現在のセクション番号
 	Number only, without the label's words	ラベルの語を除いて番号のみ
 	Number style for this level:	このレベルの番号の種類:
+	Number the equation; the number sits at the right margin (or type # then the number)	数式に番号を付け、右余白に配置 (# に続けて番号を入力しても可)
 	Numbering	段落番号
 	Numbering:	番号の付け方:
 	Numbering…	番号付け…
 	Numerals	数字
 	Numerals:	数字:
-	Odd Banded Columns	奇数の縞模様（列）
-	Odd Banded Rows	奇数の縞模様（行）
+	Object frame	オブジェクト枠
+	Odd Banded Columns	奇数の縞模様 (列)
+	Odd Banded Rows	奇数の縞模様 (行)
 	Odd Page	奇数ページから開始
 	Office	オフィス
 	Office 2003 Default	Office 2003 の既定値
@@ -1279,135 +1780,182 @@
 	Offset: Top	オフセット: 上
 	Offset: Top Left	オフセット: 左上
 	Offset: Top Right	オフセット: 右上
-	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	旧メニュー キー: Alt, {keys}。続けて入力するか、Esc キーで取り消します。
-	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	オン: 入力や矢印キーの操作でカーソルが新しい位置へ滑らかに移動し、点滅もフェードします。オフ: カーソルは瞬時に移動し、点滅は表示と非表示が切り替わるだけです。
+	Old menu keys	旧メニューキー
+	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	旧メニュー キー: Alt, {keys}。続けて入力するか、Esc キーでキャンセルします。
+	On X11, the touchpad follows the mouse wheel speed.	X11 では、タッチパッドのスクロールもマウスホイールの速度に従います。
 	On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	オン: WordCraft は [ファイル] › [ホーム] で開き、白紙の文書、テンプレート、最近使った文書を表示します。オフ: 白紙の文書を開きます。
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	オン: 入力や矢印キーの操作でカーソルが新しい位置へ滑らかに移動し、点滅もフェードします。オフ: カーソルは瞬時に移動し、点滅は表示と非表示が切り替わるだけです。
 	One	1 段
+	One Page	1 ページ
+	One half	2 分の 1
 	One label per recipient	宛先ごとに 1 枚のラベル
 	One line per item. Enter adds an item.	1 行に 1 項目。Enter キーで項目を追加します。
-	One Page	1 ページ
 	One-sided	片面
 	Only allow this kind of editing:	次の種類の編集のみを許可:
 	Only comments can be added, except in regions marked editable.	編集可能とマークされた範囲を除き、コメントの追加のみ可能です。
 	Only for the selected text	選択したテキストのみ
 	Only form fields can be filled in.	フォーム フィールドへの入力のみ可能です。
-	only in Outline view	アウトライン表示でのみ使用できます
 	Only in this document	この文書のみ
+	Only label and number	ラベルと番号のみ
+	Only text properties can be changed.	変更できるのはテキストプロパティのみです。
 	Only the allowed styles can be applied.	使用を許可されたスタイルだけを適用できます。
-	Only web (http, https) and email (mailto) links can be followed	開けるのは Web（http、https）とメール（mailto）のリンクだけです
+	Only web (http, https) and email (mailto) links can be followed	開けるのは Web (http, https) とメール (mailto) のリンクだけです
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	ダウンロードを有効にできるのはユーザーご自身のみです。ボタンを直接クリックしてください。有効になるとエージェントからインストールできます。
 	Open a document first	先に文書を開いてください
 	Open a file with WordCraft's own browser when the system file dialog doesn't appear.	システムのファイル ダイアログが表示されないときに、WordCraft 独自のブラウザーでファイルを開きます。
 	OpenDocument Text (*.odt)	OpenDocument テキスト (*.odt)
+	OpenDocument Text Template (*.ott)	OpenDocument テキストテンプレート (*.ott)
 	Opening print dialog…	印刷ダイアログを開いています…
 	Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on.	今後、.docx、.doc、.rtf、.odt ファイルと Word テンプレートを WordCraft で開きます。
-	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	設定 › 既定のアプリ を開きます。そこで .docx などの文書の種類ごとに WordCraft を選びます。
+	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	[設定] › [既定のアプリ] を開きます。そこで .docx などの文書の種類ごとに WordCraft を選びます。
 	Operator	演算子
+	Operator Structures	演算子構造
+	Operators	演算子
 	Optional Hyphen	任意指定のハイフン
 	Or	または
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft.	または、すべてのアプリ用にインストールします。フォントファイルをホームフォルダー内の .local/share/fonts フォルダーにコピーし、WordCraft を再起動してください。
+	Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft.	または、すべてのアプリ用にインストールします。各フォントファイルをダブルクリックして Font Book で「インストール」を選択し、WordCraft を再起動してください。
+	Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft.	または、すべてのアプリ用にインストールします。フォントファイルを選択し、右クリックして「インストール」を選択してから、WordCraft を再起動してください。
 	Or save a copy in another format:	または、別の形式でコピーを保存:
+	Order	順序
 	Ordinals (1st) as superscript	序数 (1st) を上付き文字に
 	Organizer	オーガナイザー
 	Organizer…	オーガナイザー…
 	Orientation	印刷の向き
 	Original document	元の文書
 	Original size	元のサイズ
+	Other Large Operators	その他の大型演算子
 	Other styles and their TOC level:	その他のスタイルと目次レベル:
 	Other:	その他:
 	Otherwise insert:	一致しなければ挿入:
 	Outline Level	アウトライン レベル
-	Outline level	アウトライン レベル
-	Outline levels	アウトライン レベル
 	Outline State	アウトラインの状態
 	Outline Tools	アウトライン ツール
+	Outline level	アウトライン レベル
+	Outline levels	アウトライン レベル
 	Outlining	アウトライン
-	Outside border	外側の罫線
 	Outside Borders	外枠
+	Outside border	外側の罫線
 	Outside:	外側:
+	Outward Brackets	外向き括弧
+	Overbar	上線
+	Overbars and Underbars	上線と下線
+	Overbrace	上中括弧
 	Overtype	上書き
 	Overtype (typing replaces the characters after the caret)	上書き (入力した文字がカーソルの後ろの文字を置き換えます)
+	Own name and code	独自の名前とコード
+	PDF document (*.pdf)	PDF 文書 (*.pdf)
 	Page Background	ページの背景
 	Page Border	ページ罫線の設定
 	Page Borders	ページ罫線
 	Page Break	改ページ
 	Page Break Before	段落前で改ページする
-	Page break before	段落前で改ページする
 	Page Breaks	改ページ
 	Page Color	ページの色
-	Page display	ページの表示
-	Page Down	下へスクロール
-	Page image (*.png)	ページ画像 (*.png)
+	Page Down	1 画面下へ
 	Page Movement	ページの移動
 	Page Number	ページ番号
 	Page Number Format	ページ番号の書式
+	Page Setup	ページ設定
+	Page Up	1 画面上へ
+	Page Width	ページ幅を基準に表示
+	Page X of Y	X / Y ページ
+	Page break before	段落前で改ページする
+	Page color	ページの色
+	Page display	ページの表示
+	Page image (*.png)	ページ画像 (*.png)
+	Page number	ページ番号
 	Page number style	ページ番号のスタイル
 	Page numbering	ページ番号
 	Page numbers at the right margin	ページ番号を右端に配置
 	Page on which a bookmarked passage falls	ブックマークのページ番号
-	Page Setup	ページ設定
 	Page title	ページ名
-	Page Up	上へスクロール
-	Page Width	ページ幅を基準に表示
 	Page width	ページ幅
-	Page X of Y	X / Y ページ
 	Page {page}	{page} ページ
 	Page\nBorders	ページ罫線
 	Page\nColor	ページの色
 	Page\nNumber	ページ番号
-	Pages like 1-3, 5	ページ指定(例: 1-3, 5)
+	Pages in the range	範囲内のページ
+	Pages like 1-3, 5	ページ指定 (例: 1-3, 5)
 	Pages of bookmark:	ブックマークのページ:
+	Pages per sheet	シートあたりのページ数
+	Panama	パナマ
+	Pane Options	ペインのオプション
 	Paper size:	用紙サイズ:
 	Paragraph Character	段落記号文字
 	Paragraph Details	段落の詳細
 	Paragraph Down	次の段落へ
 	Paragraph Mark	段落記号
-	Paragraph marks	段落記号
 	Paragraph Settings	段落の設定
 	Paragraph Spacing	段落の間隔
-	Paragraph style	段落スタイル
+	Paragraph Tools	段落ツール
 	Paragraph Up	前の段落へ
+	Paragraph marks	段落記号
+	Paragraph style	段落スタイル
+	Paragraph\nTools	段落\nツール
 	Paragraphs	段落数
 	Paragraph…	段落…
+	Paraguay	パラグアイ
+	Parentheses	丸括弧
+	Parentheses with Separator	区切り付き丸括弧
+	Partial Differential	偏微分
 	Password:	パスワード:
 	Paste (⌘V)	貼り付け (⌘V)
 	Paste All	すべて貼り付け
-	Paste as:	貼り付ける形式:
 	Paste Clipboard Item	クリップボードの項目を貼り付け
 	Paste Formatting	書式の貼り付け
-	Paste function:	関数の貼り付け:
 	Paste Special	形式を選択して貼り付け
 	Paste Special…	形式を選択して貼り付け…
+	Paste as Nested Table	入れ子の表として貼り付け
+	Paste as:	貼り付ける形式:
+	Paste function:	関数の貼り付け:
 	Paste: Keep Text Only	貼り付け: テキストのみ保持
 	Paste: Merge Formatting	貼り付け: 書式を結合
 	Pastes the clipboard's picture.	クリップボードの画像を貼り付けます。
 	Paused	一時停止中
-	PDF document (*.pdf)	PDF 文書 (*.pdf)
 	Pens	ペン
 	People	人物
 	Periodical	定期刊行物
+	Persian	ペルシア語
 	Personal	個人用
 	Personal Templates	個人用テンプレート
 	Personalize	個人設定
+	Peru	ペルー
+	Philippines	フィリピン
 	Phonetic Guide	ルビ
-	pi	pi
-	Pick a custom group (New Group makes one)	ユーザー設定グループを選んでください (新しいグループで作成できます)
+	Pi Over 2	π/2
+	Pick a custom group (New Group makes one)	ユーザー設定グループを選んでください ([新しいグループ] で作成できます)
 	Pick a field from the list	フィールドを選んでください
+	Pick a template on the desktop app	デスクトップアプリでテンプレートを選択
+	Pick the font files:	フォントファイルを選択:
+	Picked objects	選択したオブジェクト
 	Picture	画像
 	Picture Border	図の枠線
 	Picture Content Control	画像コンテンツ コントロール
 	Picture Format	図の形式
 	Picture Styles	図のスタイル
+	Picture border	画像の枠線
+	Picture source	画像のソース
+	Picture transparency	画像の透明度
+	Picture watermark	画像の透かし
 	Pictures	画像
 	Pie	円
-	Place in This Document	このドキュメント内
+	Place in This Document	この文書内
 	Placeholder text	プレースホルダー テキスト
-	Plain text (*.txt)	テキスト (*.txt)
+	Plain Table 1	標準の表 1
 	Plain Text Content Control	プレーン テキスト コンテンツ コントロール
+	Plain text (*.txt)	テキスト (*.txt)
 	Play/Pause	再生/一時停止
+	Plus Equal	プラス等号
 	Points and above	pt 以上
 	Polish	ポーランド語
-	Portuguese (Brazil)	ポルトガル語（ブラジル）
-	Portuguese (Portugal)	ポルトガル語（ポルトガル）
+	Portugal	ポルトガル
+	Portuguese (Brazil)	ポルトガル語 (ブラジル)
+	Portuguese (Portugal)	ポルトガル語 (ポルトガル)
+	Possible spelling mistake	スペルミスの可能性
 	Postal Code	郵便番号
+	Power series of (1+x)ⁿ	(1+x)ⁿ のべき級数
+	Preferred width	基準の幅
 	Preferred width:	推奨幅:
 	Preserve formatting during updates	更新時に書式を保持する
 	Preset gradients	グラデーションのプリセット
@@ -1418,45 +1966,61 @@
 	Previous Comment	前のコメント
 	Previous Field	前のフィールド
 	Previous Record	前のレコード
-	Previous Section	前へ
+	Previous Section	前のセクション
 	Previous Sentence	前の文
 	Previous sentence	前の文
-	Print Documents	ドキュメントを印刷
-	Print Documents…	ドキュメントを印刷…
-	Print failed: the printing worker stopped.	印刷に失敗しました：印刷ワーカーが停止しました。
+	Previous sheet	前のシート
+	Print Documents	文書を印刷
+	Print Documents…	文書を印刷…
+	Print Layout	印刷レイアウト
+	Print Markup	変更履歴とコメントを印刷
+	Print failed: the printing worker stopped.	印刷に失敗しました: 印刷ワーカーが停止しました。
 	Print failed: {error}	印刷できませんでした: {error}
 	Print job submitted.	印刷ジョブを送信しました。
 	Print job submitted: spooled {count} sheet(s)	印刷ジョブを送信しました: {count} 枚をスプールしました
-	Print job submitted: {receipt}	印刷ジョブを送信しました：{receipt}
-	Print Layout	印刷レイアウト
-	Print Markup	変更履歴とコメントを印刷
+	Print job submitted: {receipt}	印刷ジョブを送信しました: {receipt}
 	Print settings	印刷設定
 	Print the page color	ページの色を印刷する
 	Print to PDF	PDF に印刷
 	Print\nLayout	印刷レイアウト
 	Printer default	プリンターの既定値
 	Printer discovery failed.	プリンターの検索に失敗しました。
-	Privacy for this document	このドキュメントのプライバシー
+	Printing cancelled. Nothing was sent to the printer.	印刷をキャンセルしました。プリンターには何も送信されていません。
 	Privacy Options	プライバシー オプション
-	Privacy Settings	現在のプライバシー設定
+	Privacy Settings	プライバシー設定
+	Privacy for this document	この文書のプライバシー
 	Process	手順
+	Product	総乗
+	Product of A	A の総乗
+	Product with Limits	上下限付き総乗
+	Product with Lower Limit	下限付き総乗
+	Product with Subscript-Superscript Limits	上下添字付き総乗
+	Products and Coproducts	総乗と余積
 	Professional	2 次元形式
 	Promote	レベル上げ
 	Promote to Heading 1	見出し 1 に設定
 	Proofing	文章校正
 	Proofing Issues	文章校正の問題
 	Proofing language	文章校正の言語
+	Property names are 1–{max} characters.	プロパティ名は 1〜{max} 文字です。
+	Property values are at most {max} bytes.	プロパティ値は最大 {max} バイトです。
 	Protect Document	文書の保護
-	PRs	PR
-	pt	pt
+	Provider	プロバイダー
 	Publisher	出版社
+	Puerto Rico	プエルトリコ
 	Put the caret in a content control first.	先にカーソルをコンテンツ コントロールに置いてください。
+	Put the caret in a table first.	先に表内にカーソルを置いてください。
 	Put the default commands back on the Quick Access Toolbar?	クイック アクセス ツール バーを既定のコマンドに戻しますか?
+	Qatar	カタール
+	Quadratic Root	二次方程式の根
 	Quick Access Toolbar	クイック アクセス ツール バー
 	Quick Parts	クイック パーツ
 	Quick Tables	クイック表作成
+	Quote	引用
 	Radial	放射
 	Radical	べき乗根
+	Radical with Degree	次数付き根号
+	Radicals	根号
 	Raised/lowered	上げ/下げ
 	Read Aloud	音声読み上げ
 	Read Aloud Status	読み上げの状態
@@ -1468,26 +2032,34 @@
 	Reading Highlight	検索結果を強調表示
 	Reading Line Spacing	閲覧時の行間
 	Reading Mode	閲覧モード
+	Reading Page Color	閲覧時のページの色
 	Reading Speed	読み上げ速度
 	Reading Text Size	閲覧時の文字サイズ
 	Reads the clipboard's rich text and keeps its formatting.	クリップボードの RTF を読み込み、書式を保持します。
 	Reads the clipboard's web content and keeps its formatting.	クリップボードの Web コンテンツを読み込み、書式を保持します。
 	Recent Colors	最近使用した色
-	Recent documents to show:	表示する最近使ったドキュメントの数:
+	Recent documents to show:	表示する最近使った文書の数:
 	Recently Used Fonts	最近使用したフォント
 	Recently used symbols:	最近使った記号:
 	Recipient List	宛先リスト
 	Recipient lists	宛先リスト
+	Recipients	宛先
 	Recipients: {count}	宛先: {count}
-	Recolor a one-color picture, such as an icon	アイコンなどの単色の画像の色を変更
 	Recolor Selected Ink	選択したインクの色を変更
+	Recolor a one-color picture, such as an icon	アイコンなどの単色の画像の色を変更
+	Record	記録
 	Record Macro	マクロの記録
-	Recover	回復
-	Recover Unsaved Documents	保存されていない文書の回復
+	Records	レコード
+	Record…	記録…
+	Recover Unsaved Documents	保存されていない文書の復元
+	Recover documents	文書の復元
+	Recovery copy	復元用コピー
+	Recovery is disabled while this document has a password.	この文書にパスワードが設定されている間は、復元機能が無効になります。
 	Rectangle	四角形
 	Rectangular	四角
 	Red:	赤:
 	Reduce Hanging Indent	ぶら下げインデントを減らす
+	Reference type:	参照先の種類:
 	References	参考資料
 	Reflection	反射
 	Refresh printers	プリンターを更新
@@ -1495,53 +2067,58 @@
 	Registered	登録商標
 	Registered Sign	登録商標記号
 	Regular expressions	正規表現
-	Reject	元に戻す
-	Reject All Changes	すべての変更を元に戻す
-	Reject Change	変更を元に戻す
+	Reject	却下
+	Reject All Changes	すべての変更を却下
+	Reject All Changes and Stop Tracking	すべての変更を却下して記録を停止
+	Reject Change	変更を却下
+	Reject and Move to Next	却下して次へ進む
 	Relationship	関係
 	Relative to original picture size	元の図のサイズを基準にする
 	Relaxed	ゆったり
 	Remove Added Font	追加したフォントの削除
 	Remove Background	背景の削除
-	Remove condition	条件の削除
 	Remove Content Control	コンテンツ コントロールの削除
+	Remove Extra Spaces	余分なスペースを削除
+	Remove Extra Spaces in the Whole Document	文書全体の余分なスペースを削除
+	Remove Footer	フッターの削除
+	Remove Header	ヘッダーの削除
+	Remove Hyperlink	ハイパーリンクの削除
+	Remove Language Pack	言語パックを削除
+	Remove Leading Spaces	行頭のスペースを削除
+	Remove Leading Spaces in the Whole Document	文書全体の行頭のスペースを削除
+	Remove Line Breaks	改行を削除
+	Remove Password	パスワードの削除
+	Remove Pen	ペンの削除
+	Remove Space After Paragraph	段落後の間隔を削除
+	Remove Table of Contents	目次の削除
+	Remove Watermark	透かしの削除
+	Remove condition	条件の削除
 	Remove every custom shortcut and restore the built-in keys?	すべてのカスタム ショートカットを削除し、既定のキーに戻しますか?
 	Remove every custom tab and group and show all tabs again?	すべてのユーザー設定タブとグループを削除し、すべてのタブを再表示しますか?
 	Remove field	フィールドを削除
-	Remove Footer	フッターの削除
 	Remove from Quick Access Toolbar	クイック アクセス ツール バーから削除
 	Remove gradient stop	分岐点を削除
-	Remove Header	ヘッダーの削除
-	Remove Hyperlink	ハイパーリンクの削除
 	Remove my name from comments, changes and file properties when saving	保存時にコメント、変更、ファイルのプロパティから自分の名前を削除する
-	Remove Password	パスワードの削除
-	Remove Pen	ペンの削除
 	Remove recipient	宛先を削除
 	Remove row	行を削除
 	Remove series	系列を削除
-	Remove Space After Paragraph	段落後の間隔を削除
-	Remove Table of Contents	目次の削除
 	Remove the control once edited	編集したらコントロールを削除する
-	Remove Watermark	透かしの削除
-	No watermark	透かしなし
-	Picture watermark	画像の透かし
-	Text watermark	テキストの透かし
-	Select Picture…	画像を選択…
-	Washout	薄色
-	Semitransparent	半透明
-	Transparency:	透明度:
-	Select a picture first.	先に画像を選択してください。
+	Remove the space before the punctuation	句読点前のスペースを削除
+	Removed {count} documents from the recent list	最近使った一覧から {count} 件の文書を削除しました
+	Removed {name} from the recent list	最近使った一覧から {name} を削除しました
 	Rename	名前の変更
-	Rename Document	ドキュメント名の変更
+	Rename Document	文書名の変更
 	Rename Style	スタイル名の変更
 	Rename…	名前の変更…
 	Reopen	再度開く
+	Reopen this comment to recover its draft.	下書きを復元するには、このコメントを再度開いてください。
+	Repeat Header Rows	見出し行の繰り返し
 	Repeat as header row on each page	各ページに見出し行として繰り返す
-	Repeat Header Rows	タイトル行の繰り返し
+	Repeated word	重複した単語
 	Repeating Section Content Control	繰り返しセクション コンテンツ コントロール
 	Replace All	すべて置換
-	Replace as you type	入力中に自動で変更
 	Replace Document Text	文書のテキストを置換
+	Replace as you type	入力中に自動で変更
 	Replace text as you type	入力中に自動修正する
 	Replace with:	置換後の文字列:
 	Replace:	修正文字列:
@@ -1559,13 +2136,15 @@
 	Reset tips	ヒントをリセット
 	Reset to Normal	標準に戻す
 	Reset\nGraphic	グラフィックの\nリセット
+	Resize Pane	ペインのサイズ変更
 	Resize Table by Dragging	ドラッグで表のサイズを変更
 	Resolve	解決
 	Resolved	解決済み
-	Restart at 1	1 から振り直す
 	Restart Each Page	ページごとに振り直し
 	Restart Each Section	セクションごとに振り直し
+	Restart at 1	1 から振り直す
 	Restart list after:	リストを振り直すレベル:
+	Restore opens an unsaved copy. Your original file stays unchanged.	復元すると未保存のコピーが開きます。元のファイルは変更されません。
 	Restrict Editing	編集の制限
 	Restrict\nEditing	編集の制限
 	Results	結果
@@ -1573,7 +2152,7 @@
 	Return address:	差出人住所:
 	Review	校閲
 	Reviewing	校閲
-	Reviewing Pane	[変更履歴] ウィンドウ
+	Reviewing Pane	校閲ウィンドウ
 	Reviewing — edits become suggestions	校閲 — 編集内容は提案として記録されます
 	Revised document	変更された文書
 	Rewind	巻き戻し
@@ -1585,117 +2164,136 @@
 	Rich Text Format (*.rtf)	リッチ テキスト形式 (*.rtf)
 	Rich Text Format (RTF)	リッチ テキスト形式 (RTF)
 	Right (vertical)	右 (縦書き)
+	Right Arrow with Text Above	上にテキスト付きの右向き矢印
+	Right Arrow with Text Below	下にテキスト付きの右向き矢印
 	Right Border	右罫線
-	Right border	右罫線
-	Right indent	右インデント
+	Right Bracket Twice	二重右角括弧
 	Right Margin	右余白
 	Right Only	右側のみ
-	Right-to-left	右から左
+	Right border	右罫線
+	Right indent	右インデント
 	Right-to-Left Section	右から左のセクション
 	Right-to-Left Table	右から左の表
 	Right-to-Left Text Direction	右から左への文字方向
+	Right-to-left	右から左
+	Rightwards Arrow Above	上の右向き矢印
+	Rightwards Harpoon Above	上の右向き半矢印
 	Romanian	ルーマニア語
+	Roots of ax²+bx+c	ax²+bx+c の解
+	Rotate Left 90°	左へ 90° 回転
+	Rotate Right 90°	右へ 90° 回転
 	Rotate all text 270°	すべてのテキストを 270° 回転
 	Rotate all text 90°	すべてのテキストを 90° 回転
-	Rotate Left 90°	左へ 90 度回転
-	Rotate Right 90°	右へ 90 度回転
 	Rotate with shape	図形と一緒に回転する
 	Rotation	回転角度
+	Rounded	角丸
 	Rounded Rectangle	角丸四角形
 	Row	行
+	Row height is	行の高さ
 	Row:	行:
 	Rows & Columns	行と列
 	Ruby text:	ルビ文字:
 	Ruler	ルーラー
 	Rules	ルール
+	Run	実行
 	Run-in	追い込み
+	Russia	ロシア
 	Résumé	履歴書
-	Sat:	鮮やかさ:
+	SAMPLE	サンプル
+	SIST02	SIST02
+	Sat:	彩度:
+	Saturation and recolor	彩度と色変更
 	Save a copy in another format. Printing goes through a PDF you can print from any viewer.	コピーを別の形式で保存します。印刷は PDF を経由し、任意のビューアーから印刷できます。
 	Save as Word Template…	Word テンプレートとして保存…
-	Save documents	ドキュメントの保存
+	Save documents	文書の保存
 	Save the document to turn on AutoSave	自動保存をオンにするには文書を保存してください
 	Save the document to turn on AutoSave (a file you have only opened isn't rewritten until you save it)	自動保存をオンにするには文書を保存してください（開いただけのファイルは、保存するまで書き換えられません）
 	Save these pages as PDF…	このページを PDF として保存…
-	Saved. Saved again. Still saved. It's very saved.	保存しました。また保存。まだ保存済み。とても保存されてます。
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	保存しました。書式付きビューで編集したため Markdown を再出力し、元のレイアウトは保持されませんでした。
+	Saved. Saved again. Still saved. It's very saved.	保存しました。また保存。まだ保存済み。とても保存されています。
 	Saves a .dotx template in your templates folder. It shows up in File › New under Personal.	.dotx テンプレートをテンプレート フォルダーに保存します。[ファイル] › [新規] の [個人用] に表示されます。
 	Saving {name} was cancelled, so it is still open and nothing was lost.	{name} の保存はキャンセルされました。文書は開いたままで、何も失われていません。
 	Sayings	ひとこと
-	Sayings:	ひと言:
+	Sayings:	ひとこと:
 	Scale	倍率
 	Scale Drawing	描画の拡大縮小
+	Scale Font Sizes	フォントサイズを拡大縮小
+	Scale to paper size	用紙サイズに合わせて縮小
 	Scatter	散布図
+	Screen Paper Color	画面の用紙の色
+	Screen Text Smoothing	画面のテキストのスムージング
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	画面表示のみに適用されます。文書の背景、印刷、書き出し時の色は変わりません。ダークページや閲覧モードで明示的に指定した色が優先されます。
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	画面表示のみに適用されます。サブピクセルスムージングによりページ文字の横方向の輪郭が細かくなりますが、わずかに色がにじみ、描画に時間がかかります。印刷や書き出しの結果は変わりません。
+	Screen paper color:	画面の用紙の色:
+	Screen text smoothing:	画面のテキストのスムージング:
 	Script	上付き/下付き
-	Scripts	Scripts
 	Scroll ribbon left	リボンを左にスクロール
 	Scroll ribbon right	リボンを右にスクロール
+	Scrolling	スクロール
 	Search Commands	コマンドの検索
+	Search Options	検索オプション
 	Search commands and help	コマンドとヘルプを検索
 	Search document	文書内を検索
 	Search for templates	テンプレートを検索
 	Search icons	アイコンを検索
-	Search Options	検索オプション
+	Search:	検索:
+	Secant Function	正割関数
 	Section 1.01	第 1.01 節
 	Section Break	セクション区切り
 	Section Breaks	セクション区切り
 	Section Character	セクション記号
-	Section direction:	セクションの方向:
 	Section Mark	節記号
 	Section Properties	セクションのプロパティ
+	Section direction:	セクションの方向:
 	Sections	セクション数
 	See	参照
-	select a chart first	先にグラフを選択してください
-	select a connector first	先にコネクタを選択してください
-	select a drawing canvas first	先に描画キャンバスを選択してください
-	select a floating picture or shape first	先に浮動の画像または図形を選択してください
-	select a group first	先にグループを選択してください
-	select a picture first	先に画像を選択してください
-	select a picture or shape first	先に画像または図形を選択してください
-	Select a picture, shape, chart or table to describe it.	説明する画像、図形、グラフ、または表を選択してください。
-	Select a printer	プリンターを選択
-	select a shape first	先に図形を選択してください
-	Select a shape, text box or drawing canvas to format its fill.	塗りつぶしを設定する図形、テキスト ボックス、または描画キャンバスを選択してください。
-	select a SmartArt graphic first	先に SmartArt グラフィックを選択してください
-	select a text box first	先にテキスト ボックスを選択してください
-	select a text box linked to another first	先に別のボックスにリンクされたテキスト ボックスを選択してください
+	Select Canvas Member	キャンバス内のメンバーを選択
 	Select Cell	セルの選択
 	Select Column	列の選択
 	Select Heading and Content	見出しと内容を選択
 	Select Line	行の選択
 	Select Objects	オブジェクトの選択
 	Select Paragraph	段落の選択
+	Select Picture…	画像を選択…
 	Select Range	範囲の選択
 	Select Recipients	宛先の選択
-	select recipients first	先に宛先を選択してください
-	Select recipients first to choose from their fields.	フィールドから選ぶには、まず宛先を選択してください。
-	Select recipients first to match their fields.	フィールドを対応付けるには、まず宛先を選択してください。
 	Select Row	行の選択
 	Select Sentence	文の選択
 	Select Table	表の選択
 	Select Table Cells by Clicking	クリックで表のセルを選択
 	Select Text	テキストの選択
 	Select Text with Similar Formatting	同じ書式のテキストを選択
-	Select text, then tick who can still edit it.	テキストを選択し、編集できるユーザーをチェックします。
-	select two or more cells to merge	結合するセルを 2 つ以上選択してください
-	select two or more pictures or shapes first (Shift+click)	先に 2 つ以上の画像または図形を選択してください (Shift+クリック)
 	Select Word	単語の選択
+	Select a picture first.	先に画像を選択してください。
+	Select a picture, shape, chart or table to describe it.	説明する画像、図形、グラフ、または表を選択してください。
+	Select a place in this document:	この文書内の場所を選択:
+	Select a printer	プリンターを選択
+	Select a property to change.	変更するプロパティを選択してください。
+	Select a shape, text box or drawing canvas to format it.	書式を設定する図形、テキストボックス、または描画キャンバスを選択してください。
+	Select a shape, text box or drawing canvas to format its fill.	塗りつぶしを設定する図形、テキスト ボックス、または描画キャンバスを選択してください。
+	Select recipients first to choose from their fields.	フィールドから選ぶには、まず宛先を選択してください。
+	Select recipients first to match their fields.	フィールドを対応付けるには、まず宛先を選択してください。
+	Select text, then tick who can still edit it.	テキストを選択し、編集できるユーザーをチェックします。
 	Select\nRecipients	宛先の選択
 	Selected Fields	選択したフィールド
 	Selected text	選択したテキスト
 	Selection Pane	オブジェクトの選択と表示
+	Semitransparent	半透明
 	Send Backward	背面へ移動
 	Send the document straight to the system print dialog, or save a copy in another format below.	文書をシステムの印刷ダイアログに直接送るか、下で別の形式のコピーを保存します。
 	Sentence	文
 	Sentence case.	文の先頭文字を大文字にする。
+	Separate Paragraphs	段落を分割
 	Separate text at	文字列の区切り
+	Separate text with	テキストの区切り文字
 	Separator:	区切り文字:
+	Sepia	セピア
 	Sequence name:	連番の名前:
-	Serbian (Cyrillic)	セルビア語（キリル文字）
-	Serbian (Latin)	セルビア語（ラテン文字）
+	Serbian (Cyrillic)	セルビア語 (キリル文字)
+	Serbian (Latin)	セルビア語 (ラテン文字)
 	Series name	系列名
 	Series {n}	系列 {n}
 	Set As Default	既定に設定
-	Set as Default	既定に設定
 	Set As Default (Font)	既定に設定 (フォント)
 	Set As Default (Page Setup)	既定に設定 (ページ設定)
 	Set As Default (Paragraph)	既定に設定 (段落)
@@ -1706,6 +2304,10 @@
 	Set Numbering Value	番号の設定
 	Set Paragraph Formatting	段落書式の設定
 	Set Proofing Language…	校正言語の設定…
+	Set as Default Language	既定の言語に設定
+	Set as default	既定に設定
+	Set left- and first-indent with tabs and backspaces	Tab キーと Backspace キーで左インデントと最初の行のインデントを設定
+	Set the colors in the Text Pane to use custom colors.	カスタム色を使うには、テキストペインで色を設定してください。
 	Setting:	種類:
 	Shading	網かけ
 	Shadow	影
@@ -1715,26 +2317,18 @@
 	Shape Format	図形の書式
 	Shape Outline	図形の枠線
 	Shape Styles	図形のスタイル
+	Shape color	図形の色
 	Shapes	図形
-	{key} starts a new line without starting a new paragraph.	{key} で、新しい段落にせずに改行できます。
+	Sheet {page} of {pages}	シート {page} / {pages}
+	Sheets	シート
+	Shift+Enter starts a new line without starting a new paragraph.	Shift+Enter を押すと、新しい段落を始めずに改行できます。
 	Shift+Tab	Shift+Tab
 	Shipping labels	配送ラベル
 	Shortcut key:	ショートカット キー:
-	Show alignment guides when moving pictures and shapes	画像や図形を移動するときに配置ガイドを表示する
-	Show all formatting marks	すべての編集記号を表示する
 	Show All Levels	すべてのレベルを表示
-	Show all revisions inline	すべての変更履歴を本文中に表示
-	Show changes at:	変更の表示単位:
-	Show changes in:	変更の表示先:
 	Show Comments	コメントの表示
-	Show documents with their colours inverted, like View › Switch Modes. Saving, printing and PDFs are unchanged.	表示 › モードの切り替えと同様に、文書の色を反転して表示します。保存、印刷、PDF は変わりません。
-	Show every bibliography field	すべての文献フィールドを表示
 	Show First Line Only	1 行目のみ表示
-	Show in the Styles gallery	スタイル ギャラリーに表示
-	Show its list number	リスト番号を表示
-	Show its number relative to this field	このフィールドを基準にした番号を表示
-	Show its number with all higher levels	上位のすべてのレベルを含めた番号を表示
-	Show KeyTips (Alt or F10)	キー操作のヒントを表示（Alt または F10）
+	Show KeyTips (Alt or F10)	キー操作のヒントを表示 (Alt または F10)
 	Show Level	レベルの表示
 	Show Level 1	レベル 1 を表示
 	Show Level 2	レベル 2 を表示
@@ -1747,26 +2341,43 @@
 	Show Level 9	レベル 9 を表示
 	Show Markup	変更履歴とコメントの表示
 	Show Notes	注の表示
+	Show Quick Access Toolbar	クイック アクセス ツール バーを表示する
+	Show Text Formatting	文字列の書式を表示
+	Show alignment guides when moving pictures and shapes	画像や図形を移動するときに配置ガイドを表示する
+	Show all formatting marks	すべての編集記号を表示する
+	Show all revisions inline	すべての変更履歴を本文中に表示
+	Show changes at:	変更の表示単位:
+	Show changes in:	変更の表示先:
+	Show documents with their colours inverted, like View › Switch Modes. Saving, printing and PDFs are unchanged.	[表示] › [モードの切り替え] と同様に、文書の色を反転して表示します。保存、印刷、PDF は変わりません。
+	Show every bibliography field	すべての文献フィールドを表示
+	Show in the Styles gallery	スタイル ギャラリーに表示
+	Show its list number	リスト番号を表示
+	Show its number relative to this field	このフィールドを基準にした番号を表示
+	Show its number with all higher levels	上位のすべてのレベルを含めた番号を表示
 	Show only comments and formatting in balloons	コメントと書式のみを吹き出しに表示
 	Show only records that will be merged	差し込むレコードのみ表示
 	Show or Hide Style	スタイルの表示/非表示
-	Show Quick Access Toolbar	クイック アクセス ツール バーを表示する
 	Show revisions in balloons	変更履歴を吹き出しに表示
 	Show rulers	ルーラーを表示する
-	Show Text Formatting	文字列の書式を表示
 	Show the Assistant	アシスタントを表示
+	Show the Start screen when WordCraft starts	WordCraft の起動時にスタート画面を表示する
 	Show the community button in the title bar	タイトル バーにコミュニティ ボタンを表示する
+	Show the equation in the line of text	数式を行内に表示
+	Show the equation on a line of its own	数式を独立した行に表示
 	Show the mini toolbar when text is selected	テキストを選択したときにミニ ツール バーを表示する
 	Show the ribbon	リボンを表示
-	Show the Start screen when WordCraft starts	WordCraft の起動時にスタート画面を表示する
 	Show the tips you asked not to see again.	非表示にしたヒントをもう一度表示します。
+	Show {row}	{row} を表示
 	Show/Hide ¶	編集記号の表示/非表示 ¶
+	Show/Hide ¶ (Ctrl+Shift+8) shows the spaces, tabs and breaks hiding in your text.	編集記号の表示/非表示 ¶ (Ctrl+Shift+8) は、テキスト内に隠れたスペース、タブ、改行記号を表示します。
 	Show/Hide ¶ ({key}) shows the spaces, tabs and breaks hiding in your text.	編集記号の表示/非表示 ¶ ({key}) で、文章に隠れているスペース、タブ、改行が見えます。
 	Show\nComments	コメントの表示
 	Showing the first {count} items.	最初の {count} 項目を表示しています。
+	Shown as {fonts} · {publisher}	{fonts} として表示 · {publisher}
+	Shown in substitute fonts. Click for details.	代替フォントで表示されています。クリックすると詳細を確認できます。
 	Shows a tree: each item below the item it belongs to.	ツリーを表示します。各項目は所属する項目の下に置かれます。
 	Shows items around a central idea: the first item is the centre.	中心となる考えの周りに項目を表示します。最初の項目が中心です。
-	Shows items of equal weight as blocks in rows.	同じ重みの項目をブロックとして行に並べて表示します。
+	Shows items of equal weight as blocks in rows.	同じ重要度の項目をブロックとして行に並べて表示します。
 	Shows overlapping ideas as overlapping circles.	重なり合う考えを重なる円で表示します。
 	Shows parts of a whole as quadrants.	全体の各部分を四分割で表示します。
 	Shows parts that build on each other, largest at the bottom.	積み重なる部分を表示します。最も大きいものが一番下です。
@@ -1776,43 +2387,65 @@
 	Shrink text	文字を縮小
 	Side to Side	左右に並べる
 	Side\nto Side	左右に並べる
+	Sides of a right triangle	直角三角形の辺
 	Signature Line	署名欄
+	Simple Frame	シンプルな枠
+	Sine Function	正弦関数
+	Sine and cosine series of f(x)	f(x) の正弦・余弦級数
+	Sine theta	sin θ
+	Singapore	シンガポール
 	Single	一重線
+	Single Brackets	片側括弧
 	Single Closing Quote	一重引用符 (閉じ)
-	Single label	1 枚のラベル
+	Single Left Angle	左山括弧のみ
+	Single Left Bar	左縦棒のみ
+	Single Left Brace	左中括弧のみ
+	Single Left Bracket	左角括弧のみ
+	Single Left Parenthesis	左丸括弧のみ
 	Single Opening Quote	一重引用符 (開き)
+	Single Right Brace	右中括弧のみ
+	Single Right Bracket	右角括弧のみ
+	Single Right Parenthesis	右丸括弧のみ
 	Single Spacing	1 行
+	Single label	1 枚のラベル
 	Site name	サイト名
 	Size (pt):	サイズ (pt):
 	Size and Crop…	サイズとトリミング…
 	Sketchbook	スケッチブック
-	Skip citations & bibliography	引用と参考文献をスキップ
+	Skewed Fraction	斜め分数
 	Skip Citations and Bibliography	引用と参考文献をスキップ
 	Skip Record If	レコードをスキップする条件
 	Skip Record If…	レコードをスキップする条件…
+	Skip citations & bibliography	引用と参考文献をスキップ
 	Slant Down	右下がり
 	Slant Up	右上がり
+	Slovak	スロバキア語
+	Slovenian	スロベニア語
 	Small Caps	小型英大文字
 	Small caps	小型英大文字
+	Small change	軽微な変更
 	Smart quotes instead of straight quotes	左右の区別がない引用符を区別がある引用符に
 	SmartArt	SmartArt
 	SmartArt Design	SmartArt のデザイン
 	SmartArt Styles	SmartArt のスタイル
 	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	スクロールやズームのなめらかな動きと、メニューやボタンのフェード表示です。「オフ」にすると、すべての変化がすぐに表示されます。
+	Soft Edge	エッジのぼかし
 	Soft Edges	輪郭のぼかし
 	Soft Glow	柔らかい光彩
 	Solid Accent	アクセントの単色
 	Solid fill	単色の塗りつぶし
+	Solid line	実線
 	Sometimes	ときどき
+	Sort Recipients	宛先の並べ替え
 	Sort by	並べ替えの基準
 	Sort by:	並べ替え:
 	Sort order:	並べ替え順:
-	Sort Recipients	宛先の並べ替え
-	Source code: github.com/storytold/wordcraft	ソース コード: github.com/storytold/wordcraft
 	Source Manager	資料文献の管理
+	Source code: github.com/storytold/wordcraft	ソース コード: github.com/storytold/wordcraft
 	Source type:	資料文献の種類:
 	Sources in this document:	この文書の資料文献:
 	South	南
+	South Africa	南アフリカ
 	Space	スペース
 	Space after	段落後の間隔
 	Space after: {pt} pt	後の間隔: {pt} pt
@@ -1820,68 +2453,123 @@
 	Space before/after:	段落前/後の間隔:
 	Space before: {pt} pt	前の間隔: {pt} pt
 	Spacing (pt):	間隔 (pt):
-	Spanish (Mexico)	スペイン語（メキシコ）
-	Spanish (Spain)	スペイン語（スペイン）
+	Spain	スペイン
+	Spanish (Latin America)	スペイン語 (ラテンアメリカ)
+	Spanish (Mexico)	スペイン語 (メキシコ)
+	Spanish (Spain)	スペイン語 (スペイン)
+	Spanish (Uruguay)	スペイン語 (ウルグアイ)
+	Sparse Matrices	疎行列
 	Special	特殊文字
 	Special Characters	特殊文字
+	Specify height	高さを指定
 	Specify height:	高さを指定:
 	Speech	音声
 	Spelling	スペル チェック
 	Spelling & Grammar	スペル チェックと文章校正
 	Spelling &\nGrammar	スペル チェックと文章校正
-	Spelling and grammar are checked in {language}.	スペルと文法のチェック言語: {language}
 	Spelling Suggestions	スペルの候補
+	Spelling and grammar are checked in English (United States).	スペルと文法は英語 (米国) でチェックされます。
+	Spelling and grammar are checked in {language}.	スペル チェックと文章校正は {language} で行われます。
+	Spelling dictionaries and hyphenation for more languages. English is built in.	追加言語用のスペル辞書とハイフネーションです。英語は内蔵されています。
 	Spike	スパイク
 	Split Cells	セルの分割
+	Split Lines into Paragraphs	行を段落に分割
 	Split Table	表の分割
-	Spreadsheet Table	スプレッドシート
+	Spreadsheet Table	スプレッドシートの表
+	Square Root	平方根
+	Square Root with Degree	次数付き平方根
+	Square Union	角型和集合
+	Stack Object	上下積み重ね
+	Stack Object (Three)	上下積み重ね (3 段)
 	Stacked	縦積み
 	Stacked Bar	積み上げ横棒
 	Stacked Column	積み上げ縦棒
+	Stacked Fraction	上下分数
+	Stacked, no bar	上下積み重ね (線なし)
 	Standard Colors	標準の色
 	Star	星
-	Start at:	開始番号:
 	Start Enforcing Protection	保護を開始
 	Start Mail Merge	差し込み印刷の開始
 	Start Mail\nMerge	差し込み印刷の開始
 	Start-up	起動
 	State	都道府県
+	Statement   5.50" × 8.50"	ステートメント   5.50" × 8.50"
 	Statistics	統計
+	Status bar	ステータスバー
+	Status bar count:	ステータスバーのカウント:
+	Status count	ステータスバーのカウント
 	Still there? I can hear you thinking.	まだいます? 考えている音が聞こえますよ。
 	Stop Protection	保護の中止
 	Stop Reading	読み上げを停止
+	Stop Recording	記録を停止
+	Stop color	分岐点の色
+	Stop recording first	先に記録を停止してください
 	Stopped	停止中
 	Straight Arrow Connector	直線矢印コネクタ
 	Straight Connector	直線コネクタ
+	Strict Export Report	厳密書き出しレポート
 	Stroke {n} of {total}	ストローク {n}/{total}
+	Strong	強い強調
 	Structure Actions	構造の操作
 	Structures	構造
 	Studio cover	スタジオ表紙
 	Studio handbook	スタジオ ハンドブック
-	Style based on:	基準にするスタイル:
+	Studio handbook (sample)	スタジオハンドブック (サンプル)
+	Style Color	スタイルの色
 	Style Inspector	スタイル インスペクター
-	Style name:	スタイル名:
 	Style Set	スタイル セット
+	Style Sets	スタイルセット
+	Style based on:	基準にするスタイル:
+	Style name:	スタイル名:
 	Style:	線種:
+	Style: APA	スタイル: APA
 	Style: {style}	スタイル: {style}
 	Styles Pane	スタイル ウィンドウ
+	Styles Pane Position	スタイルペインの位置
 	Styles:	スタイル:
 	Subentry:	副項目:
 	Submit print job	印刷ジョブの送信
 	Submitting print job…	印刷ジョブを送信しています…
+	Subscript-Superscript	下付き・上付き文字
+	Subscripts and Superscripts	下付き文字と上付き文字
 	Subset:	種類:
+	Subtle Emphasis	控えめな強調
+	Subtle Reference	控えめな参照
 	Suggested	おすすめ
-	Sum	計
+	Suggestions	候補
+	Sum	合計
+	Sum of cosines	余弦の和
+	Sum or difference of sines	正弦の和または差
+	Summation	総和
+	Summation from 0 to n	0 から n までの総和
+	Summation over binomials	二項係数の総和
+	Summation with Limits	上下限付き総和
+	Summation with Lower Limit	下限付き総和
+	Summation with Subscript Limit	下添字付き総和
+	Summation with Subscript-Superscript Limits	上下添字付き総和
+	Summations	総和
 	Suppress line numbers	行番号を表示しない
+	Surface Integral	面積分
+	Surface Integral with Limits	上下限付き面積分
+	Surface Integral with Stacked Limits	上下限 (縦積み) 付き面積分
+	Swahili	スワヒリ語
 	Swap footnotes and endnotes	脚注と文末脚注を入れ替え
 	Swedish	スウェーデン語
 	Switch Modes	モードの切り替え
 	Switch Windows	ウィンドウの切り替え
 	Switch\nModes	モードの切り替え
 	Switch\nWindows	ウィンドウの\n切り替え
+	Switzerland	スイス
 	Symbols	記号と特殊文字
+	Symbol…	記号…
 	Synchronous Scrolling	同時にスクロール
 	Synonyms	類義語
+	Syria	シリア
+	System dictionary	システム辞書
+	TC entry fields	TC 項目フィールド
+	TOA Heading	TOA 見出し
+	TOC Heading	目次見出し
+	TOC {n}	目次 {n}
 	Tab Character	タブ文字
 	Tab character	タブ文字
 	Tab characters	タブ
@@ -1889,212 +2577,292 @@
 	Tab stop position:	タブ位置:
 	Tab stops to be cleared:	削除するタブ:
 	Table Column Width	表の列の幅
-	Table Design	テーブル デザイン
-	Table direction:	表の方向:
+	Table Design	表のデザイン
+	Table Grid	表 (格子)
 	Table Layout	表のレイアウト
+	Table Properties	表のプロパティ
+	Table Properties…	表のプロパティ…
+	Table Row Height	表の行の高さ
+	Table Style Options	表スタイルのオプション
+	Table Styles	表のスタイル
+	Table direction	表の方向
+	Table direction:	表の方向:
+	Table gridlines	表のグリッド線
 	Table of Authorities	引用文献一覧
 	Table of Contents	目次
 	Table of Contents Options	目次オプション
 	Table of Contents Styles	目次スタイル
+	Table of Figures	図表一覧
 	Table of\nContents	目次
-	Table Properties	表のプロパティ
-	Table Properties…	表のプロパティ…
-	Table Row Height	表の行の高さ
 	Table size	表のサイズ
-	Table Style Options	表スタイルのオプション
-	Table Styles	表のスタイル
+	Table styles are edited from Table Design.	表のスタイルは「表のデザイン」から編集できます。
+	Tabloid   11.00" × 17.00"	タブロイド   11.00" × 17.00"
 	Tabs…	タブ…
 	Tabular List	表形式の一覧
 	Tag	タグ
+	Taiwan	台湾
 	Take the last match on the page	ページ内で最後に一致したものを使う
 	Take your time. The page isn't going anywhere. Neither am I. Ever.	ごゆっくり。ページはどこにも行きません。わたしもです。ずっと。
-	TC entry fields	TC 項目フィールド
+	Tamil	タミル語
+	Tangent Function	正接関数
+	Tangent formula	正接の公式
+	Task Panes	作業ペイン
+	Teal	ティール
 	Technology	テクノロジー
+	Tell me when a document's missing fonts can be downloaded	文書の不足フォントをダウンロードできる場合に通知する
+	Template	テンプレート
 	Templates and Add-ins	テンプレートとアドイン
 	Templates you save in your templates folder show up here.	テンプレート フォルダーに保存したテンプレートがここに表示されます。
 	Text Box	テキスト ボックス
-	Text boxes	テキスト ボックス
-	text boxes can't go inside a text box	テキスト ボックスはテキスト ボックス内に配置できません
 	Text Direction	文字列の方向
 	Text Effects	文字の効果
 	Text Effects and Typography	文字の効果と体裁
 	Text Fill	文字の塗りつぶし
-	Text from File	ファイルからテキストを挿入
 	Text Highlight Color	蛍光ペンの色
-	Text indent at:	文字列のインデント位置:
-	Text of the nearest paragraph with a given style (running headers)	指定したスタイルを持つ最も近い段落の文字列 (柱)
 	Text Outline	文字の輪郭
 	Text Pane	テキスト ウィンドウ
+	Text Size	文字サイズ
+	Text Wrapping	文字列の折り返し
+	Text box frame	テキストボックスの枠
+	Text boxes	テキスト ボックス
+	Text cursor	テキストカーソル
+	Text direction	文字列の方向
+	Text from File	ファイルからテキストを挿入
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	不足しているフォントのテキストは別のフォントで表示されるため、作成時と見た目が異なる場合があります。ダウンロードは無料です。
+	Text indent at:	文字列のインデント位置:
+	Text of the nearest paragraph with a given style (running headers)	指定したスタイルを持つ最も近い段落の文字列 (柱)
+	Text over Colon Equal	テキスト付きコロン等号
+	Text over Equal	テキスト付き等号
+	Text properties only: Word's number, date and yes-no types aren't offered.	テキスト型のプロパティのみ対応しています。Word の数値型、日付型、はい/いいえ型には対応していません。
 	Text size	文字サイズ
 	Text snaps to characters	文字をグリッドに合わせる
 	Text to display:	表示文字列:
-	Text Wrapping	文字列の折り返し
+	Text watermark	テキストの透かし
 	Text\nBox	テキスト ボックス
 	Text\nDirection	文字列の方向
-	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	その形式ではすべてを保存できないため、文書は開いたままです。続けるには Word 文書 (.docx) として保存してください。
-	That password isn't right. Check it (passwords are case-sensitive) and try again.	パスワードが正しくありません。確認して（大文字と小文字は区別されます）もう一度お試しください。
+	Thai	タイ語
+	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	その形式ではすべての内容を保持できないため、文書は開いたままです。続けるには Word 文書 (.docx) として保存してください。
+	That password isn't right. Check it (passwords are case-sensitive) and try again.	パスワードが正しくありません。確認して (大文字と小文字は区別されます)、もう一度お試しください。
+	That place is no longer in the document.	指定された場所はもう文書内にありません。
+	The Normal template couldn't be read, so this document uses WordCraft's built-in formatting.	通常テンプレートを読み込めなかったため、この文書では WordCraft の組み込みの書式を使用しています。
 	The clipboard is empty.	クリップボードは空です。
-	the Clipboard pane is empty	クリップボード ウィンドウは空です
-	the cursor isn't in a table	カーソルが表の中にありません
+	The comment was removed. Its draft could not be saved.	コメントが削除されたため、下書きを保存できませんでした。
 	The date it is today	今日の日付
 	The document has no bookmarks yet.	この文書にはまだブックマークがありません。
-	the document is protected	文書は保護されています
 	The document is read only, except for regions marked editable.	編集可能とマークされた範囲を除き、この文書は読み取り専用です。
+	The document or selection changed. Check again to continue.	文書または選択範囲が変更されました。続行するにはもう一度チェックしてください。
 	The document will be saved with a password. Save it to protect it.	文書はパスワード付きで保存されます。保護するには文書を保存してください。
-	The document you are editing keeps the names and dates; only the saved file leaves them out.	編集中のドキュメントには名前と日時が残ります。保存したファイルにだけ含まれません。
+	The document you are editing keeps the names and dates; only the saved file leaves them out.	編集中の文書には名前と日時が残りますが、保存したファイルには含まれません。
 	The margins don't fit on a page this size; make the margins smaller first.	この用紙サイズには余白が収まりません。先に余白を小さくしてください。
 	The measurement must be between {min} and {max}.	{min} から {max} までの値を指定してください。
 	The new style takes the formatting of the current paragraph.	新しいスタイルには現在の段落の書式が使われます。
-	The Normal template couldn't be read, so this document uses WordCraft's built-in formatting.	通常テンプレートを読み込めなかったため、この文書では WordCraft の組み込みの書式を使用しています。
+	The number must be a divisor of {max}.	数値は {max} の約数でなければなりません。
 	The number must be between 1 and {max}.	1 から {max} までの数値を指定してください。
-	the paragraph is empty	段落が空です
-	the paragraph starts with a space	段落がスペースで始まっています
 	The password is optional; without it anyone can stop the protection.	パスワードは省略できます。省略すると、誰でも保護を中止できます。
 	The password is removed. Save the document to keep the change.	パスワードを削除しました。変更を保持するには文書を保存してください。
+	The picture on the clipboard couldn't be read: {error}	クリップボードの画像を読み取れませんでした: {error}
+	The preview could not be drawn	プレビューを描画できませんでした
 	The printer, two-sided printing and pages per sheet are chosen in that dialog.	プリンター、両面印刷、1 枚あたりのページ数は、そのダイアログで選択します。
 	The recipient-list field that fills each part of an address block and greeting line.	住所ブロックとあいさつ文の各部分に使われる宛先リストのフィールドです。
-	the Spike is empty	スパイクは空です
+	The spelling and grammar check is complete.	スペルと文法のチェックが完了しました。
+	The spelling and hyphenation data WordCraft uses, and their licences.	WordCraft が使用しているスペルおよびハイフネーションデータとそのライセンスです。
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	{language} のスペル辞書を読み取れないため、チェックされません。ファイル: {file}。理由: {reason}
 	The system file dialog isn't available, so WordCraft shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	システムのファイル ダイアログを利用できないため、WordCraft 独自のダイアログを表示しています。システムのダイアログを使うには、ファイル選択ポータル (xdg-desktop-portal-gtk など) または zenity をインストールしてください。
-	The text at the insertion point is marked Do not check spelling or grammar.	挿入ポイントのテキストの設定: スペルチェックと文章校正を行わない
+	The text at the insertion point is marked Do not check spelling or grammar.	挿入ポイントのテキストには「スペル チェックと文章校正を行わない」が設定されています。
 	The time right now	現在の時刻
+	The {language} dictionary couldn't be downloaded: {error}	{language} の辞書をダウンロードできませんでした: {error}
+	The {language} dictionary is installed.	{language} の辞書がインストールされています。
 	Theme Colors	テーマの色
 	Theme Fonts	テーマのフォント
 	Theme List	テーマの一覧
 	Themes	テーマ
+	Then add it to WordCraft	その後 WordCraft に追加してください
 	Then by	次の基準
 	Then insert:	一致したら挿入:
-	there is no ink to replay	再生するインクがありません
-	there is nothing to undo	元に戻す操作はありません
-	there's no citation after the caret	カーソルの後に引用文献がありません
+	There are no macros yet. Record one to add it here.	マクロはまだありません。記録するとここに追加されます。
 	Thesaurus	類義語辞典
 	These marks show even when Show/Hide ¶ is off.	これらの記号は、[編集記号の表示/非表示 ¶] がオフでも表示されます。
 	These merge fields aren't in the recipient list:	次の差し込みフィールドは宛先リストにありません:
 	These settings will be used for new documents.	これらの設定は新しい文書に使用されます。
 	Thick	太線
-	this chart was made in another program: WordCraft shows it but can't edit it	このグラフは別のプログラムで作成されました: WordCraft で表示できますが編集はできません
+	Thick Frame	太い枠
+	Thin	細線
+	This cannot be undone. Your original file stays unchanged.	この操作は元に戻せません。元のファイルは変更されません。
+	This comment is resolved. Reopen it to save the draft.	このコメントは解決済みです。下書きを保存するには再度開いてください。
 	This document	この文書
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	この文書には Markdown で保持できないコンテンツが含まれています。ここでテキストを変更すると削除されますが、直後に「元に戻す」を 1 回実行すると復元されます。
+	This document has no custom properties.	この文書にはカスタムプロパティがありません。
 	This document only?	この文書のみ?
 	This field has no options.	このフィールドにはオプションがありません。
 	This folder can't be read: {error}	このフォルダーを読み取れません: {error}
 	This font has no characters to show.	このフォントには表示できる文字がありません。
-	this item is already at the top level	この項目は既に最上位レベルです
 	This page	このページ
 	This password type isn't supported.	この種類のパスワードはサポートされていません。
 	This point forward	これ以降
 	This section	このセクション
-	this session has no Normal template (headless or without preferences)	このセッションには通常テンプレートがありません (ヘッドレスまたは設定なし)
-	this session has no Normal template (headless or without preferences): use "scope": "document"	このセッションには通常テンプレートがありません (ヘッドレスまたは設定なし): 次を使用してください "scope": "document"
-	this SmartArt was made in another program: WordCraft shows it but can't edit it	この SmartArt は別のプログラムで作成されました: WordCraft で表示できますが編集はできません
-	this text box is already linked: break the link first	このテキスト ボックスは既にリンクされています: 先にリンクを解除してください
 	Three	3 段
 	Through	内部
 	Tight	狭い
+	Tilde	チルダ
 	Tip	ヒント
 	Tips ({n})	ヒント ({n})
 	Title Bar	タイトル バー
 	Title from the document properties	文書のタイトル
 	Title:	タイトル:
-	To open Word documents with WordCraft by default: select one in Finder, choose File › Get Info, pick WordCraft under Open with, then click Change All.	Word 文書を既定で WordCraft で開くには: Finder で文書を選び、ファイル › 情報を見る を選んで、「このアプリケーションで開く」で WordCraft を選び、「すべてを変更」をクリックします。
+	To open Word documents with WordCraft by default: select one in Finder, choose File › Get Info, pick WordCraft under Open with, then click Change All.	Word 文書を既定で WordCraft で開くには: Finder で文書を選択し、「ファイル › 情報を見る」から「このアプリケーションで開く」で WordCraft を選び、「すべてを変更」をクリックします。
 	To:	終了:
 	Today	今日
 	Toggle Check Box	チェック ボックスの切り替え
 	Toggle Field Codes	フィールドコードの表示切り替え
 	Toggle Unicode Character	Unicode 文字の切り替え
-	Top and Bottom	上下
 	Top Border	上罫線
 	Top Left Cell	左上のセル
 	Top Margin	上余白
-	Top of Page	ページの上部
 	Top Right Cell	右上のセル
+	Top and Bottom	上下
+	Top of Page	ページの上部
+	Top of the Document	文書の先頭
 	Total Row	集計行
+	Touchpad scroll speed:	タッチパッドのスクロール速度:
 	Track Changes	変更履歴の記録
 	Track Changes Options	変更履歴のオプション
 	Track Changes: On	変更履歴の記録: オン
 	Track formatting	書式の変更を記録
+	Track\nChanges	変更の\n記録
+	Track\nChanges ✓	変更の\n記録 ✓
 	Tracked changes	変更履歴
 	Tracking	変更履歴
 	Trademark	商標
 	Trademark Sign	商標記号
 	Transparency	透明度
+	Transparency:	透明度:
 	Transport	乗り物
 	Triangle Down	下向き三角形
 	Triangle Up	上向き三角形
+	Trigonometric Functions	三角関数
 	Triple	三重線
+	Triple Dot	三点ドット
+	Triple Integral	三重積分
+	Triple Integral with Limits	上下限付き三重積分
+	Triple Integral with Stacked Limits	上下限 (縦積み) 付き三重積分
 	Trust Center	セキュリティ センター
 	Tue	火
+	Turabian	Turabian
 	Turkish	トルコ語
+	Turning object	回転オブジェクト
+	Turquoise	ターコイズ
 	Two	2 段
 	Two-sided printing	両面印刷
-	Two-sided: long edge	両面：長辺
-	Two-sided: short edge	両面：短辺
+	Two-sided: long edge	両面: 長辺
+	Two-sided: short edge	両面: 短辺
 	Type +2 or -1 to move from the page you are on.	現在のページから移動するには +2 や -1 のように入力します。
-	Type a command, e.g. "insert table"	コマンドを入力（例: "insert table"）
-	Type a New List…	新しいリストを入力…
-	Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions.	5 cm や 300 px など、任意の単位でサイズを入力します。もう一方の辺も合わせて変わるため、図の縦横比は保たれます。
-	Type at least one recipient.	宛先を1件以上入力してください。
 	Type Character Code	文字コードの入力
-	Type in Equation	数式に入力
 	Type Text	テキストを入力
+	Type a New List…	新しいリストを入力…
+	Type a command, e.g. "insert table"	コマンドを入力 (例: "insert table")
+	Type a page number, or +2 / -1.	ページ番号、または +2 / -1 を入力してください。
+	Type a size in any unit, such as 3 cm or 300 px.	3 cm や 300 px のように、任意の単位でサイズを入力してください。
+	Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions.	5 cm や 300 px など、任意の単位でサイズを入力します。もう一方の辺も合わせて変わるため、図の縦横比は保たれます。
+	Type at least one recipient.	宛先を 1 件以上入力してください。
+	Type equations in LaTeX	LaTeX 形式で数式を入力
+	Type equations in the linear format (UnicodeMath)	リニア形式 (UnicodeMath) で数式を入力
+	Type in Equation	数式に入力
+	Type normal (non-math) text in the equation	数式内に通常のテキスト (非数式) を入力
 	Type the categories down the side and a column of values per series.	左端の列にカテゴリを、系列ごとに 1 列ずつ値を入力します。
 	Type the field's name and its switches, for example PAGE \\* roman.	フィールド名とスイッチを入力します (例: PAGE \\* roman)。
 	Type the password to stop the protection.	保護を中止するにはパスワードを入力してください。
 	Type the recipients, or load them from a file.	宛先を入力するか、ファイルから読み込みます。
 	Typing replaces selected text	入力時に選択文字列を置き換える
+	U.A.E.	アラブ首長国連邦
+	UPPERCASE	大文字
+	URGENT	至急
+	URL	URL
+	Ukraine	ウクライナ
 	Ukrainian	ウクライナ語
 	Unchecked symbol	オフの記号
+	Underbar	下線
+	Underbrace	下中括弧
 	Underline Color	下線の色
-	Underline color	下線の色
 	Underline Words Only	単語のみ下線
-	Undo	元に戻す
+	Underline color	下線の色
 	Undo 1 Action	1 件の操作を元に戻す
 	Undo Actions	複数の操作を元に戻す
 	Undo History	元に戻す履歴
 	Undo {n} Actions	{n} 件の操作を元に戻す
 	Undo, undo, undo… we're time travelling now.	元に戻す、元に戻す、元に戻す… もうタイムトラベルですね。
 	Unformatted Text	書式なしテキスト
+	Union of intersections	積集合の和集合
+	Union with Limits	上下限付き和集合
+	Union with Lower Limit	下限付き和集合
+	Union with Plus	プラス付き和集合
+	Union with Subscript-Superscript Limits	上下添字付き和集合
+	Unions and Intersections	和集合と積集合
+	United Kingdom	英国
+	United States	米国
 	Unlink Fields	フィールドのリンク解除
 	Unlink\nCitations	引用文献の\nリンク解除
 	Unlock Fields	フィールドのロック解除
 	Up	上
+	Up Diagonal Dots	右上斜めドット
 	Up one level	1 つ上のフォルダー
 	Update Field	フィールドの更新
-	Update fields before printing	印刷前にフィールドを更新する
 	Update Index	索引の更新
 	Update Style to Match Selection	選択箇所と一致するようにスタイルを更新
 	Update Styles from Template	テンプレートからスタイルを更新
 	Update Table	目次の更新
 	Update Table of Figures	図表目次の更新
+	Update check is not supported in the web browser.	Web ブラウザーでは更新チェックに対応していません。
+	Update fields before printing	印刷前にフィールドを更新する
 	Update to Match	一致するように更新
 	Update to Match Selection	選択箇所と一致するように更新
-	UPPERCASE	大文字
-	URL	URL
+	Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it.	このウィンドウでは更新が無効になっています。WordCraft は別のプログラムの AppImage 設定で起動されました。更新するには、WordCraft 自身のメニュー項目から起動してください。
+	Uruguay	ウルグアイ
+	Use "a" before a consonant sound	子音の前では "a" を使用
+	Use "an" before a vowel sound	母音の前では "an" を使用
+	Use a key combination with Ctrl, Alt or a function key.	Ctrl、Alt、またはファンクションキーを組み合わせたキー操作を指定してください。
 	Use an Existing List…	既存のリストを使用…
 	Use system setting	システム設定を使用
+	Use the Insert key to switch overtype on and off	Insert キーで上書きのオンとオフを切り替える
 	Use the browser's full screen (F11)	ブラウザーの全画面表示を使用してください (F11)
 	Use the current style set and theme for all new documents?	現在のスタイル セットとテーマをすべての新しい文書に使用しますか?
-	Use the Insert key to switch overtype on and off	Insert キーで上書きのオンとオフを切り替える
 	Use this formatting as the default for:	この書式を既定として使用する対象:
 	Use wildcards	ワイルドカードを使う
 	User Name	ユーザー名
 	User name:	ユーザー名:
 	User templates:	ユーザー テンプレート:
+	Vector A	ベクトル A
+	Vector AB	ベクトル AB
+	Venezuela	ベネズエラ
 	Version History	バージョン履歴
-	Version {version} ({build})	バージョン {version}（{build}）
+	Version {version} ({build})	バージョン {version} ({build})
 	Vertical Alignment	垂直方向の配置
+	Vertical Bars	縦棒
+	Vertical Dots	縦ドット
+	Vertical alignment	垂直方向の配置
 	Vertical alignment:	垂直方向の配置:
+	Vietnamese	ベトナム語
 	View Alt Text…	代替テキストを表示…
 	View Gridlines	グリッド線の表示
 	View Side by Side	並べて比較
 	View State	表示の状態
-	View › Focus hides everything but your words. I'll wait outside.	表示 › フォーカス で、文字以外はすべて隠れます。わたしは外で待ってますね。
+	View and edit the document's custom properties.	文書のカスタムプロパティを表示・編集します。
+	View › Focus hides everything but your words. I'll wait outside.	「表示 › フォーカス」で、文字以外はすべて隠れます。わたしは外で待ってますね。
+	Viewing	閲覧
+	Viewing — view the file but make no changes	閲覧 — 変更せずにファイルを表示
 	Views	表示
 	Visual effects	視覚効果
+	Vivid 200%	鮮やか 200%
 	Volume	巻
+	Volume Integral	体積積分
+	Volume Integral with Limits	上下限付き体積積分
+	Volume Integral with Stacked Limits	上下限 (縦積み) 付き体積積分
 	W:	幅:
-	Waiting for the save to finish…	保存が完了するのを待っています…
+	Wait for the print job to finish submitting before closing.	閉じる前に、印刷ジョブの送信が完了するまでお待ちください。
 	Waiting for Zotero…	Zotero を待っています…
+	Waiting for the save to finish…	保存が完了するのを待っています…
 	Warm Gradient with Outline	暖色のグラデーションと輪郭
 	Warnings ({n})	警告 ({n})
+	Washout	薄色
 	Wave	波線
 	Weather	天気
 	Web Layout	Web レイアウト
@@ -2102,6 +2870,7 @@
 	Web\nLayout	Web レイアウト
 	Wed	水
 	Weight	太さ
+	Welsh	ウェールズ語
 	West	西
 	When this document was first created	文書の作成日
 	When this document was most recently printed	文書の最終印刷日
@@ -2109,27 +2878,31 @@
 	White Space	空白
 	White space	空白
 	Who the document properties name as author	文書の作成者
+	Whole Table	表全体
 	Whole document	文書全体
 	Whole page	ページ全体
-	Whole Table	表全体
 	Whole words	単語単位で探す
 	Wide	広い
 	Widow/Orphan Control	改ページ時 1 行残して段落を区切らない
 	Widow/Orphan control	改ページ時 1 行残して段落を区切らない
 	Width and spacing	幅と間隔
+	Wildcards (regex)	ワイルドカード (正規表現)
 	With:	修正後の文字列:
 	Word 2003 XML Document (*.xml)	Word 2003 XML ドキュメント (*.xml)
 	Word Count	文字カウント
-	Word document	Word 文書
-	Word document (*.docx)	Word 文書 (*.docx)
 	Word Left	前の単語へ
-	Word level	単語単位
 	Word Right	次の単語へ
 	Word XML Document (*.xml)	Word XML ドキュメント (*.xml)
+	Word document	Word 文書
+	Word document (*.docx)	Word 文書 (*.docx)
+	Word level	単語単位
+	Word sources	Word の資料
+	Word template	Word テンプレート
 	WordArt	ワードアート
 	WordArt Styles	ワードアートのスタイル
 	WordCraft	WordCraft
 	WordCraft is now the default app for Word documents.	WordCraft が Word 文書の既定のアプリになりました。
+	WordCraft {version} is currently the newest version available.	WordCraft {version} は現在最新のバージョンです。
 	Words only	単語のみ
 	Wrap Text	文字列の折り返し
 	Wrap Text Sides	文字を配置する側
@@ -2138,186 +2911,159 @@
 	Write a reply	返信を入力
 	Writer's block? I find staring at the cursor helps. It's been blinking at me for years.	書けなくなりました? カーソルを見つめるといいですよ。あの子、何年もわたしに向かって点滅してますから。
 	Year	年
-	You haven't saved in a while, and AutoSave is off. Save now?	しばらく保存していませんし、自動保存もオフです。今すぐ保存しますか?
-	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	リストを始めましたね。終わらせるには Enter を 2 回、項目の先頭で Backspace を押すとただの文字に戻ります。
+	Yields	導出
+	You can also right-click the count in the status bar to change it.	ステータスバーのカウントを右クリックして変更することもできます。
+	You haven't saved in a while, and AutoSave is off. Save now?	しばらく保存しておらず、自動保存もオフです。今すぐ保存しますか?
+	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	リストを始めましたね。終わらせるには Enter を 2 回押してください。項目の先頭で Backspace を押すと、通常の文字に戻ります。
 	Your changes will be lost if you don't save them.	保存しないと、変更内容は失われます。
 	Your document is now the most saved document in history.	この文書は、これまでで一番保存された文書になりました。
+	Your languages	使用する言語
+	Your own dictionary	独自の辞書
 	Your system doesn't report an animation setting, so animation effects stay on.	システムからアニメーションの設定を取得できないため、アニメーション効果はオンのままです。
 	Your system has animation effects turned off.	システムのアニメーション効果はオフです。
 	Your system has animation effects turned on.	システムのアニメーション効果はオンです。
-	Zoom In	拡大
-	Zoom Out	縮小
+	Zoom to	拡大率
 	Zotero	Zotero
 	Zotero: cancelled	Zotero: キャンセルしました
 	Zotero: done	Zotero: 完了
+	a drawing canvas can't be ungrouped	描画キャンバスはグループ解除できません
+	a drawing canvas can't go inside a text box	描画キャンバスはテキスト ボックス内に配置できません
+	a group holding Word ink can't be ungrouped yet	Word のインクを含むグループはまだグループ解除できません
+	a shape inside a drawing canvas is placed by the canvas	描画キャンバス内の図形の配置はキャンバス側で制御されます
+	a, b, c, …	a, b, c, …
+	an agent	エージェント
+	can't split at the first row	先頭の行では表を分割できません
+	charts and diagrams can't be moved or resized yet	グラフと図解はまだ移動やサイズ変更ができません
+	cm	cm
+	development build	開発ビルド
+	drop caps can't go in a table	ドロップ キャップは表の中に入れられません
+	from Unicode (hex)	Unicode (16 進)
+	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	i, ii, iii, …	i, ii, iii, …
+	leave the equation first	先に数式を終了してください
+	lowercase	小文字
+	mm	mm
+	no equation at the caret	カーソル位置に数式がありません
+	not editing an equation	数式を編集していません
+	nothing is selected	何も選択されていません
+	n×n Identity Matrix	n×n 単位行列
+	n×n Matrix	n×n 行列
+	only in Outline view	アウトライン表示でのみ使用できます
+	only the desktop app has several windows	複数ウィンドウに対応しているのはデスクトップアプリのみです
+	pi	pi
+	pt	pt
+	select a SmartArt graphic first	先に SmartArt グラフィックを選択してください
+	select a chart first	先にグラフを選択してください
+	select a connector first	先にコネクターを選択してください
+	select a diagram first	先に図解を選択してください
+	select a drawing canvas first	先に描画キャンバスを選択してください
+	select a floating picture or shape first	先に浮動の画像または図形を選択してください
+	select a group first	先にグループを選択してください
+	select a picture first	先に画像を選択してください
+	select a picture or shape first	先に画像または図形を選択してください
+	select a shape first	先に図形を選択してください
+	select a shape or decorative text first	先に図形または装飾文字を選択してください
+	select a text box first	先にテキスト ボックスを選択してください
+	select a text box linked to another first	先に別のボックスにリンクされたテキスト ボックスを選択してください
+	select recipients first	先に宛先を選択してください
+	select two or more cells to merge	結合するセルを 2 つ以上選択してください
+	select two or more pictures or shapes first (Shift+click)	先に 2 つ以上の画像または図形を選択してください (Shift+クリック)
+	set your name in File › Options	ファイル › オプションで名前を設定してください
+	tOGGLE cASE	大文字・小文字の反転
+	text boxes can't go inside a text box	テキスト ボックスはテキスト ボックス内に配置できません
+	the Clipboard pane is empty	クリップボード ウィンドウは空です
+	the Spike is empty	スパイクは空です
+	the cursor isn't in a table	カーソルが表の中にありません
+	the document is protected	文書は保護されています
+	the paragraph is empty	段落が空です
+	the paragraph starts with a space	段落がスペースで始まっています
+	there is no ink to replay	再生するインクがありません
+	there is nothing to undo	元に戻す操作はありません
+	there's no citation after the caret	カーソルの後に引用文献がありません
+	this SmartArt was made in another program: WordCraft shows it but can't edit it	この SmartArt は別のプログラムで作成されました: WordCraft では表示できますが編集できません
+	this chart was made in another program: WordCraft shows it but can't edit it	このグラフは別のプログラムで作成されました: WordCraft では表示できますが編集できません
+	this diagram can't be edited	この図解は編集できません
+	this diagram was made in another program: WordCraft shows it but can't edit it	この図解は別のプログラムで作成されました。WordCraft では表示できますが編集できません
+	this item is already at the top level	この項目は既に最上位レベルです
+	this session has no Normal template (headless or without preferences)	このセッションには通常テンプレートがありません (ヘッドレスまたは設定なし)
+	this session has no Normal template (headless or without preferences): use "scope": "document"	このセッションには通常テンプレートがありません (ヘッドレスまたは設定なし): "scope": "document" を使用してください
+	this text box is already linked: break the link first	このテキスト ボックスは既にリンクされています: 先にリンクを解除してください
+	turn on View Side by Side first	先に「並べて表示」を有効にしてください
+	x bar	x バー
 	{added}; {count} couldn't be read: {names}	{added}。読み込めなかったもの {count} 件: {names}
 	{added}; {n} skipped (limit {max})	{added}。{n} 件をスキップしました (上限 {max})
+	{chars} characters	{chars} 文字
+	{chars} characters (no spaces)	{chars} 文字 (スペースを含めない)
 	{cols}×{rows} Table	{cols}×{rows} の表
 	{contributors} contributors · {commits} commits	貢献者 {contributors} 人 · コミット {commits} 件
 	{count} items highlighted	{count} 件を強調表示しました
 	{count} of {total} pages will print	{total} ページ中 {count} ページを印刷します
-	{count} of {total} recipients will be merged.	差し込む宛先: {total} 件中 {count} 件
+	{count} of {total} recipients will be merged.	{total} 件中 {count} 件の宛先を差し込みます。
+	{field}, record {n}	{field}、レコード {n}
+	{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list.	{font} はこのコンピューターにインストールされていないため、{shown} で表示されています。改行位置やページ数が作成元と異なる場合があります。フォントファイルをお持ちの場合は、この一覧の末尾にある「フォントを追加…」から追加してください。
 	{group} settings	{group} の設定
+	{key} checks the spelling and grammar of the whole document.	{key} で文書全体のスペル チェックと文章校正を行います。
+	{key} counts your words, characters and paragraphs.	{key} で単語数、文字数、段落数を数えられます。
+	{key} finds and replaces text, formatting and special characters.	{key} で文字列、書式、特殊文字を検索して置換できます。
+	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} で直前の操作を繰り返せます。見出し 10 個の書式設定も、1 クリックと 9 回のキー操作で完了。
+	{key} starts a new line without starting a new paragraph.	{key} で、新しい段落にせずに改行できます。
+	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} で新しいページを始められます。ページが変わるまで Enter を押し続けるより、ずっとスマートです。
+	{key} turns the selected text into a link.	{key} で選択した文字列をリンクにできます。
 	{key}+Click to follow link	{key} キーを押しながらクリックしてリンク先を表示
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}、{columns} × {rows}、{size} ({paper})
-	{language} (no dictionary)	{language}（辞書なし）
+	{language} (default)	{language} (既定)
+	{language} (dictionary unreadable)	{language} (辞書を読み取り不可)
+	{language} (no dictionary)	{language} (辞書なし)
+	{language} ({region})	{language} ({region})
 	{language} is now the document's default language.	{language} がこの文書の既定の言語になりました。
+	{language} proofing isn't installed.	{language} の校正ツールはインストールされていません。
+	{language}: WordCraft doesn't check spelling or grammar in this language yet.	{language}: WordCraft はこの言語のスペル チェックと文章校正にまだ対応していません。
 	{language}: no dictionary found	{language}: 辞書が見つかりません
-	{language}: WordCraft doesn't check spelling or grammar in this language yet.	{language}: WordCraft はこの言語のスペルと文法をまだチェックしません。
 	{language}: {file}	{language}: {file}
+	{language}: {file} (unreadable: {reason})	{language}: {file} (読み取り不可: {reason})
 	{names} and {n} more	{names} ほか {n} 件
 	{name}   {height} × {width} in	{name}   {height} × {width} インチ
 	{name}   {height} × {width} mm	{name}   {height} × {width} mm
 	{name} already exists. Choose Save again to replace it.	{name} は既に存在します。置き換えるには、もう一度 [保存] を選んでください。
 	{name} is protected with a password.	{name} はパスワードで保護されています。
+	{name} options	{name} のオプション
 	{name} wasn't found.	{name} が見つかりません。
+	{n} KB	{n} KB
+	{n} MB	{n} MB
 	{n} entries marked.	{n} 件の項目を登録しました。
 	{n} lines	{n} 行
 	{n} pt	{n} pt
+	{paper}   {width} × {height}	{paper}   {width} × {height}
+	{selected} of {chars} characters	{selected} / {chars} 文字
+	{selected} of {chars} characters (no spaces)	{selected} / {chars} 文字 (スペースを含めない)
 	{selected} of {words} words	{selected}/{words} 語
 	{size} pt	{size} pt
+	{status} (not compared: {items})	{status} (比較対象外: {items})
 	{width} × {height} mm	{width} × {height} mm
 	{width} × {height} pixels	{width} × {height} ピクセル
 	{words} words	{words} 語
 	{words} words and counting. Literally. I'm counting.	{words} 語、まだまだ増えてます。本当に。わたしが数えてます。
-	{words} words! I'd throw confetti but I'd have to clean it up.	{words} 語! パーティーを開きたいけど、片付けるのはわたしなので。
-	{words} words. That's {words} more than I've written today.	{words} 語。わたしが今日書いた分より {words} 語も上回っています。
-	“{text}” ({row}, {series}) isn't a number.	「{text}」（{row}、{series}）は数値ではありません。
-	Add a language…	言語を追加…
-	Add a language	言語を追加
-	Your languages	使用する言語
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	英語、この文書の言語、インストール済みのすべての言語パック。言語パックはスペルチェック用の辞書とハイフネーションを追加します。
-	Set as default	既定に設定
-	New blank documents are written in this language	新しい白紙の文書はこの言語で書かれます
-	{language} (default)	{language}（既定）
-	Built in	内蔵
-	Your own dictionary	独自の辞書
-	System dictionary	システム辞書
-	Not available yet	まだ利用できません
-	Grammar built in	文法チェック内蔵
-	Install spelling ({size})	スペルチェックをインストール（{size}）
-	Its dictionary couldn't be read: {reason}	辞書を読み込めませんでした: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	ダウンロードはオフです。「言語を追加…」または「インストール」をクリックするとオンになり、WordCraft は GitHub から言語パックとフォントをダウンロードします。
-	Search:	検索:
-	Dutch, Nederlands or nl	オランダ語、Nederlands または nl
-	No languages to show yet.	表示できる言語はまだありません。
-	No language matches your search.	検索に一致する言語はありません。
-	An installed Language pack is used after this folder.	インストール済みの言語パックは、このフォルダーの後に使われます。
-	Dictionary files	辞書ファイル
-	Possible spelling mistake	スペルミスの可能性
-	Gets the list of Language packs, then this language's pack if there is one.	言語パックの一覧を取得し、続いてこの言語のパックがあればそれを取得します。
-	Afrikaans	アフリカーンス語
-	Belarusian	ベラルーシ語
-	Bulgarian	ブルガリア語
-	Bosnian	ボスニア語
-	Catalan	カタルーニャ語
-	Catalan (Valencian)	カタルーニャ語（バレンシア語）
-	Welsh	ウェールズ語
-	Esperanto	エスペラント語
-	Persian	ペルシア語
-	Irish	アイルランド語
-	Galician	ガリシア語
-	Hungarian	ハンガリー語
-	Armenian	アルメニア語
-	Icelandic	アイスランド語
-	Georgian	ジョージア語
-	Lithuanian	リトアニア語
-	Latvian	ラトビア語
-	Macedonian	マケドニア語
-	Norwegian (Nynorsk)	ノルウェー語（ニーノシュク）
-	Slovak	スロバキア語
-	Slovenian	スロベニア語
-	Albanian	アルバニア語
-	Swahili	スワヒリ語
-	Tamil	タミル語
-	Thai	タイ語
-	Vietnamese	ベトナム語
-	Set as Default Language	既定の言語に設定
-	{language} ({region})	{language}（{region}）
-	U.A.E.	アラブ首長国連邦
-	Angola	アンゴラ
-	Argentina	アルゼンチン
-	Austria	オーストリア
-	Australia	オーストラリア
-	Bosnia and Herzegovina	ボスニア・ヘルツェゴビナ
-	Belgium	ベルギー
-	Bolivia	ボリビア
-	Brazil	ブラジル
-	Belarus	ベラルーシ
-	Canada	カナダ
-	Switzerland	スイス
-	Chile	チリ
-	China	中国
-	Colombia	コロンビア
-	Costa Rica	コスタリカ
-	Cuba	キューバ
-	Cabo Verde	カーボベルデ
-	Cyprus	キプロス
-	Germany	ドイツ
-	Dominican Republic	ドミニカ共和国
-	Ecuador	エクアドル
-	Egypt	エジプト
-	Spain	スペイン
-	Finland	フィンランド
-	France	フランス
-	United Kingdom	英国
-	Equatorial Guinea	赤道ギニア
-	Guatemala	グアテマラ
-	Hong Kong SAR	香港特別行政区
-	Honduras	ホンジュラス
-	Ireland	アイルランド
-	India	インド
-	Iraq	イラク
-	Italy	イタリア
-	Jamaica	ジャマイカ
-	Jordan	ヨルダン
-	Kuwait	クウェート
-	Kazakhstan	カザフスタン
-	Lebanon	レバノン
-	Liechtenstein	リヒテンシュタイン
-	Luxembourg	ルクセンブルク
-	Morocco	モロッコ
-	Monaco	モナコ
-	Montenegro	モンテネグロ
-	Macao SAR	マカオ特別行政区
-	Mexico	メキシコ
-	Malaysia	マレーシア
-	Mozambique	モザンビーク
-	Nicaragua	ニカラグア
-	Netherlands	オランダ
-	New Zealand	ニュージーランド
-	Panama	パナマ
-	Peru	ペルー
-	Philippines	フィリピン
-	Puerto Rico	プエルトリコ
-	Portugal	ポルトガル
-	Paraguay	パラグアイ
-	Qatar	カタール
-	Russia	ロシア
-	Singapore	シンガポール
-	El Salvador	エルサルバドル
-	Syria	シリア
-	Taiwan	台湾
-	Ukraine	ウクライナ
-	United States	米国
-	Uruguay	ウルグアイ
-	Venezuela	ベネズエラ
-	South Africa	南アフリカ
-
-# Descriptive feature names; legacy rows remain for earlier app pins.
-	Diagram	図解
-	Insert Diagram	図解を挿入
-	Diagram Design	図解のデザイン
-	Diagram Styles	図解のスタイル
-	Decorative Text	装飾文字
-	Decorative Text Styles	装飾文字のスタイル
-	select a diagram first	先に図解を選択してください
-	this diagram was made in another program: WordCraft shows it but can't edit it	この図解は別のプログラムで作成されました。WordCraft では表示できますが編集できません
-	this diagram can't be edited	この図解は編集できません
-@msg	a diagram holds at most {MAX_ITEMS} items	図解には最大 {MAX_ITEMS} 個の項目を含められます
-@msg	unknown decorative text style `{id}`	不明な装飾文字のスタイル `{id}`
-	select a shape or decorative text first	先に図形または装飾文字を選択してください
-
+	{words} words! I'd throw confetti but I'd have to clean it up.	{words} 語! 紙吹雪をまきたいけど、片付けるのはわたしなので。
+	{words} words. That's {words} more than I've written today.	{words} 語。わたしが今日書いた分より {words} 語多いです。
+	“{text}” ({row}, {series}) isn't a number.	「{text}」({row}、{series}) は数値ではありません。
+	✓ None	✓ なし
+	➕ New comment	➕ 新しいコメント
+	📂  Browse…	📂  参照…
 @id	age.nowShort	たった今
+@msg	a diagram holds at most {MAX_ITEMS} items	図解の項目は最大 {MAX_ITEMS} 個までです
+@msg	unknown decorative text style `{id}`	不明な装飾文字のスタイル `{id}`
+@plural	{n} day ago|{n} days ago	{n} 日前
 @plural	{n} h ago|{n} h ago	{n} 時間前
+@plural	{n} hour ago|{n} hours ago	{n} 時間前
 @plural	{n} min ago|{n} min ago	{n} 分前
+@plural	{n} minute ago|{n} minutes ago	{n} 分前
+@plural	{n} month ago|{n} months ago	{n} か月前
+@plural	{n} reply|{n} replies	{n} 件の返信
+@plural	{n} year ago|{n} years ago	{n} 年前
+numerals	Arabic	アラビア数字
+numerals	Context	文脈に合わせる
+numerals	Hindi	ヒンディー数字
+numerals	System	システム
+preview	Title	タイトル
+spacing	Open	広め
+template	Letter	レター

@@ -21,23 +21,27 @@
 	Auto Spell Check	自動スペルチェック
 	Bevel	ベベル
 	Blank	空白
-	Blank Document Presets ({count})	空白ドキュメントのプリセット（{count}）
+	Blank Document Presets ({count})	空白ドキュメントのプリセット ({count})
 	Bleed	裁ち落とし
 	Brush	ブラシ
 	Brush size	ブラシサイズ
 	Character Spacing	文字間隔
+	Character spacing	文字間隔
 	Clean Up…	余分なポイントを削除…
 	Clipping Masks	クリッピングマスク
 	Close Path	パスを閉じる
+	Concentric	同心円
 	Contiguous	隣接
 	Contour	輪郭
 	Convert Anchor Point	アンカーポイントの切り替え
 	Copyright Symbol	著作権記号
+	Count	数
 	Create Outlines	アウトラインを作成
 	Create Trim Marks	トリムマークを作成
 	Crop Image	画像の切り抜き
 	Custom…	カスタム…
 	Delete Point	ポイントを削除
+	Delete Points	ポイントを削除
 	Delete Preset	プリセットを削除
 	Design File Compatibility	デザインファイルの互換性
 	Despeckle	ダスト除去
@@ -49,6 +53,7 @@
 	Documentation	ドキュメント
 	Edit Clipping Path	クリッピングパスを編集
 	Edit Custom Dictionary…	カスタム辞書を編集…
+	Edit Points	ポイントを編集
 	Edit Selection…	選択範囲を編集…
 	Envelope Options…	エンベロープオプション…
 	Erase…	消去…
@@ -60,19 +65,25 @@
 	Export As SVG…	SVG として書き出し…
 	Export Selection…	選択範囲を書き出し…
 	Fill & Stroke	塗りと線
-	Fill Color	カラー (塗り)
+	Fill Color	塗りカラー
 	Filters	フィルター
 	Find Font…	フォントの検索と置換…
 	Find and Replace…	検索と置換…
 	Fisheye	魚眼
+	Fit to Page	ページに合わせる
 	Flag	旗
 	Font Family	フォントファミリー
 	Font Family & Style	フォントファミリー (スタイル)
 	Font Family, Style & Size	フォントファミリー (スタイルとサイズ)
 	Free Distort	自由変形
+	Freehand	フリーハンド
+	Gap	間隔
 	Graphic Style	グラフィックスタイル
 	Graphic Styles	グラフィックスタイル
+	Greek	ギリシャ文字
 	Greyscale	グレースケール
+	Grid Options…	グリッドオプション…
+	Grid spacing	グリッド間隔
 	Group name	グループ名
 	History…	履歴…
 	Horizontal & Vertical Align Center	水平方向および垂直方向中央に整列
@@ -83,9 +94,10 @@
 	Image Trace	画像トレース
 	Image Trace…	画像トレース…
 	Image…	画像…
+	Increment angle	角度の増分
 	Inner	内側
 	Inverse	選択範囲を反転
-	Lasso Select	なげなわ選択
+	Lasso Select	投げ縄選択
 	Library…	ライブラリ…
 	Line Spacing	行間
 	Make Compound Path	複合パスを作成
@@ -94,29 +106,31 @@
 	Make with Mesh…	メッシュで作成…
 	Make with Top Object	最前面のオブジェクトで作成
 	Merge…	結合…
+	Millimetres	ミリメートル
 	Minus Back	背面オブジェクトで型抜き
 	Minus Front	前面オブジェクトで型抜き
 	Move…	移動…
 	New from Template…	テンプレートから新規…
 	Next Object Above	前面のオブジェクト
 	Next Object Below	背面のオブジェクト
-	No Fill	塗りつぶしなし
+	No Fill	塗りなし
 	No Recent Documents	最近使用したドキュメントはありません
 	Normal Screen Mode	標準スクリーンモード
 	Objects	オブジェクト
 	Offset Path…	パスのオフセット…
 	Offset…	オフセット…
 	Open Paths	オープンパス
+	Open folder	フォルダーを開く
 	Ornaments	装飾記号
 	Other Layers	その他のレイヤー
 	Outline Stroke	パスのアウトライン
 	Outline view	アウトライン表示
 	Page Setup	ページ設定
 	Page width	ページ幅
-	Paste in Back	背面へペースト
-	Paste in Front	前面へペースト
-	Paste in Place	同じ位置にペースト
-	Paste without Formatting	書式なしでペースト
+	Paste in Back	背面に貼り付け
+	Paste in Front	前面に貼り付け
+	Paste in Place	同じ位置に貼り付け
+	Paste without Formatting	書式なしで貼り付け
 	Perpendicular	垂直距離
 	Pixel Preview	ピクセルプレビュー
 	Place…	配置…
@@ -126,7 +140,7 @@
 	Print resolution	印刷解像度
 	Quit	終了
 	Rasterize…	ラスタライズ…
-	Recent ({count})	最近使用した項目（{count}）
+	Recent ({count})	最近使用した項目 ({count})
 	Recent Fonts	最近使用したフォント
 	Recolor	再配色
 	Recolor Artwork	アートワークを再配色
@@ -136,39 +150,44 @@
 	Release Compound Path	複合パスを解除
 	Release Guides	ガイドを解除
 	Replicate	レプリケート
-	Reset Bounding Box	バウンディングボックスのリセット
-	Reset Rotate View	ビューを回転の初期化
+	Reset Bounding Box	バウンディングボックスをリセット
+	Reset Rotate View	ビューの回転をリセット
 	Reset Workspace	ワークスペースをリセット
 	Reset with Warp…	ワープでリセット…
 	Reverse Path Direction	パスの方向反転
-	Rotate 180°	180°回転
-	Rotate 90° Clockwise	時計回りに 90°回転
+	Rotate 180°	180° 回転
+	Rotate 90° Clockwise	時計回りに 90° 回転
 	Rotate View	ビューを回転
-	Rotate view	表示を回転
+	Rotate view	ビューを回転
 	Rotate…	回転…
 	Row	行
 	Same	共通
 	Save as PDF…	PDF として保存…
+	Scale Text Attributes	テキスト属性を拡大縮小
 	Scale…	拡大・縮小…
+	Select by Color	色で選択
 	Selections	選択範囲
 	Sentence case	文頭のみ大文字
 	Shear	シアー
 	Shear…	シアー…
 	Show Hidden Characters	制御文字を表示
+	Show grid	グリッドを表示
+	Show guides	ガイドを表示
 	Sides	辺の数
 	Smart Punctuation…	欧文用字形の自動置換…
 	Smooth	スムーズ
 	Snap to Point	ポイントにスナップ
-	Solid fill	単色の塗りつぶし
+	Solid fill	単色塗り
 	Spelling…	スペルチェック…
 	Spiral	スパイラル
 	Split Into Grid…	グリッドに分割…
 	Start Recording	記録を開始
+	Start angle	開始角度
 	Stencil	ステンシル
 	Stray Points	余分なポイント
 	Stroke Weight	線幅
-	Text Fill Color	テキストカラー (塗り)
-	Text Stroke Color	テキストカラー (線)
+	Text Fill Color	テキストの塗りカラー
+	Text Stroke Color	テキストの線カラー
 	Text size	文字サイズ
 	Title Case	単語の先頭のみ大文字
 	Trace	トレース
@@ -180,6 +199,7 @@
 	Unite	合体
 	Unlock All	すべてをロック解除
 	Update Selection	選択範囲を更新
+	Variation	バリエーション
 	Vertical Distribute Bottom	垂直方向下に分布
 	Vertical Distribute Center	垂直方向中央に分布
 	Vertical Distribute Space	垂直方向等間隔に分布

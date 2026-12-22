@@ -11,11 +11,698 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
+	A change applies the next time an AI app connects. One that is running keeps the apps it started with.	変更は AI アプリが次に接続したときに反映されます。実行中のアプリは起動時の状態を維持します。
+	A new version is available. Download it to replace this version?	新しいバージョンがあります。ダウンロードして、このバージョンと置き換えますか？
 	A new version is available. Would you like to relaunch with the updated version?	新しいバージョンがあります。更新後のバージョンで再起動しますか？
+	A quote isn't closed.	引用符が閉じられていません。
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	追加するソースは審査されていません。信頼できるインデックスのみを追加してください。すべてのフォントは使用前に引き続きインデックスと照合されます。
+	AI agents	AI エージェント
+	AI connections	AI 接続
+	AI provider connections are not configurable in this build yet.	このビルドでは AI プロバイダー接続をまだ設定できません。
+	API & Local Models	API とローカルモデル
+	About this app	このアプリについて
+	Add a community app	コミュニティアプリを追加
+	Add a source	ソースを追加
+	Add connection	接続を追加
+	Add desktop shortcut	デスクトップショートカットを追加
+	Added	追加済み
+	Added. It downloads once downloads are allowed.	追加しました。ダウンロードが許可されるとダウンロードされます。
+	Adds the Craft apps to that client. Restart the client afterwards.	Craft アプリをそのクライアントに追加します。追加後はクライアントを再起動してください。
+	Agent apps	エージェントアプリ
+	All apps	すべてのアプリ
+	All categories	すべてのカテゴリ
+	All fonts	すべてのフォント
+	All installed apps	すべてのインストール済みアプリ
 	All releases	すべてのリリース
+	All sources	すべてのソース
+	All types	すべての種類
+	All users	すべてのユーザー
+	All {count} installed apps. An app you install later is included.	インストール済みの全 {count} アプリ。今後インストールするアプリも含まれます。
+	Allow MCP connections for Nightly apps	Nightly アプリの MCP 接続を許可
+	Allow MCP connections to Craft apps	Craft アプリへの MCP 接続を許可
+	Allow downloads to update	更新のダウンロードを許可
+	Allow font downloads	フォントのダウンロードを許可
+	Also update desktop and Start menu shortcut icons when you set a custom app icon	カスタムアプリアイコンを設定したときに、デスクトップとスタートメニューのショートカットアイコンも更新します
+	Also update the app's menu icon when you set a custom app icon	カスタムアプリアイコンを設定したときに、アプリのメニューアイコンも更新します
+	Announcements	お知らせ
+	Any language	すべての言語
+	Any script	すべての文字体系
 	App	アプリ
-column	App	アプリ
+	App access	アプリアクセス
 	App details	アプリの詳細
+	App size	アプリサイズ
+	App website	アプリのウェブサイト
+	Apps	アプリ
+	Apps MCP clients can use	MCP クライアントが使用できるアプリ
+	Apps agents can reach: {count}	エージェントがアクセスできるアプリ: {count}
+	Apps agents can use	エージェントが使用できるアプリ
+	Apps are placed inside this folder.	アプリはこのフォルダー内に配置されます。
+	Apps on this computer	このコンピューターのアプリ
+	Apps without a choice of their own use the default connection.	個別に選択していないアプリは既定の接続を使用します。
+	Apps you can install	インストールできるアプリ
+	Apps you hid	非表示にしたアプリ
+	Arch package (.pkg.tar.zst)	Arch パッケージ (.pkg.tar.zst)
+	ArtCraft Launcher	ArtCraft Launcher
+	ArtCraft Launcher can't install version {version} over this copy.	ArtCraft Launcher はこのインストール上にバージョン {version} をインストールできません。
+	ArtCraft Launcher is still running	ArtCraft Launcher は実行中です
+	ArtCraft Launcher {version}	ArtCraft Launcher {version}
+	ArtCraft Launcher {version} is available.	ArtCraft Launcher {version} が利用可能です。
+	ArtCraft apps only · Community apps keep their own icons	ArtCraft アプリのみ · コミュニティアプリは元のアイコンを維持します
+	ArtCraft on GitHub	GitHub の ArtCraft
+	ArtCraft on {name}	{name} の ArtCraft
+	Ask for permission once	確認を 1 回だけ行う
+	Ask for permission once when updating all apps	すべてのアプリを更新するときに確認を 1 回だけ行う
+	Automatically download and install updates	更新を自動でダウンロードしてインストール
+	Available	利用可能
+	Available Version	利用可能なバージョン
+	Available in Developer Builds	開発者ビルドで利用可能
+	Available to install	インストール可能
+	Available · {date}	利用可能 · {date}
+	Available: {version}	利用可能: {version}
+	Back to top	先頭へ戻る
+	Back up important files. Files saved in Nightly may not open in Stable.	重要なファイルはバックアップしてください。Nightly で保存したファイルは安定版で開けない場合があります。
+	Before resetting	リセットする前に
+	Before you reset, copy the settings file from the config folder.	リセットする前に、設定フォルダーから設定ファイルをコピーしてください。
+	Beta	ベータ版
+	Beta gets features early and can replace your stable installation. Each app can override this.	ベータ版では新機能を先行して利用でき、安定版を上書きする場合があります。アプリごとに変更できます。
+	Betas and release candidates can replace your stable installation.	ベータ版とリリース候補版は、安定版を上書きする場合があります。
+	Browse by Craft app	Craft アプリから探す
+	Browse community projects on craft.ing.	craft.ing でコミュニティプロジェクトを探します。
+	Build details	ビルド詳細
+	Build info is outdated.	ビルド情報が古くなっています。
+	Build {id}	ビルド {id}
+	Built-in index	内蔵インデックス
+	By {name}	作成者: {name}
+	Cancel download	ダウンロードをキャンセル
+	Cancel update	更新をキャンセル
+	Catalog order	カタログ順
+	Catalog source	カタログのソース
+	Change app access	アプリアクセスを変更
+	Change icon	アイコンを変更
+	Change moves the downloads there, into a folder of the launcher's own.	変更すると、ランチャー専用のフォルダーへダウンロードデータが移動されます。
+	Changed since added	追加後に変更あり
+	Changing this comes later.	変更機能は今後のアップデートで対応予定です。
+	Check details	詳細を確認
+	Check for updates to install.	インストールするアップデートを確認してください。
+	Check for updates.	アップデートを確認してください。
+	Check now	今すぐ確認
+	Checked {ago}	最終確認: {ago}
+	Checked {ago} · using {sources}	最終確認: {ago} · 取得元: {sources}
+	Checking for updates…	更新を確認中…
+	Checking…	確認中…
+	Choose version	バージョンを選択
+	Choose which Craft apps AI agents can use.	AI エージェントが使用できる Craft アプリを選びます。
+	Choose which Craft apps MCP clients can use.	MCP クライアントが使用できる Craft アプリを選びます。
+	Classic apps	クラシックアプリ
+	Clear all	すべてクリア
+	Clear cache	キャッシュをクリア
+	Clears settings and caches. Installed apps and your files stay.	設定とキャッシュを削除します。インストール済みのアプリとファイルは保持されます。
+	Click to enlarge	クリックして拡大
+	Click to reverse the order	クリックして順序を反転
+	Click to sort by this column	クリックしてこの列で並べ替え
+	Close matches for “{query}”	「{query}」に近い一致
+	Comfortable	ゆったり
+	Comfortable gives controls more room.	ゆったり表示ではコントロールの間隔を広げます。
+	Coming later, once review and signing are in place.	審査と署名の仕組みが整い次第、対応予定です。
+	Coming later. The launcher does not install or update extensions yet.	今後の対応予定です。ランチャーはまだ拡張機能のインストールや更新に対応していません。
+	Coming later. The launcher does not load plugins from a folder yet.	今後の対応予定です。ランチャーはまだフォルダーからのプラグイン読み込みに対応していません。
+	Coming later. The launcher shows the connections saved for the Craft apps. It cannot add, change or test one yet.	今後の対応予定です。現在は Craft アプリに保存された接続を表示できますが、追加・変更・テストにはまだ対応していません。
+	Coming soon	近日公開
+	Compact	コンパクト
+	Config & logs	設定とログ
+	Config file	設定ファイル
+	Configuration copied.	設定をコピーしました。
+	Connection lost	接続が切断されました
+	Copy JSON	JSON をコピー
+	Copy diagnostics	診断情報をコピー
+	Copy for Codex (TOML)	Codex 用にコピー (TOML)
+	Copy for VS Code	VS Code 用にコピー
+	Copy path	パスをコピー
+	Copy the configuration and paste it into the client's MCP settings.	設定をコピーして、クライアントの MCP 設定に貼り付けてください。
+	Could not check for developer builds.	開発者ビルドを確認できませんでした。
+	Could not check for pre-release builds.	プレリリースビルドを確認できませんでした。
+	Couldn't change the font download setting: {e}	フォントのダウンロード設定を変更できませんでした: {e}
+	Couldn't change the font previews setting: {e}	フォントプレビュー設定を変更できませんでした: {e}
+	Couldn't change the login item: {e}	ログイン項目を変更できませんでした: {e}
+	Couldn't change where new fonts go: {e}	新しいフォントの保存先を変更できませんでした: {e}
+	Couldn't check for updates: {f}	更新を確認できませんでした: {f}
+	Couldn't clear the cache: {e}	キャッシュをクリアできませんでした: {e}
+	Couldn't export the settings: {e}	設定を書き出せませんでした: {e}
+	Couldn't move the downloads: {e}	ダウンロードデータを移動できませんでした: {e}
+	Couldn't open the folder: {e}	フォルダーを開けませんでした: {e}
+	Couldn't use this server: {e}	このサーバーを使用できませんでした: {e}
+	Couldn’t check for developer builds.	開発者ビルドを確認できませんでした。
+	Couldn’t check {app} for updates: {reason}	{app} のアップデートを確認できませんでした: {reason}
+	Couldn’t finish installing the {app} developer build: {reason}	{app} の開発者ビルドのインストールを完了できませんでした: {reason}
+	Couldn’t finish uninstalling the {app} developer build: {reason}	{app} の開発者ビルドのアンインストールを完了できませんでした: {reason}
+	Couldn’t open the {app} developer build: {reason}	{app} の開発者ビルドを開けませんでした: {reason}
+	Couldn’t show the {app} developer build: {reason}	{app} の開発者ビルドを表示できませんでした: {reason}
+	Couldn’t verify the latest build.	最新のビルドを検証できませんでした。
+	Craft App Suite	Craft App Suite
+	Credentials & routing	認証情報とルーティング
+	Current Version	現在のバージョン
+	Custom app icons	カスタムアプリアイコン
+	Custom folders use AppImage on Linux.	Linux で任意のフォルダーにインストールする場合は AppImage を使用します。
+	Custom icon	カスタムアイコン
+	Debian package (.deb)	Debian パッケージ (.deb)
+	Default channel	既定のチャンネル
+	Default icon	既定のアイコン
+	Default install folder	既定のインストール先フォルダー
+	Density	表示密度
+	Developer Build	開発者ビルド
+	Developer Builds	開発者ビルド
+	Developer build installation is unavailable on this platform.	このプラットフォームでは開発者ビルドをインストールできません。
+	Developer builds are off.	開発者ビルドはオフです。
+	Developer builds are off. Installed copies and their data are kept.	開発者ビルドはオフです。インストール済みのコピーとデータは保持されます。
+	Developer builds aren't available on this platform yet.	開発者ビルドはこのプラットフォームではまだ利用できません。
+	Developer builds let you try new work early, but they will have bugs and may lose unsaved work.	開発者ビルドでは開発中の機能を早期に試せますが、不具合が含まれており、未保存の作業内容が失われる可能性があります。
+	Developer builds need attention.	開発者ビルドの確認が必要です。
+	Diagnostics	診断情報
+	Diagnostics & backup	診断情報とバックアップ
+	Diagnostics copied.	診断情報をコピーしました。
+	Discard download	ダウンロードを破棄
+	Discover	見つける
+	Discover nightly builds (Developer Builds page)	Nightly ビルドを表示 (開発者ビルドページ)
+	Disk	ディスク
+	Disk & folders	ディスクとフォルダー
+	Disk image (.dmg)	ディスクイメージ (.dmg)
+	Download again	再ダウンロード
+	Download cancelled	ダウンロードをキャンセルしました
+	Download for {os}	{os} 版をダウンロード
+	Download paused	ダウンロード一時停止中
+	Download selected version	選択したバージョンをダウンロード
+	Download size: {size}	ダウンロードサイズ: {size}
+	Downloading	ダウンロード中
+	Downloading the sources…	ソースをダウンロード中…
+	Downloading {done} of {total}	ダウンロード中 {done} / {total}
+	Downloading {name} {version}	{name} {version} をダウンロード中
+	Downloading…	ダウンロード中…
+	Downloads and installs app updates in the background.	アプリのアップデートをバックグラウンドでダウンロードしてインストールします。
+	Downloads cache	ダウンロードキャッシュ
+	Downloads cache cleared	ダウンロードキャッシュをクリアしました
+	Downloads for {platform}	{platform} 用のダウンロード
+	Downloads running together share your connection, so each one is slower.	同時にダウンロードすると回線を共有するため、個別の速度は低下します。
+	Downloads the new version, replaces this one and opens it again	新しいバージョンをダウンロードし、現在のバージョンと置き換えて再び開きます
+	Drive {name}	ドライブ {name}
+	Each Nightly installs alongside its Stable app, with separate settings and data.	各 Nightly は安定版アプリと並行してインストールされ、設定とデータは分離されます。
+	Empty uses the default server. Installs try it first.	空欄の場合は既定のサーバーを使用します。インストール時はこのサーバーを優先して試します。
+	Enable Nightly builds	Nightly ビルドを有効にする
+	Enable Nightly builds first. Stays off by default even when Nightly builds are enabled.	先に Nightly ビルドを有効にしてください。Nightly ビルドを有効にしても、既定ではオフのままです。
+	Enable Nightly builds?	Nightly ビルドを有効にしますか?
+	Enable Nightly builds…	Nightly ビルドを有効にする…
+	Enable automatic installs in Settings to follow new nightly builds.	新しい Nightly ビルドを自動で適用するには、設定で自動インストールを有効にしてください。
+	Enable developer builds	開発者ビルドを有効にする
+	Enable developer builds?	開発者ビルドを有効にしますか?
+	Enable pre-release builds	プレリリースビルドを有効にする
+	Enable pre-release builds?	プレリリースビルドを有効にしますか?
+	Enabling discovery does not install any apps.	表示を有効にしてもアプリはインストールされません。
+	Enlarge picture	画像を拡大
+	Every Craft app	すべての Craft アプリ
+	Every Craft app reads its fonts from this folder.	すべての Craft アプリはこのフォルダーからフォントを読み込みます。
+	Experimental apps with separate installations, settings and data.	インストール・設定・データが分離された実験的アプリです。
+	Experimental builds may crash or lose unsaved work.	実験的ビルドはクラッシュしたり、未保存の作業内容を失ったりする場合があります。
+	Export a copy of app.ron or grab diagnostics before resetting launcher state.	ランチャーの状態をリセットする前に、app.ron のコピーを書き出すか診断情報を取得してください。
+	Export settings…	設定を書き出し…
+	Extensions	拡張機能
+	Extensions from other makers	外部制作の拡張機能
+	Extra plugin folder	追加プラグインフォルダー
+	Favourites	お気に入り
+	Feature flag	機能フラグ
+	Featured	おすすめ
+	Features	機能
+	Files saved by a newer version may not open in an older one.	新しいバージョンで保存したファイルは古いバージョンで開けない場合があります。
+	Filter extensions	拡張機能を絞り込む
+	Filters	フィルター
+	Finish or cancel downloads before clearing the cache	キャッシュをクリアする前に、ダウンロードを完了またはキャンセルしてください
+	Flag key	フラグキー
+	Flags added each time the app is opened	アプリを開くたびに追加されるフラグ
+	Flatpak bundle	Flatpak バンドル
+	Follow the system or choose a mode.	システム設定に従うか、モードを選択します。
+	Font preview server	フォントプレビューサーバー
+	Font sources	フォントソース
+	Fonts download from their sources only when you install one. Every Craft app shares this setting.	フォントはインストールするときだけソースからダウンロードされます。この設定はすべての Craft アプリで共有されます。
+	Fonts download from their sources only when you install one. Font previews have their own setting below. Every Craft app shares this setting.	フォントはインストールするときだけソースからダウンロードされます。フォントプレビューは下の設定で個別に切り替えられます。この設定はすべての Craft アプリで共有されます。
+	Fonts for every Craft app	すべての Craft アプリ用フォント
+	Fonts you haven't installed show a preview from the font server.	未インストールのフォントはフォントサーバーからプレビューを表示します。
+	Fonts you haven't installed show their previews from this server, and installs try it first. Empty uses the default server.	未インストールのフォントはこのサーバーからプレビューを表示し、インストール時もこのサーバーを優先して試します。空欄の場合は既定のサーバーを使用します。
+	Frequently used	よく使うもの
+	Full changelog	変更履歴の全文
+	Full release notes	リリースノート全文
+	Gallery	ギャラリー
+	GitHub limit hit; back in {min} min	GitHub の上限に達しました。{min} 分後に復旧します
+	GitHub repository	GitHub リポジトリ
+	GitHub's hourly limit was reached; full details return in {min} min	GitHub の時間あたりの上限に達しました。{min} 分後に詳細が表示されます
+	Go back	戻る
+	Go back to {version}?	{version} に戻しますか?
+	Going back to an older version of {app} isn't available for this kind of install yet.	この種類のインストールでは、{app} の古いバージョンに戻す機能はまだ利用できません。
+	Hidden (off)	非表示 (オフ)
+	Hidden Apps	非表示のアプリ
+	Hide App	アプリを非表示
+	Hide ArtCraft Launcher from the Dock while in the background	バックグラウンド時は Dock から ArtCraft Launcher を隠す
+	Hide community apps	コミュニティアプリを隠す
+	How often the launcher looks for new versions.	ランチャーが新しいバージョンを確認する間隔です。
+	Icon size	アイコンサイズ
+	Include pre-releases (betas and release candidates)	プレリリース (ベータ版とリリース候補) を含める
+	Includes apps you install later.	今後インストールするアプリも含まれます。
+	Index address	インデックスのアドレス
+	Inspired by	参考アプリ
+	Install	インストール
+	Install cancelled	インストールをキャンセルしました
+	Install cancelled. The download is kept for the next try.	インストールをキャンセルしました。ダウンロードしたファイルは次回のために保持されます。
+	Install developer build	開発者ビルドをインストール
+	Install folder	インストール先フォルダー
+	Install new apps as	新しいアプリのインストール形式
+	Install pre-release	プレリリースをインストール
+	Install scope	インストール範囲
+	Install updates automatically	アップデートを自動インストール
+	Install version {version}	バージョン {version} をインストール
+	Installation	インストール
+	Installed	インストール済み
+	Installed apps	インストール済みアプリ
+	Installed apps with a newer version	新しいバージョンがあるインストール済みアプリ
+	Installed copies and their data are kept. To discover new builds, enable developer builds in Settings.	インストール済みのコピーとデータは保持されます。新しいビルドを表示するには、設定で開発者ビルドを有効にしてください。
+	Installed copies and their data are kept. To discover new builds, enable pre-release builds in Settings.	インストール済みのコピーとデータは保持されます。新しいビルドを表示するには、設定でプレリリースビルドを有効にしてください。
+	Installed developer build	インストール済みの開発者ビルド
+	Installed for all users. Moving it needs the launcher's signed helper, which is not available yet.	すべてのユーザー向けにインストールされています。移動にはランチャーの署名済みヘルパーが必要ですが、まだ利用できません。
+	Installed for the Craft apps only: the copy into the system font folder was refused	Craft アプリ専用にインストールされました: システムのフォントフォルダーへのコピーが拒否されました
+	Installed pre-release copy	インストール済みのプレリリース版
+	Installed version	インストール済みバージョン
+	Installed with	インストール方法
+	Installed · latest {latest}	インストール済み · 最新 {latest}
+	Installed · up to date	インストール済み · 最新
+	Installed · {date}	インストール済み · {date}
+	Installed: {version}	インストール済み: {version}
+	Installer (.msi)	インストーラー (.msi)
+	Installer cache	インストーラーキャッシュ
+	Installing for {platform}	{platform} にインストール
+	Installing on Linux	Linux へのインストール
+	Installing on Windows	Windows へのインストール
+	Installing {version} keeps it pinned.	{version} をインストールすると、そのバージョンに固定されます。
+	Installing, then restarting…	インストール完了後、再起動します…
+	Installing…	インストール中…
+	It may have bugs, performance and stability issues, and unfinished work.	不具合、パフォーマンスや安定性の問題、未完成の機能が含まれる場合があります。
+	It's in the tray: open it or quit it from the tray icon, or turn this off in the settings.	トレイで実行中です。トレイのアイコンから開くか終了できます。この動作は設定でオフにできます。
+	Join the ArtCraft Discord	ArtCraft Discord に参加
+	Join the ArtCraft community on Discord	Discord で ArtCraft コミュニティに参加
+	Join the Discord	Discord に参加
+	Keep fonts in Craft apps only	フォントを Craft アプリ内のみに保持
+	Keep running in the tray	トレイで実行を継続
+	Keep running in the tray when the window is closed	ウィンドウを閉じてもトレイで実行し続ける
+	Key saved	キーを保存しました
+	Last attempt: {ago}	最終試行: {ago}
+	Last seen	最終確認
+	Last seen · {date}	最終確認 · {date}
+	Last seen: {version}	最終確認: {version}
+	Last updated: {date}	最終更新: {date}
+	Last verified: {ago}	最終検証: {ago}
+	Latest	最新
+	Latest release	最新リリース
+	Latest version	最新バージョン
+	Launch options	起動オプション
+	Launch options…	起動オプション…
+	Launcher	ランチャー
+	Launcher color palette.	ランチャーのカラーパレットです。
+	Launcher version	ランチャーのバージョン
+	Learn more	詳細を見る
+	Let AI agents use Craft apps	AI エージェントによる Craft アプリの使用を許可
+	Like {name}	{name} と同様
+	Live preview	ライブプレビュー
+	Loading ArtCraft Launcher…	ArtCraft Launcher を読み込み中…
+	Loading pictures…	画像を読み込み中…
+	Local connections	ローカル接続
+	Lock card order	カードの順序をロック
+	MCP clients	MCP クライアント
+	MCP config preview	MCP 設定プレビュー
+	MCP connections	MCP 接続
+	Make every pixel yours	細部まで自分好みに
+	Manage	管理
+	Manage {name}	{name} を管理
+	Mark all read	すべて既読にする
+	Match system	システムに合わせる
+	Measuring…	計測中…
+	Migrate Flatpak bundles to ArtCraft OCI (experimental)	Flatpak バンドルを ArtCraft OCI へ移行 (実験的)
+	Mode, Density, Text size and Icon size change this preview as you choose them. Text size scales text only; Icon size scales app icons.	モード・表示密度・文字サイズ・アイコンサイズを選ぶと、このプレビューにすぐ反映されます。文字サイズはテキストのみ、アイコンサイズはアプリアイコンの大きさを変えます。
+	Model files the Craft apps share. Change the folder in an app's AI settings.	Craft アプリ間で共有されるモデルファイルです。フォルダーは各アプリの AI 設定で変更できます。
+	More actions for {name}	{name} のその他の操作
+	Move down	下へ移動
+	Move up	上へ移動
+	Move {name}	{name} を移動
+	Moving downloads…	ダウンロードデータを移動中…
+	Moving…	移動中…
+	NEW	新着
+	Name (Z–A)	名前 (Z–A)
+	Network	ネットワーク
+	New	新着
+	New apps	新着アプリ
+	New apps stay off until you turn them on.	新しいアプリはオンにするまでオフのままになります。
+	New builds as the apps evolve. Stable copies stay separate.	開発の進展に合わせた新しいビルドです。安定版とは別に保持されます。
+	New installs use this folder. Updates stay in their current location.	新しいインストールにはこのフォルダーを使用します。更新時は現在の場所を維持します。
+	New on craft.ing	craft.ing の新着
+	Newest release	最新リリース
+	Next GitHub check at {time}	次回の GitHub 確認時刻: {time}
+	Next app	次のアプリ
+	Next check at {time}	次回の確認時刻: {time}
+	Next picture (→)	次の画像 (→)
+	Nightly	Nightly
+	Nightly (none published yet)	Nightly (まだ公開されていません)
+	Nightly apps don't take MCP connections yet.	Nightly アプリはまだ MCP 接続を受け付けていません。
+	Nightly builds	Nightly ビルド
+	Nightly builds are off	Nightly ビルドはオフです
+	Nightly builds are on	Nightly ビルドはオンです
+	Nightly builds use a separate install and settings. Stable updates stay unchanged.	Nightly ビルドは別のインストールと設定を使用します。安定版の更新には影響しません。
+	Nightly only	Nightly のみ
+	Nightly settings	Nightly 設定
+	No AI connection is saved yet.	AI 接続はまだ保存されていません。
+	No announcements	お知らせはありません
+	No app has chosen a connection of its own.	個別の接続を選択しているアプリはありません。
+	No app matches the search.	検索条件に一致するアプリがありません。
+	No apps match	一致するアプリがありません
+	No developer build is available yet.	利用できる開発者ビルドはまだありません。
+	No developer builds are available yet.	利用できる開発者ビルドはまだありません。
+	No developer builds available · checked {ago}	利用可能な開発者ビルドなし · 確認: {ago}
+	No downloads for this system	このシステム用のダウンロードはありません
+	No fonts found	フォントが見つかりません
+	No installed Craft app works with MCP yet.	インストール済みの Craft アプリで MCP に対応しているものはまだありません。
+	No installed Craft app works with agents yet.	インストール済みの Craft アプリでエージェントに対応しているものはまだありません。
+	No matching extensions	一致する拡張機能がありません
+	No notes were published with this release.	このリリースにはリリースノートが公開されていません。
+	No pre-release build is available yet.	利用できるプレリリースビルドはまだありません。
+	No pre-release builds are available yet.	利用できるプレリリースビルドはまだありません。
+	No release published yet	まだリリースがありません
+	No shortcut to update	更新するショートカットがありません
+	No stable release	安定版リリースなし
+	No supported AI app was found on this computer.	このコンピューター上に対応する AI アプリが見つかりませんでした。
+	No verified build information.	検証済みのビルド情報はありません。
+	Not available here	このプラットフォームでは利用不可
+	Not checked yet	まだ確認していません
+	Not checked yet.	まだ確認していません。
+	Not curated	未厳選
+	Not installed	未インストール
+	Notify me when an installed app has an update	インストール済みアプリに更新があるときに通知する
+	Notify me when an update is ready	アップデート準備完了時に通知する
+	Off: installing also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	オフの場合、インストール時にシステムのフォントフォルダーにもコピーし、すべてのアプリで使えるようにします。インストール済みのフォントは既存の設定を維持します。
+	Official	公式
+	Older launcher versions require a manual reinstall.	古いバージョンのランチャーでは手動での再インストールが必要です。
+	On Linux, custom folders use AppImage format.	Linux では、任意のフォルダーに AppImage 形式が使われます。
+	On this computer	このコンピューター上
+	On update, switch first party apps when the matching package is available. Otherwise, keep using bundles.	更新時に該当するパッケージがある場合は、ファーストパーティアプリを切り替えます。ない場合はバンドルのまま継続します。
+	One prompt covers every app when you update them all.	すべてのアプリをまとめて更新するとき、確認ダイアログを 1 回にまとめます。
+	Online	オンライン
+	Only apps I choose	選択したアプリのみ
+	Only show apps made by the Craft team.	Craft チームが制作したアプリのみを表示します。
+	Only this developer build will be removed. Stable copies and user data are kept.	この開発者ビルドのみが削除されます。安定版とユーザーデータは保持されます。
+	Only this pre-release copy will be removed. Stable copies and user data are kept.	このプレリリース版のみが削除されます。安定版とユーザーデータは保持されます。
+	Only verified, isolated builds are installable. Turning this off never deletes installed copies or their data.	検証済みで分離されたビルドのみインストールできます。オフにしても、インストール済みのコピーやデータは削除されません。
+	Only when I ask	手動で確認したときのみ
+	Open ArtCraft Launcher to update.	更新するには ArtCraft Launcher を開いてください。
+	Open Discord	Discord を開く
+	Open Extensions	拡張機能を開く
+	Open Source Tools for Creatives, Makers, and Builders	クリエイター、メイカー、ビルダーのためのオープンソースツール
+	Open apps	アプリを開く
+	Open cache	キャッシュを開く
+	Open config	設定フォルダーを開く
+	Open fonts folder	フォントフォルダーを開く
+	Open logs	ログを開く
+	Open models	モデルを開く
+	Open on GitHub	GitHub で開く
+	Open on the current desktop	現在のデスクトップに表示
+	Open stable	安定版を開く
+	Open {installed} without updating. {latest} stays available.	更新せずに {installed} を開きます。{latest} は引き続き利用できます。
+	Open {name}	{name} を開く
+	Open {version}	{version} を開く
+	Opens ArtCraft Launcher when you sign in.	サインイン時に ArtCraft Launcher を起動します。
+	Other clients	その他のクライアント
+	Overview	概要
+	Pause download	ダウンロードを一時停止
+	Per user	現在のユーザーのみ
+	Pictures couldn't be loaded. Reopen this page to try again.	画像を読み込めませんでした。このページを開き直すと再試行します。
+	Pin to top	先頭にピン留め
+	Pin {name} to top	{name} を先頭にピン留め
+	Pinned	固定済み
+	Pinned to {version}	{version} に固定
+	Platform	プラットフォーム
+	Platforms	対応プラットフォーム
+	Portable (.zip)	ポータブル版 (.zip)
+	Pre-Release	プレリリース
+	Pre-release builds are off.	プレリリースビルドはオフです。
+	Pre-release builds aren't available on this platform yet.	プレリリースビルドはこのプラットフォームではまだ利用できません。
+	Pre-release installation is unavailable on this platform.	このプラットフォームではプレリリースをインストールできません。
+	Previous app	前のアプリ
+	Previous picture (←)	前の画像 (←)
+	Previous verified result is stale. Check again before installing.	前回の検証結果が古くなっています。インストール前に再確認してください。
+	Program folder	プログラムフォルダー
+	Proxy	プロキシ
+	Publisher	発行元
+	Publisher (craft.ing)	発行元 (craft.ing)
+	Puts every setting back to its default and clears the download cache. Installed apps and your files stay.	すべての設定を既定値に戻し、ダウンロードキャッシュを削除します。インストール済みのアプリとファイルは保持されます。
+	Questions, ideas and news from the ArtCraft team	ArtCraft チームからの質問、アイデア、ニュース
+	Quick install	クイックインストール
+	Quit ArtCraft Launcher	ArtCraft Launcher を終了
+	RPM package (.rpm)	RPM パッケージ (.rpm)
+	Recently updated	最近更新したもの
+	Reconnecting…	再接続中…
+	Reinstall	再インストール
+	Release	リリース
+	Release channel	リリースチャンネル
+	Release history	リリース履歴
+	Release notes	リリースノート
+	Released	公開日
+	Released {date}	{date} 公開
+	Released {date} · {channel}	{date} リリース · {channel}
+	Releases	リリース
+	Remove {source}	{source} を削除
+	Removing…	アンインストール中…
+	Reorder {name}	{name} の順序を変更
+	Replace	置き換える
+	Replace what's there?	既存の項目を置き換えますか？
+	Reset filters	フィルターをリセット
+	Reset icon	アイコンをリセット
+	Reset the launcher	ランチャーをリセット
+	Restart {client}	{client} を再起動
+	Restarting {client}…	{client} を再起動中…
+	Resume download	ダウンロードを再開
+	Retry	再試行
+	Retry available in {minutes} min	{minutes} 分後に再試行できます
+	Retry install	インストールを再試行
+	Retry update	更新を再試行
+	Retry update to {version}	{version} への更新を再試行
+	Running in the background	バックグラウンドで実行
+	Runtime & folders	ランタイムとフォルダー
+	Safety	安全性
+	Saved keys	保存済みのキー
+	Scales interface text.	インターフェースの文字サイズを変更します。
+	Scales text only. Controls and icons stay the same size.	テキストのみ拡大・縮小します。コントロールとアイコンのサイズは変わりません。
+	Script	文字体系
+	Search apps	アプリを検索
+	Search apps, fonts	アプリ・フォントを検索
+	Search apps, fonts, extensions	アプリ・フォント・拡張機能を検索
+	Search fonts	フォントを検索
+	Search installed apps	インストール済みアプリを検索
+	Separate flags with spaces. Quote a value that has spaces in it.	フラグはスペースで区切ります。値にスペースが含まれる場合は引用符で囲んでください。
+	Separate installs, settings and data. Turning this off keeps installed copies and their data.	インストール・設定・データは分離されます。オフにしても、インストール済みのコピーとデータは保持されます。
+	Set by {name} in the environment.	環境変数 {name} で設定されています。
+	Set icon	アイコンを設定
+	Sets app icon size on cards in Apps and Nightly.	「アプリ」および「Nightly」画面のカード上のアイコンサイズを設定します。
+	Sets the app icon size on catalog cards.	カタログカード上のアプリアイコンサイズを設定します。
+	Settings exported.	設定を書き出しました。
+	Settings were reset.	設定をリセットしました。
+	Settings were reset. The download cache was not cleared: {e}	設定をリセットしました。ダウンロードキャッシュはクリアされませんでした: {e}
+	Shared AI models	共有 AI モデル
+	Shared folder	共有フォルダー
+	Shared fonts	共有フォント
+	Shortcut is shared by all users	ショートカットはすべてのユーザーで共有されています
+	Shortcut not updated	ショートカットは更新されませんでした
+	Shortcut updated	ショートカットを更新しました
+	Show ArtCraft Launcher	ArtCraft Launcher を表示
+	Show apps as a table	アプリをテーブルで表示
+	Show apps as cards	アプリをカードで表示
+	Show font previews	フォントプレビューを表示
+	Show in Explorer	エクスプローラーで表示
+	Show in Files	ファイルマネージャーで表示
+	Show in Finder	Finder で表示
+	Show in folder	フォルダーで表示
+	Show installed copy	インストール済みを表示
+	Show less	折りたたむ
+	Show the window on the current desktop	現在のデスクトップにウィンドウを表示
+	Show {n} more changes	さらに {n} 件の変更を表示
+	Shows a notification when an installed app has an update.	インストール済みのアプリにアップデートがあるときに通知を表示します。
+	Shows the window on the desktop you are using.	現在使用中のデスクトップにウィンドウを表示します。
+	Simultaneous downloads	同時ダウンロード数
+	Snippet copied by Copy JSON	「JSON をコピー」でコピーされる内容
+	Some apps couldn’t be checked.	一部のアプリを確認できませんでした。
+	Some apps still need to be checked.	まだ確認が必要なアプリがあります。
+	Sort available: {order}	並び替え: {order}
+	Source code	ソースコード
+	Sources	ソース
+	Space used by apps	アプリの使用容量
+	Stable	安定版
+	Start ArtCraft Launcher when I log in	ログイン時に ArtCraft Launcher を起動
+	Start at login	ログイン時に起動
+	Start with Windows	Windows 起動時に実行
+	Status	ステータス
+	Stay on the newest version, or keep one you choose.	最新バージョンを使い続けるか、指定したバージョンを維持できます。
+	Stop waiting; the update can be started again later	待機を中止します。更新は後で再開できます
+	Storage	ストレージ
+	Storage locations	保存先
+	Styles & source	スタイルとソース
+	Suite order	スイート順
+	Support	サポート
+	System default	システムの既定
+	System package (recommended)	システムパッケージ (推奨)
+	Table	テーブル
+	Tarball (.tar.gz)	tarball (.tar.gz)
+	Test all connections	すべての接続をテスト
+	Text size	文字サイズ
+	The Craft gateway (craft-ai-mcp) is not installed beside the launcher.	Craft ゲートウェイ (craft-ai-mcp) がランチャーと同じ場所にインストールされていません。
+	The OCI repository is a preview with GPG verification disabled.	この OCI リポジトリは GPG 検証が無効なプレビュー版です。
+	The app will be moved to the Trash. Your documents and settings stay.	アプリはゴミ箱に移動されます。ドキュメントと設定はそのまま残ります。
+	The app will be removed. Your documents and settings stay.	アプリはアンインストールされます。ドキュメントと設定はそのまま残ります。
+	The configuration shows here while the Craft gateway is installed.	Craft ゲートウェイがインストールされている間、設定内容がここに表示されます。
+	The developer channel is updated automatically every night with the latest code. It may have bugs, performance and stability issues, and unfinished work. Please use the stable channel for important work.	開発者チャンネルは毎晩、最新のコードで自動更新されます。不具合、パフォーマンスや安定性の問題、未完成の機能が含まれる場合があります。重要な作業には安定版チャンネルを使用してください。
+	The developer channel is updated automatically every night with the latest code. {warning} Please use the stable channel for important work.	開発者チャンネルは毎晩、最新のコードで自動更新されます。{warning} 重要な作業には安定版チャンネルを使用してください。
+	The download is still here. It's checked again, then installed.	ダウンロードしたファイルはそのまま残っています。もう一度検証してからインストールします。
+	The font is no longer installed, so it was not shared	フォントがすでにインストールされていないため、共有されませんでした
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	このアドレスにあるインデックスは、最初にダウンロードされたものと異なります。インストールする前にソースを確認してください。
+	The launcher follows your system language unless you pick one.	個別に選択しない限り、ランチャーはシステムの言語に従います。
+	The launcher lists extensions from craft.ing. It does not install or track them yet.	ランチャーは craft.ing の拡張機能を一覧表示します。インストールや管理にはまだ対応していません。
+	The source couldn't be added: {error}	ソースを追加できませんでした: {error}
+	The source couldn't be removed: {error}	ソースを削除できませんでした: {error}
+	The system manages install locations here.	この環境ではシステムがインストール先を管理します。
+	The system's installer keeps this copy, so the launcher can't move it.	このインストールはシステムのインストーラーが管理しているため、ランチャーからは移動できません。
+	Themes and presets	テーマとプリセット
+	These are developer builds. They will have issues and may lose work.	これらは開発者ビルドです。問題が発生し、作業内容が失われる可能性があります。
+	These notes weren't fetched (GitHub's request limit was reached). They're on the release page.	このリリースノートは取得できませんでした（GitHub のリクエスト上限に達しました）。リリースページで確認できます。
+	They install alongside your stable apps with their own settings and data, leaving your stable setup untouched. Always back up important files before opening them in a developer build, as newer saves may not open in stable versions.	独自の設定とデータで安定版アプリとは別にインストールされるため、安定版の環境には影響しません。新しいバージョンで保存したファイルは安定版で開けない場合があるため、開発者ビルドで開く前に必ず重要なファイルをバックアップしてください。
+	They install separately with separate settings. Keep backups: files saved by a newer build may not open in stable versions.	独自の設定で別個にインストールされます。新しいビルドで保存したファイルは安定版で開けない場合があるため、バックアップを取ってください。
+	This build can’t be installed.	このビルドはインストールできません。
+	This cannot be undone.	この操作は取り消せません。
+	This computer has no shared font folder.	このコンピューターには共有フォントフォルダーがありません。
+	This page shows only while the flag is on.	このページはフラグが有効な間だけ表示されます。
+	Top rated	高評価
+	Tray status	トレイの状態
+	Try checking again.	もう一度確認してください。
+	Try nightly builds	Nightly ビルドを試す
+	Turn off Nightly builds	Nightly ビルドをオフにする
+	Turn off developer builds	開発者ビルドをオフにする
+	Turn off pre-release builds	プレリリースビルドをオフにする
+	Turning this off keeps installed Nightly copies and their data.	オフにしても、インストール済みの Nightly とデータは保持されます。
+	UI engine	UI エンジン
+	Unhide App	アプリを再表示
+	Uninstall	アンインストール
+	Uninstall cancelled	アンインストールをキャンセルしました
+	Uninstall developer build	開発者ビルドをアンインストール
+	Uninstall developer build?	開発者ビルドをアンインストールしますか?
+	Uninstall developer build…	開発者ビルドをアンインストール…
+	Uninstall pre-release	プレリリースをアンインストール
+	Uninstall pre-release?	プレリリースをアンインストールしますか?
+	Uninstall pre-release…	プレリリースをアンインストール…
+	Uninstall {name}?	{name} をアンインストールしますか？
+	Uninstall…	アンインストール…
+	Unlock card order	カードの順序のロックを解除
+	Unlock version?	バージョンのロックを解除しますか?
+	Unpin	ピン留めを解除
+	Unpin {name}	{name} のピン留めを解除
+	Unread	未読
+	Up to date · checked {ago}	最新 · 確認: {ago}
+	Update 1 app	1 個のアプリを更新
+	Update all	すべて更新
+	Update all ({count})	すべて更新 ({count})
+	Update and restart	更新して再起動
+	Update app shortcuts	アプリのショートカットを更新
+	Update available	更新あり
+	Update available · {date}	アップデートあり · {date}
+	Update cancelled	更新をキャンセルしました
+	Update extensions automatically	拡張機能を自動更新
+	Update paused	更新一時停止中
+	Update sources	ソースを更新
+	Update to {v}	{v} に更新
+	Updates always use the format an app was installed with.	更新は常に、アプリをインストールしたときの形式で行われます。
+	Updating…	更新中…
+	Use default	既定を使用
+	Uses the Windows setting unless you set one.	個別に設定しない限り、Windows の設定を使用します。
+	Uses the proxy environment variables, then the system proxy. Automatic configuration is not supported.	プロキシ環境変数、次にシステムプロキシを使用します。自動設定には対応していません。
+	Variable fonts	バリアブルフォント
+	Verifying checksum…	チェックサムを検証中…
+	Verifying…	検証中…
+	Version pinned to {version}. Click to unlock.	バージョンは {version} に固定されています。クリックしてロックを解除します。
+	Version {latest}	バージョン {latest}
+	Version {version} installed	バージョン {version} インストール済み
+	Version {version} is available	バージョン {version} が利用可能です
+	View all	すべて表示
+	View announcement	お知らせを表示
+	View details	詳細を表示
+	Visit getartcraft.com	getartcraft.com を開く
+	Wait for the next check.	次回の確認をお待ちください。
+	Wait until this app's current job has finished.	このアプリの現在の処理が終わるまでお待ちください。
+	Waiting for another app…	他のアプリを待機中…
+	Waiting for another download…	別のダウンロードを待機中…
+	Waiting for other installs…	他のインストールを待機中…
+	Website	ウェブサイト
+	Website (coming soon)	ウェブサイト (近日公開)
+	What's Changed	変更点
+	What's new	新着情報
+	What's new in {version}	{version} の新機能
+	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	オンにすると、メニューバーからランチャーを開いたときにウィンドウが現在のデスクトップに表示されます。オフにすると、macOS はウィンドウがあったデスクトップに切り替えます。
+	When you close the window. Open or quit it from the tray icon.	ウィンドウを閉じたときの動作です。トレイアイコンから開いたり終了したりできます。
+	Which app uses which	アプリごとの使用先
+	While this is on, AI apps that use MCP, such as Claude, Cursor or LM Studio, can work with every installed Craft app through one entry. While it is off, no MCP client can reach them, and the entries added here are removed.	この設定がオンの間、Claude、Cursor、LM Studio など MCP に対応する AI アプリから、1 つのエントリを通じてインストール済みのすべての Craft アプリを操作できます。オフの間は MCP クライアントからアクセスできず、ここで追加されたエントリは削除されます。
+	While this is on, AI apps that use MCP, such as Claude, Cursor or LM Studio, can work with every installed Craft app through one entry. While it is off, no agent can reach them, and the entries added here are removed.	この設定がオンの間、Claude、Cursor、LM Studio など MCP に対応する AI アプリから、1 つのエントリを通じてインストール済みのすべての Craft アプリを操作できます。オフの間はエージェントからアクセスできず、ここで追加されたエントリは削除されます。
+	Windows removes this app, then installs it again in the folder you pick. That needs a connection.	Windows がこのアプリを削除し、指定したフォルダーに再インストールします。インターネット接続が必要です。
+	Windows will remove it like any installed program. Your documents and settings stay.	Windows は他のインストール済みプログラムと同様にアンインストールします。ドキュメントと設定はそのまま残ります。
+	Works with	対応アプリ
+	Works with app	対応するアプリ
+	You can turn this off at any time without deleting your installed developer builds or their data.	インストール済みの開発版ビルドやそのデータを削除することなく、いつでもオフにできます。
+	Your files may not open in older versions.	古いバージョンではファイルを開けない場合があります。
+	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	システムのパッケージマネージャーがアンインストールします。パスワードの入力を求められる場合があります。ドキュメントと設定はそのまま残ります。
+	by {name}	作者: {name}
+	installed	インストール済み
+	latest {version}	最新 {version}
+	link	リンク
+	{app} developer build: {reason}	{app} 開発版ビルド: {reason}
+	{app} is pinned to {version}. Follow the latest release instead?	{app} は {version} に固定されています。代わりに最新リリースに追従しますか?
+	{app} {installed} isn't published, so if going back to {chosen} fails, the launcher reinstalls {fallback} instead. That's most likely the version you have.	{app} {installed} は公開されていないため、{chosen} へ戻す処理に失敗した場合、ランチャーは代わりに {fallback} を再インストールします。おそらく現在お使いのバージョンです。
+	{app} {version} isn't published any more, so it couldn't be put back if going back fails.	{app} {version} はすでに公開終了しているため、戻す処理に失敗しても復元できません。
+	{a} and {b}	{a} と {b}
+	{client} loads its MCP servers only when it starts, so the Craft apps appear after a restart. Restarting closes {client}, including a reply it is still writing.	{client} は起動時にのみ MCP サーバーを読み込むため、Craft アプリは再起動後に表示されます。再起動すると {client} が終了し、作成途中の応答も含めて閉じられます。
+	{count} downloads · {size}	{count} 件のダウンロード · {size}
+	{count} extensions	{count} 件の拡張機能
+	{count} installed	{count} 件インストール済み
+	{count} matching on craft.ing	craft.ing で {count} 件一致
+	{count} of {total} apps	{count} / {total} アプリ
+	{count} of {total} installed apps. New apps stay off until you turn them on.	インストール済みアプリ {total} 件中 {count} 件。新しいアプリはオンにするまでオフのままです。
+	{count} styles	{count} スタイル
+	{count} updates are available	{count} 件の更新があります
+	{done} downloaded	{done} ダウンロード済み
+	{done} of {total}	{done} / {total}
+	{done} of {total} downloaded	{done} / {total} ダウンロード済み
+	{families} across {sources}	{families} ({sources})
+	{installed} installed · latest {latest}	{installed} インストール済み · 最新 {latest}
+	{latest} is out, but ArtCraft Launcher can't install it over this copy.	{latest} が公開されていますが、ArtCraft Launcher からこのインストール版へ上書きインストールできません。
+	{matched} of {total} fonts	{matched} / {total} フォント
+	{month} {day}, {year}	{year}年{month}{day}日
+	{month}/{day}/{year}	{year}/{month}/{day}
+	{name} details	{name} の詳細
+	{name} icon	{name} のアイコン
+	{name} launch options	{name} の起動オプション
+	{name} was installed from the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg})	{name} は AUR ({pkg}) からインストールされました。AUR ヘルパーで更新してください (例: yay -S {pkg})。
+	{name} was installed from the AUR ({pkg}). Update it with {cmd}	{name} は AUR ({pkg}) からインストールされました。{cmd} で更新してください。
+	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg}) or sudo pacman -Syu	{name} は {repo} リポジトリまたは AUR ({pkg}) からインストールされました。AUR ヘルパー (例: yay -S {pkg}) または sudo pacman -Syu で更新してください。
+	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} は {repo} リポジトリまたは AUR ({pkg}) からインストールされました。{cmd} または sudo pacman -Syu で更新してください。
+	{name} wasn't opened: a quote in its launch options isn't closed.	{name} を開けませんでした: 起動オプション内の引用符が閉じられていません。
+	{name} {version}	{name} {version}
+	{name} {v} is available	{name} {v} が利用可能です
+	{path} already exists. Installing {name} will overwrite it.	{path} は既に存在します。{name} をインストールすると上書きされます。
+	{size} free	空き容量 {size}
+	{size} in total	合計 {size}
+	{size} of paused and unfinished downloads. They are removed after 30 days.	一時停止中および未完了のダウンロードは {size} です。30 日後に削除されます。
+	{used} used of {total}	{total} 中 {used} 使用済み
+	{version} (latest release)	{version} (最新リリース)
+	{version} installed → {latest} released	{version} インストール済み → {latest} 公開
+	…	…
+	↑ ↓ Move   Enter Open   Esc Close	↑ ↓ 移動   Enter 開く   Esc 閉じる
+	⊞  Grid	⊞  グリッド
+	☰  Table	☰  テーブル
+	🔍  Search apps	🔍  アプリを検索
 @id	app.download	{os} 版をダウンロード
 @id	app.github	GitHub リポジトリ
 @id	app.install	インストール
@@ -28,184 +715,20 @@ column	App	アプリ
 @id	app.update	{v} に更新
 @id	app.website	ウェブサイト
 @id	appearance.theme	外観
-	Apps are placed inside this folder.	アプリはこのフォルダー内に配置されます。
-	Apps on this computer	このコンピューターのアプリ
-	Apps you can install	インストールできるアプリ
-	Apps you hid	非表示にしたアプリ
-month	Apr	4月
-	Arch package (.pkg.tar.zst)	Arch パッケージ (.pkg.tar.zst)
-	ArtCraft Launcher	ArtCraft Launcher
-	ArtCraft Launcher {version}	ArtCraft Launcher {version}
-	ArtCraft Launcher {version} is available.	ArtCraft Launcher {version} が利用可能です。
-@plural	ArtCraft Launcher · {n} update available|ArtCraft Launcher · {n} updates available	ArtCraft Launcher · {n} 件の更新があります
-	ArtCraft on GitHub	GitHub の ArtCraft
-	ArtCraft on {name}	{name} の ArtCraft
-month	Aug	8月
-	Automatically download and install updates	更新を自動でダウンロードしてインストール
-	Available	利用可能
-	Available to install	インストール可能
-	Cancel download	ダウンロードをキャンセル
-	Cancel update	更新をキャンセル
-	Check for updates	更新を確認
-	Checked {ago}	最終確認: {ago}
-	Checked {ago} · using {sources}	最終確認: {ago} · 取得元: {sources}
-	Checking for updates…	更新を確認中…
-	Checking…	確認中…
-	Classic apps	クラシックアプリ
-	Click to enlarge	クリックして拡大
-	Click to reverse the order	クリックして順序を反転
-	Click to sort by this column	クリックしてこの列で並べ替え
-	Close (Esc)	閉じる (Esc)
-	Coming soon	近日公開
-cadcraft	Computer-aided design and drafting	コンピューター支援設計と製図
-	Couldn't change the login item: {e}	ログイン項目を変更できませんでした: {e}
-	Couldn't check for updates: {f}	更新を確認できませんでした: {f}
-@msg	couldn't move {path} to Trash ({reason}). Remove it in Finder instead.	{path} をゴミ箱に移動できませんでした（{reason}）。Finderで削除してください。
-@msg	couldn't use install folder {path}: {reason}	インストール先フォルダー {path} を使用できませんでした: {reason}
-	Craft App Suite	Craft App Suite
-	Custom folders use AppImage on Linux.	Linuxで任意のフォルダーにインストールする場合はAppImageを使用します。
-@msg	custom install folders aren't supported on this system	このシステムではインストール先フォルダーの変更に対応していません
-	Debian package (.deb)	Debian パッケージ (.deb)
-month	Dec	12月
-	Default install folder	既定のインストール先フォルダー
-	Discard download	ダウンロードを破棄
-	Disk image (.dmg)	ディスクイメージ (.dmg)
-	Download again	再ダウンロード
-	Download cancelled	ダウンロードをキャンセルしました
-@msg	Download cancelled	ダウンロードをキャンセルしました
-	Download for {os}	{os} 版をダウンロード
-	Download paused	ダウンロードを一時停止
-	Downloading	ダウンロード中
-	Downloading {done} of {total}	ダウンロード中 {done} / {total}
-	Downloading…	ダウンロード中…
-	Downloads for {platform}	{platform} 用のダウンロード
-	Downloads the new version, replaces this one and opens it again	新しいバージョンをダウンロードし、現在のバージョンと置き換えて再び開きます
-	Enlarge picture	画像を拡大
-	Every Craft app	すべての Craft アプリ
-	Features	機能
-month	Feb	2月
 @id	filter.all	すべて
 @id	filter.installed	インストール済み
 @id	filter.notinstalled	未インストール
 @id	filter.updates	更新
-	Flatpak bundle	Flatpak バンドル
-	Full changelog	完全な変更履歴
-	GitHub limit hit; back in {min} min	GitHub の上限に達しました。{min} 分後に復旧します
-	GitHub repository	GitHub リポジトリ
-	GitHub's hourly limit was reached; full details return in {min} min	GitHub の時間あたりの上限に達しました。{min} 分後に詳細が表示されます
 @id	help.discord	Discord
 @id	help.github	GitHub
 @id	help.website	ウェブサイト
-	Hidden Apps	非表示のアプリ
-	Hide App	アプリを非表示
-photocraft	Image editing	画像編集
-	Include pre-releases (betas and release candidates)	プレリリース（ベータ版とリリース候補）を含める
-	Inspired by	参考アプリ
-	Install	インストール
-	Install cancelled	インストールをキャンセルしました
-	Install cancelled. The download is kept for the next try.	インストールをキャンセルしました。ダウンロードしたファイルは次回のために保持されます。
-	Install folder	インストール先フォルダー
-	Install new apps as	新しいアプリのインストール形式
-	Installed	インストール済み
-column	Installed	インストール済みバージョン
-filter	Installed	インストール済み
-	installed	インストール済み
-	Installed apps with a newer version	新しいバージョンがあるインストール済みアプリ
-	Installed version	インストール済みバージョン
-	Installed · latest {latest}	インストール済み · 最新 {latest}
-	Installed · up to date	インストール済み · 最新
-	Installer (.msi)	インストーラー (.msi)
-	Installing for {platform}	{platform} にインストール
-	Installing on Linux	Linux へのインストール
-	Installing on Windows	Windows へのインストール
-	Installing, then restarting…	インストール完了後再起動します…
-	Installing…	インストール中…
-figcraft	Interface design and prototyping	インターフェースデザインとプロトタイピング
-month	Jan	1月
-	Join the ArtCraft community on Discord	Discord で ArtCraft コミュニティに参加
-	Join the ArtCraft Discord	ArtCraft Discord に参加
-	Join the Discord	Discord に参加
-month	Jul	7月
-month	Jun	6月
-	Keep running in the tray when the window is closed	ウィンドウを閉じてもトレイで実行し続ける
-	Latest	最新
-column	Latest	最新バージョン
-	Latest release	最新リリース
-	Latest version	最新バージョン
-	Launcher	Launcher
 @id	launcher.dismiss	閉じる
 @id	launcher.download	ダウンロード
 @id	launcher.notes	新着情報
 @id	launcher.update	更新して再起動
-	Learn more	詳細を見る
-	Like {name}	{name} と同様
-	link	リンク
 @id	linux.preferred_kind	新しいアプリのインストール形式
-	Loading ArtCraft Launcher…	ArtCraft Launcher を読み込み中…
-	Loading pictures…	画像を読み込み中…
-month	Mar	3月
-	Match system	システムに合わせる
-month	May	5月
-effectcraft	Motion graphics and visual effects	モーショングラフィックスと視覚効果
-	NEW	新着
-	New	新着
-	New apps	新着アプリ
-	New installs use this folder. Updates stay in their current location.	新しいインストールにはこのフォルダーを使用します。更新時は現在の場所を維持します。
-	Newest release	最新リリース
-	Next picture (→)	次の画像 (→)
-	No apps match	一致するアプリがありません
-	No downloads for this system	このシステム用のダウンロードはありません
-	No notes were published with this release.	このリリースにはリリースノートが公開されていません。
-	No release published yet	まだリリースがありません
-	Not available here	このプラットフォームでは利用不可
-	Not checked yet	まだ確認していません
-	Not installed	未インストール
-	Notify me when an installed app has an update	インストール済みアプリに更新があるときに通知する
-month	Nov	11月
-month	Oct	10月
-	Only when I ask	手動で確認したときのみ
-	Open ArtCraft Launcher to update.	更新するには ArtCraft Launcher を開いてください。
-	Open on GitHub	GitHub で開く
-	Open Source Tools for Creatives, Makers, and Builders	クリエイター、メイカー、ビルダーのためのオープンソースツール
-designcraft	Page layout and publishing	ページレイアウトと出版
-	Pause download	ダウンロードを一時停止
-lightcraft	Photo library and raw development	フォトライブラリと RAW 現像
-	Pictures couldn't be loaded. Reopen this page to try again.	画像を読み込めませんでした。このページを開き直すと再試行します。
-	Platforms	対応プラットフォーム
-	Portable (.zip)	ポータブル版 (.zip)
-deckcraft	Presentations and slide shows	プレゼンテーションとスライドショー
-	Previous picture (←)	前の画像 (←)
-	Questions, ideas and news from the ArtCraft team	ArtCraft チームからの質問、アイデア、ニュース
-	Quit ArtCraft Launcher	ArtCraft Launcher を終了
-pdfcraft	Reading, organizing and protecting PDFs	PDF の閲覧、整理、保護
-	Reconnecting…	再接続中…
-soundcraft	Recording, editing and mixing audio	オーディオの録音、編集、ミックス
-	Reinstall	再インストール
-	Release notes	リリースノート
-	Released	公開日
-column	Released	公開日
-	Released {date}	{date} 公開
-	Releases	リリース
-	Removing…	アンインストール中…
-	Replace	置き換える
-	Replace what's there?	既存の項目を置き換えますか？
-	Restore	元に戻す
-	Resume download	ダウンロードを再開
-	Retry install	インストールを再試行
-	Retry update to {version}	{version} への更新を再試行
-	RPM package (.rpm)	RPM パッケージ (.rpm)
-	Running in the background	バックグラウンドで実行
-	Search apps	アプリを検索
-month	Sep	9月
 @id	settings.open	設定
 @id	settings.quit	ArtCraft Launcher を終了
-	Show apps as a table	アプリをテーブルで表示
-	Show apps as cards	アプリをカードで表示
-	Show ArtCraft Launcher	ArtCraft Launcher を表示
-	Show in Explorer	エクスプローラーで表示
-	Show in Files	ファイルマネージャーで表示
-	Show in Finder	Finder で表示
-	Show the window on the current desktop	現在のデスクトップにウィンドウを表示
 @id	sort.inspired	参考アプリ
 @id	sort.installed	インストール済みバージョン
 @id	sort.latest	最新バージョン
@@ -213,102 +736,99 @@ month	Sep	9月
 @id	sort.released	最新リリース
 @id	sort.status	ステータス
 @id	sort.suite	スイート順
-gridcraft	Spreadsheets and data	表計算とデータ
-	Start ArtCraft Launcher when I log in	ログイン時に ArtCraft Launcher を起動
-	Status	ステータス
-	Stop waiting; the update can be started again later	待機を中止します。更新は後で再開できます
-	Suite order	スイート順
-	System default	システムの既定
-	System package (recommended)	システムパッケージ（推奨）
-	Table	テーブル
-	Tarball (.tar.gz)	tarball (.tar.gz)
-	The app will be moved to the Trash. Your documents and settings stay.	アプリはゴミ箱に移動されます。ドキュメントと設定はそのまま残ります。
-	The app will be removed. Your documents and settings stay.	アプリはアンインストールされます。ドキュメントと設定はそのまま残ります。
-	The download is still here. It's checked again, then installed.	ダウンロードしたファイルはそのまま残っています。もう一度検証してからインストールします。
-	The system manages install locations here.	この環境ではシステムがインストール先を管理します。
-	These notes weren't fetched (GitHub's request limit was reached). They're on the release page.	このリリースノートは取得できませんでした（GitHub のリクエスト上限に達しました）。リリースページにあります。
-@msg	this release has no AppImage for a custom install folder	このリリースには任意のインストール先フォルダーで使用できるAppImageがありません
 @id	tray.close_to_tray	ウィンドウを閉じてもトレイで実行し続ける
 @id	tray.login_item	ログイン時に ArtCraft Launcher を起動
 @id	tray.show_on_current_desktop	現在のデスクトップにウィンドウを表示
-	Unhide App	アプリを再表示
-	Uninstall	アンインストール
-	Uninstall cancelled	アンインストールをキャンセルしました
-	Uninstall {name}?	{name} をアンインストールしますか？
-	Uninstall…	アンインストール…
-	Update 1 app	1 個のアプリを更新
-	Update all ({count})	すべて更新（{count}）
-	Update and restart	更新して再起動
-	Update available	更新あり
-	Update cancelled	更新をキャンセルしました
-	Update paused	更新を一時停止
-	Update to {v}	{v} に更新
 @id	update.check	更新を確認
 @id	update.check_auto	自動で更新を確認
 @id	update.notify	インストール済みアプリに更新があるときに通知する
-@id	update.prereleases	プレリリース（ベータ版とリリース候補）を含める
-	Updates always use the format an app was installed with.	更新は常に、アプリをインストールしたときの形式で行われます。
-	Updating…	更新中…
-	Use default	既定を使用
-vectorcraft	Vector illustration	ベクターイラスト
-	Verifying checksum…	チェックサムを検証中…
-	Verifying…	検証中…
-	Version {latest}	バージョン {latest}
-	Version {version} installed	バージョン {version} インストール済み
-filmcraft	Video editing, color and sound	動画編集、カラー、サウンド
+@id	update.prereleases	プレリリース (ベータ版とリリース候補) を含める
 @id	view.grid	グリッド
 @id	view.table	テーブル
-	Visit getartcraft.com	getartcraft.com を開く
-	Waiting for another app…	他のアプリを待機中…
-	Waiting for other installs…	他のインストールを待機中…
-	Website	ウェブサイト
-	Website (coming soon)	ウェブサイト（近日公開）
-	What's new	新着情報
-	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	オンにすると、メニューバーからランチャーを開いたときにウィンドウが現在のデスクトップに表示されます。オフにすると、macOS はウィンドウがあったデスクトップに切り替えます。
-	Windows will remove it like any installed program. Your documents and settings stay.	Windows は他のインストール済みプログラムと同様にアンインストールします。ドキュメントと設定はそのまま残ります。
-wordcraft	Writing and document design	文書作成とデザイン
-	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	システムのパッケージマネージャーがアンインストールします。パスワードの入力を求められる場合があります。ドキュメントと設定はそのまま残ります。
-	{a} and {b}	{a} と {b}
-	{count} updates are available	{count} 件の更新があります
-	{done} downloaded	{done} ダウンロード済み
-	{done} of {total}	{done} / {total}
-	{done} of {total} downloaded	{done} / {total} ダウンロード済み
-	{installed} installed · latest {latest}	{installed} インストール済み · 最新 {latest}
-	{month} {day}, {year}	{year}年{month}{day}日
-	{name} details	{name} の詳細
-	{name} icon	{name} のアイコン
+@msg	A desktop shortcut named {name} already exists	「{name}」という名前のデスクトップショートカットはすでに存在します。
+@msg	ArtCraft Launcher couldn't start its window on {backend}: {e}	ArtCraft Launcher は {backend} 上でウィンドウを起動できませんでした: {e}
+@msg	Couldn't create the desktop shortcut: {e}	デスクトップショートカットを作成できませんでした: {e}
+@msg	Desktop shortcut created for {name}	{name} のデスクトップショートカットを作成しました。
+@msg	Download cancelled	ダウンロードをキャンセルしました
+@msg	Verification of this Developer Build is waiting for the server’s retry deadline. Refreshing the catalog does not bypass that wait.	この開発版ビルドの検証は、サーバー指定の再試行期限まで待機中です。カタログを更新してもこの待機はスキップされません。
+@msg	couldn't move {path} to Trash ({reason}). Remove it in Finder instead.	{path} をゴミ箱に移動できませんでした ({reason})。Finder で削除してください。
+@msg	couldn't use install folder {path}: {reason}	インストール先フォルダー {path} を使用できませんでした: {reason}
+@msg	custom install folders aren't supported on this system	このシステムではインストール先フォルダーの変更に対応していません
+@msg	this release has no AppImage for a custom install folder	このリリースには任意のインストール先フォルダーで使用できる AppImage がありません
 @msg	{name} installed: {version}	{name} をインストールしました: {version}
 @msg	{name} installed: {version} (this release publishes no checksum, so only its size was checked)	{name} をインストールしました: {version}（このリリースはチェックサムを公開していないため、サイズのみ確認しました）
 @msg	{name} is running. Quit it, then try again.	{name} が実行中です。終了してから再試行してください。
 @msg	{name} updated to {version}	{name} を {version} に更新しました
 @msg	{name} updated to {version} (this release publishes no checksum, so only its size was checked)	{name} を {version} に更新しました（このリリースはチェックサムを公開していないため、サイズのみ確認しました）
+@msg	{name} was installed from the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg})	{name} は AUR ({pkg}) からインストールされました。AUR ヘルパー (例: yay -S {pkg}) で更新してください
+@msg	{name} was installed from the AUR ({pkg}). Update it with {cmd}	{name} は AUR ({pkg}) からインストールされました。{cmd} で更新してください
+@msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg}) or sudo pacman -Syu	{name} は {repo} リポジトリまたは AUR ({pkg}) からインストールされました。AUR ヘルパー (例: yay -S {pkg}) または sudo pacman -Syu で更新してください
+@msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} は {repo} リポジトリまたは AUR ({pkg}) からインストールされました。{cmd} または sudo pacman -Syu で更新してください
 @msg	{name} was removed	{name} をアンインストールしました
-	{name} {version}	{name} {version}
-	{name} {v} is available	{name} {v} が利用可能です
+@msg	{path} already exists and wasn't installed by ArtCraft Launcher	{path} は既に存在し、ArtCraft Launcher でインストールされたものではありません
+@plural	Announcements, {n} unread|Announcements, {n} unread	お知らせ (未読 {n} 件)
+@plural	ArtCraft Launcher · {n} update available|ArtCraft Launcher · {n} updates available	ArtCraft Launcher · {n} 件の更新があります
+@plural	{count} download|{count} downloads	{count} 件のダウンロード
 @plural	{n} app|{n} apps	{n} 個のアプリ
 @plural	{n} day ago|{n} days ago	{n} 日前
 @plural	{n} h ago|{n} h ago	{n} 時間前
 @plural	{n} min ago|{n} min ago	{n} 分前
-@msg	{path} already exists and wasn't installed by ArtCraft Launcher	{path} は既に存在し、ArtCraft Launcherでインストールされたものではありません
-	{path} already exists. Installing {name} will overwrite it.	{path} は既に存在します。{name} をインストールすると上書きされます。
-	{version} installed → {latest} released	{version} インストール済み → {latest} 公開
-	⊞  Grid	⊞  グリッド
-	☰  Table	☰  テーブル
-	🔍  Search apps	🔍  アプリを検索
-	A new version is available. Download it to replace this version?	新しいバージョンがあります。ダウンロードして、このバージョンと置き換えますか？
-	ArtCraft Launcher is still running	ArtCraft Launcher は実行中です
-	Frequently used	よく使うもの
-	It's in the tray: open it or quit it from the tray icon, or turn this off in the settings.	トレイで実行中です。トレイのアイコンから開くか終了できます。この動作は設定でオフにできます。
-	Last updated: {date}	最終更新: {date}
-	More actions for {name}	{name} のその他の操作
-	Name (Z–A)	名前（Z–A）
-	Next app	次のアプリ
-	On Linux, custom folders use AppImage format.	Linux では、カスタムフォルダーに AppImage 形式が使われます。
-	Previous app	前のアプリ
-	Recently updated	最近更新したもの
-	Show {n} more changes	さらに {n} 件の変更を表示
-@msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} は {repo} リポジトリまたは AUR ({pkg}) からインストールされました。{cmd} または sudo pacman -Syu で更新してください
-@msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg}) or sudo pacman -Syu	{name} は {repo} リポジトリまたは AUR ({pkg}) からインストールされました。AUR ヘルパー (例: yay -S {pkg}) または sudo pacman -Syu で更新してください
-@msg	{name} was installed from the AUR ({pkg}). Update it with {cmd}	{name} は AUR ({pkg}) からインストールされました。{cmd} で更新してください
-@msg	{name} was installed from the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg})	{name} は AUR ({pkg}) からインストールされました。AUR ヘルパー (例: yay -S {pkg}) で更新してください
+anicraft	2D vector animation	2D ベクターアニメーション
+anicraft	Classic tweens with eight easing presets and custom ease curves, plus shape tweens that morph one vector contour into another.	8 種類のイージングプリセットとカスタムイーズ曲線を備えたクラシックトゥイーンに加え、ベクターの輪郭を別の形状へ変形するシェイプトゥイーンにも対応しています。
+anicraft	Familiar by design	手になじむ設計
+anicraft	Open-source 2D vector animation, built in pure Rust.	純粋な Rust で構築されたオープンソースの 2D ベクターアニメーションツール。
+anicraft	Stage, tools, timeline, layers, keyframes, Properties and Library sit where animators expect them, with onion skinning for in-betweening.	ステージ、ツール、タイムライン、レイヤー、キーフレーム、プロパティ、ライブラリをアニメーターが期待する位置に配置し、中割り作業に便利なオニオンスキンも備えています。
+anicraft	Tweens that ease	緩急の効いたトゥイーン
+anicraft	Vector animation on a timeline you know.	使い慣れたタイムラインでベクターアニメーション。
+artcraft	AI image and video creation	AI 画像・動画制作
+cadcraft	Computer-aided design and drafting	コンピューター支援設計と製図
+column	App	アプリ
+column	Author	作者
+column	Installed	インストール済みバージョン
+column	Latest	最新バージョン
+column	Released	公開日
 column	Version	バージョン
+craft-anything	Find out how any software works, then craft your own	あらゆるソフトウェアの仕組みを読み解き、自分だけのツールを作る
+deckcraft	Presentations and slide shows	プレゼンテーションとスライドショー
+designcraft	Page layout and publishing	ページレイアウトと出版
+effectcraft	Motion graphics and visual effects	モーショングラフィックスと視覚効果
+figcraft	Interface design and prototyping	インターフェースデザインとプロトタイピング
+filmcraft	Video editing, color and sound	動画編集、カラー、サウンド
+filter	Installed	インストール済み
+gridcraft	Spreadsheets and data	表計算とデータ
+lightcraft	Photo library and raw development	フォトライブラリと RAW 現像
+loopcraft	Pattern-based music workstation	パターンベースの音楽ワークステーション
+mailcraft	Mail, calendar and contacts	メール、カレンダー、連絡先
+materialcraft	Build materials with node graphs.	ノードグラフでマテリアルを構築できます。
+materialcraft	Combine noises, patterns and filters.	ノイズ、パターン、フィルターを組み合わせられます。
+materialcraft	Create tileable PBR materials and export texture maps.	タイリング可能な PBR マテリアルを作成し、テクスチャマップを書き出せます。
+materialcraft	Live previews	ライブプレビュー
+materialcraft	Node graphs	ノードグラフ
+materialcraft	Preview materials in 2D and on 3D models.	2D および 3D モデル上でマテリアルをプレビューできます。
+materialcraft	Procedural material design	プロシージャルマテリアル設計
+month	Apr	4月
+month	Aug	8月
+month	Dec	12月
+month	Feb	2月
+month	Jan	1月
+month	Jul	7月
+month	Jun	6月
+month	Mar	3月
+month	May	5月
+month	Nov	11月
+month	Oct	10月
+month	Sep	9月
+notecraft	Notes, notebooks and canvas pages	メモ、ノートブック、キャンバスページ
+pdfcraft	Reading, organizing and protecting PDFs	PDF の閲覧、整理、保護
+photocraft	Image editing	画像編集
+solidcraft	Parametric 3D CAD	パラメトリック 3D CAD
+soundcraft	Recording, editing and mixing audio	オーディオの録音、編集、ミックス
+stencilcraft	Vinyl, stencil and laser cut studio	カッティングシート、ステンシル、レーザーカットスタジオ
+texturecraft	3D texture painting	3D テクスチャペイント
+texturecraft	Bake mesh maps and use smart materials.	メッシュマップをベイクし、スマートマテリアルを使えます。
+texturecraft	Materials	マテリアル
+texturecraft	Mesh maps	メッシュマップ
+texturecraft	Paint materials on 3D models and export textures.	3D モデル上にマテリアルをペイントし、テクスチャを書き出せます。
+texturecraft	Paint textures on 3D models.	3D モデル上にテクスチャをペイントできます。
+vectorcraft	Vector illustration	ベクターイラスト
+wordcraft	Writing and document design	文書作成とデザイン
