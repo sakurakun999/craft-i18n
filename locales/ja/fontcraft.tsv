@@ -206,9 +206,9 @@
 	Deactivate {family}	{family} を無効にする
 	Deactivate {style}	{style} を無効にする
 	Decorative	装飾
-	Delete the collection {name}?	コレクション「{name}」を削除しますか？
-	Delete the smart filter {name}?	スマートフィルター「{name}」を削除しますか？
-	Delete the tag {name}?	タグ「{name}」を削除しますか？
+	Delete the collection {name}?	コレクション「{name}」を削除しますか?
+	Delete the smart filter {name}?	スマートフィルター「{name}」を削除しますか?
+	Delete the tag {name}?	タグ「{name}」を削除しますか?
 	Denominators	分母
 	Designed by {designer}	デザイン: {designer}
 	Designer	デザイナー
@@ -223,7 +223,7 @@
 	Don't ask if a font is already in the library	既にライブラリにあるフォントは確認しない
 	Don't ask if a font is already in the library from the same place	同じ場所から既にライブラリにあるフォントは確認しない
 	Dotless forms	ドットなし字形
-	Download from {source}?	{source} からダウンロードしますか？
+	Download from {source}?	{source} からダウンロードしますか?
 	Download size	ダウンロードサイズ
 	Downloading	ダウンロード中
 	Downloading the sources…	ソースをダウンロード中…
@@ -463,8 +463,8 @@
 	Move to Recycle Bin	ごみ箱に入れる
 	Move to Trash	ゴミ箱に入れる
 	Move to Trash…	ゴミ箱に入れる…
-	Move {what} ({files}) to the Recycle Bin?	{what} ({files}) をごみ箱に入れますか？
-	Move {what} ({files}) to the Trash?	{what} ({files}) をゴミ箱に入れますか？
+	Move {what} ({files}) to the Recycle Bin?	{what} ({files}) をごみ箱に入れますか?
+	Move {what} ({files}) to the Trash?	{what} ({files}) をゴミ箱に入れますか?
 	Moved the font caches of {apps} to the Recycle Bin.	{apps} のフォントキャッシュをごみ箱に入れました。
 	Moved the font caches of {apps} to the Trash.	{apps} のフォントキャッシュをゴミ箱に入れました。
 	Moves brackets, hyphens, colons and similar marks up to suit capitals.	括弧、ハイフン、コロンなどの記号を、大文字に合う位置まで上げます。
@@ -605,7 +605,7 @@
 	Remove {family} from Favourites	{family} をお気に入りから削除
 	Remove {family} from the comparison	{family} を比較から外す
 	Remove {folder}	{folder} を削除
-	Remove {folder} from the library?	{folder} をライブラリから削除しますか？
+	Remove {folder} from the library?	{folder} をライブラリから削除しますか?
 	Remove {source}	{source} を削除
 	Remove {style}	{style} を削除
 	Removing	削除中
@@ -866,7 +866,7 @@
 	What to do with them	扱いを選択
 	When importing folders	フォルダーを読み込むとき
 	When your sample text has letters a font lacks, they show as a crossed box and the font's row says how many are missing. Off draws them in another font, with no mark.	サンプルテキストにフォントにない文字があると、バツ印の付いた枠で表示され、フォントの行に不足している数が表示されます。オフにすると、別のフォントで描画し、印は付けません。
-	Where should imported fonts go?	読み込んだフォントの保存先はどこにしますか？
+	Where should imported fonts go?	読み込んだフォントの保存先はどこにしますか?
 	Wide	ワイド
 	Widen	広げる
 	Widen Details	詳細の幅を広げる

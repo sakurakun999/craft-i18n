@@ -667,3 +667,36 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Japanese catalogs (new apps and full audit)
+
+Four new clean-room Japanese (`ja`) catalogs and additions/refinements across the 14 existing Japanese
+catalogs were drafted and reviewed with Antigravity (AI-assisted) for @sakurakun999 from the plain
+meaning of the English keys present in `craft-i18n` (`main` at `e081b6d5`). No other product's
+localisation, string table, or translated UI was consulted.
+
+New catalogs (listed in `drafts/ja/<app>.tsv` as Drafts pending independent native-speaker review):
+- `locales/ja/anicraft.tsv`: 1,697 rows (1,697 Drafts)
+- `locales/ja/cadcraft.tsv`: 1,423 rows (1,423 Drafts)
+- `locales/ja/effectcraft.tsv`: 1,655 rows (1,655 Drafts)
+- `locales/ja/soundcraft.tsv`: 2,081 rows (2,081 Drafts)
+
+Existing catalogs audited and completed (new non-shared, non-`@id` rows added to `drafts/ja/<app>.tsv`):
+- `locales/ja/common.tsv`: 1,334 rows (34 added, 38 corrected; includes `@id` rows not listed in drafts)
+- `locales/ja/craft-launcher.tsv`: 821 rows (523 Drafts)
+- `locales/ja/deckcraft.tsv`: 1,499 rows (854 Drafts)
+- `locales/ja/designcraft.tsv`: 7 rows (0 Drafts)
+- `locales/ja/filmcraft.tsv`: 3,375 rows (229 Drafts)
+- `locales/ja/fontcraft.tsv`: 1,051 rows (988 Drafts, preserving prior drafts)
+- `locales/ja/gridcraft.tsv`: 23 rows (8 Drafts)
+- `locales/ja/lightcraft.tsv`: 1 row (0 Drafts)
+- `locales/ja/pdfcraft.tsv`: 4,657 rows (122 Drafts)
+- `locales/ja/photocraft.tsv`: 3,973 rows (211 Drafts)
+- `locales/ja/stencilcraft.tsv`: 194 rows (20 Drafts)
+- `locales/ja/texturecraft.tsv`: 1,024 rows (0 Drafts)
+- `locales/ja/vectorcraft.tsv`: 12,740 rows (8,175 Drafts)
+- `locales/ja/wordcraft.tsv`: 3,055 rows (768 Drafts, preserving prior drafts)
+
+All 40,610 Japanese rows (including 18,754 Drafts) await independent native-speaker review.
+In `locales/ja/wordcraft.tsv`, the pinned descriptive feature terms (`Diagram` → `図解`,
+`Decorative Text` → `装飾文字`) and legacy rows were preserved unchanged.

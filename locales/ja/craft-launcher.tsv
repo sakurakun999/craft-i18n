@@ -12,8 +12,8 @@
 # consulted or copied; add entries the same way.
 
 	A change applies the next time an AI app connects. One that is running keeps the apps it started with.	変更は AI アプリが次に接続したときに反映されます。実行中のアプリは起動時の状態を維持します。
-	A new version is available. Download it to replace this version?	新しいバージョンがあります。ダウンロードして、このバージョンと置き換えますか？
-	A new version is available. Would you like to relaunch with the updated version?	新しいバージョンがあります。更新後のバージョンで再起動しますか？
+	A new version is available. Download it to replace this version?	新しいバージョンがあります。ダウンロードして、このバージョンと置き換えますか?
+	A new version is available. Would you like to relaunch with the updated version?	新しいバージョンがあります。更新後のバージョンで再起動しますか?
 	A quote isn't closed.	引用符が閉じられていません。
 	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	追加するソースは審査されていません。信頼できるインデックスのみを追加してください。すべてのフォントは使用前に引き続きインデックスと照合されます。
 	AI agents	AI エージェント
@@ -474,7 +474,7 @@
 	Removing…	アンインストール中…
 	Reorder {name}	{name} の順序を変更
 	Replace	置き換える
-	Replace what's there?	既存の項目を置き換えますか？
+	Replace what's there?	既存の項目を置き換えますか?
 	Reset filters	フィルターをリセット
 	Reset icon	アイコンをリセット
 	Reset the launcher	ランチャーをリセット
@@ -596,7 +596,7 @@
 	Uninstall pre-release	プレリリースをアンインストール
 	Uninstall pre-release?	プレリリースをアンインストールしますか?
 	Uninstall pre-release…	プレリリースをアンインストール…
-	Uninstall {name}?	{name} をアンインストールしますか？
+	Uninstall {name}?	{name} をアンインストールしますか?
 	Uninstall…	アンインストール…
 	Unlock card order	カードの順序のロックを解除
 	Unlock version?	バージョンのロックを解除しますか?

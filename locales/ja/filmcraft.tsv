@@ -3289,7 +3289,7 @@
 	Write XMP ID to files on import	読み込み時に XMP ID をファイルに書き込む
 	Write clip markers to XMP	クリップマーカーを XMP に書き込む
 	Write keyframes	キーフレームを書き込み
-	Write the metadata of the selected clip(s) ({n}) to XMP files next to their media?	選択したクリップ ({n} 個) のメタデータを、メディアと同じ場所にある XMP ファイルに書き込みますか？
+	Write the metadata of the selected clip(s) ({n}) to XMP files next to their media?	選択したクリップ ({n} 個) のメタデータを、メディアと同じ場所にある XMP ファイルに書き込みますか?
 	Write-on	手書き
 	X Rotation	X 軸回転
 	Y Rotation	Y 軸回転

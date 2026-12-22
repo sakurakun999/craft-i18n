@@ -109,7 +109,7 @@
 	Add the chapter number	章番号を付ける
 	Add to AutoCorrect	オートコレクトに追加
 	Add to Document	文書に追加
-	Add to Quick Access Toolbar	クイック アクセス ツール バーに追加
+	Add to Quick Access Toolbar	クイック アクセス ツールバーに追加
 	Add to Style Gallery	スタイル ギャラリーに追加
 	Add whether it is above or below	上にあるか下にあるかを付け加える
 	Add/Edit\nBibliography	参考文献の\n追加/編集
@@ -454,11 +454,11 @@
 	Check Again	再チェック
 	Check Box Content Control	チェック ボックス コンテンツ コントロール
 	Check Compatibility	互換性チェック
-	Check Spelling as You Type	入力時にスペル チェックを行う
+	Check Spelling as You Type	入力時にスペルチェックを行う
 	Check box	チェックボックス
 	Check for Errors	エラーのチェック
 	Check for\nUpdates…	更新を\n確認…
-	Check spelling as you type	入力中にスペル チェックを行う
+	Check spelling as you type	入力中にスペルチェックを行う
 	Check\nAccessibility	アクセシビリティ チェック
 	Checked styles are allowed:	チェックしたスタイルを許可:
 	Checked symbol	オンの記号
@@ -657,8 +657,8 @@
 	Custom size	ユーザー定義サイズ
 	Customize	ユーザー設定
 	Customize Keyboard	キーボードのユーザー設定
-	Customize Quick Access Toolbar	クイック アクセス ツール バーのユーザー設定
-	Customize Quick Access Toolbar…	クイック アクセス ツール バーのユーザー設定…
+	Customize Quick Access Toolbar	クイック アクセス ツールバーのユーザー設定
+	Customize Quick Access Toolbar…	クイック アクセス ツールバーのユーザー設定…
 	Customize Ribbon	リボンのユーザー設定
 	Customize the Ribbon…	リボンのユーザー設定…
 	Customize…	ユーザー設定…
@@ -770,9 +770,9 @@
 	Distribute letters	文字を均等に配置
 	Distribute spacing	間隔を均等に配置
 	Distributed	均等割り付け
-	Do Not Check Spelling or Grammar	スペル チェックと文章校正を行わない
+	Do Not Check Spelling or Grammar	スペルチェックと文章校正を行わない
 	Do Not Show in TOC	目次に表示しない
-	Do not check spelling or grammar	スペル チェックと文章校正を行わない
+	Do not check spelling or grammar	スペルチェックと文章校正を行わない
 	Do you want to save changes to {name}?	{name} への変更を保存しますか?
 	Dock Left	左にドッキング
 	Dock Right	右にドッキング
@@ -835,9 +835,9 @@
 	Drawing Canvas	描画キャンバス
 	Drawing Tools	描画ツール
 	Drawing\nCanvas	描画キャンバス
-	Drop Cap	ドロップ キャップ
-	Drop Cap Options…	ドロップ キャップのオプション…
-	Drop cap	ドロップ キャップ
+	Drop Cap	ドロップキャップ
+	Drop Cap Options…	ドロップキャップのオプション…
+	Drop cap	ドロップキャップ
 	Drop-Down List Content Control	ドロップダウン リスト コンテンツ コントロール
 	Dropped	本文内に表示
 	Drops all formatting and pastes plain text.	書式をすべて取り除き、プレーン テキストとして貼り付けます。
@@ -900,7 +900,7 @@
 	English (South Africa)	英語 (南アフリカ)
 	English (United Kingdom)	英語 (英国)
 	English (United States)	英語 (米国)
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	英語、この文書の言語、およびインストール済みのすべての言語パックです。言語パックにはスペル チェック用の辞書とハイフネーションが含まれます。
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	英語、この文書の言語、およびインストール済みのすべての言語パックです。言語パックにはスペルチェック用の辞書とハイフネーションが含まれます。
 	Engrave	浮き彫り
 	Enlarge symbol	記号を拡大
 	Enter a number.	数値を入力してください。
@@ -1301,7 +1301,7 @@
 	Install	インストール
 	Install ({size})	インストール ({size})
 	Install Language Pack	言語パックをインストール
-	Install spelling ({size})	スペル チェックをインストール ({size})
+	Install spelling ({size})	スペルチェックをインストール ({size})
 	Installed	インストール済み
 	Installing turns on downloading of fonts and Language packs from GitHub.	インストールを行うと、GitHub からのフォントおよび言語パックのダウンロードが有効になります。
 	Installing… {percent}%	インストール中… {percent}%
@@ -2010,10 +2010,10 @@
 	Puerto Rico	プエルトリコ
 	Put the caret in a content control first.	先にカーソルをコンテンツ コントロールに置いてください。
 	Put the caret in a table first.	先に表内にカーソルを置いてください。
-	Put the default commands back on the Quick Access Toolbar?	クイック アクセス ツール バーを既定のコマンドに戻しますか?
+	Put the default commands back on the Quick Access Toolbar?	クイック アクセス ツールバーを既定のコマンドに戻しますか?
 	Qatar	カタール
 	Quadratic Root	二次方程式の根
-	Quick Access Toolbar	クイック アクセス ツール バー
+	Quick Access Toolbar	クイック アクセス ツールバー
 	Quick Parts	クイック パーツ
 	Quick Tables	クイック表作成
 	Quote	引用
@@ -2096,7 +2096,7 @@
 	Remove every custom shortcut and restore the built-in keys?	すべてのカスタム ショートカットを削除し、既定のキーに戻しますか?
 	Remove every custom tab and group and show all tabs again?	すべてのユーザー設定タブとグループを削除し、すべてのタブを再表示しますか?
 	Remove field	フィールドを削除
-	Remove from Quick Access Toolbar	クイック アクセス ツール バーから削除
+	Remove from Quick Access Toolbar	クイック アクセス ツールバーから削除
 	Remove gradient stop	分岐点を削除
 	Remove my name from comments, changes and file properties when saving	保存時にコメント、変更、ファイルのプロパティから自分の名前を削除する
 	Remove recipient	宛先を削除
@@ -2158,7 +2158,7 @@
 	Rewind	巻き戻し
 	Rewinding. Tell me when to stop.	巻き戻し中。止めるときは言ってください。
 	Ribbon	リボン
-	Ribbon and Quick Access Toolbar:	リボンとクイック アクセス ツール バー:
+	Ribbon and Quick Access Toolbar:	リボンとクイック アクセス ツールバー:
 	Ribbon tabs	リボンのタブ
 	Rich Text Content Control	リッチ テキスト コンテンツ コントロール
 	Rich Text Format (*.rtf)	リッチ テキスト形式 (*.rtf)
@@ -2341,7 +2341,7 @@
 	Show Level 9	レベル 9 を表示
 	Show Markup	変更履歴とコメントの表示
 	Show Notes	注の表示
-	Show Quick Access Toolbar	クイック アクセス ツール バーを表示する
+	Show Quick Access Toolbar	クイック アクセス ツールバーを表示する
 	Show Text Formatting	文字列の書式を表示
 	Show alignment guides when moving pictures and shapes	画像や図形を移動するときに配置ガイドを表示する
 	Show all formatting marks	すべての編集記号を表示する
@@ -2361,10 +2361,10 @@
 	Show rulers	ルーラーを表示する
 	Show the Assistant	アシスタントを表示
 	Show the Start screen when WordCraft starts	WordCraft の起動時にスタート画面を表示する
-	Show the community button in the title bar	タイトル バーにコミュニティ ボタンを表示する
+	Show the community button in the title bar	タイトルバーにコミュニティ ボタンを表示する
 	Show the equation in the line of text	数式を行内に表示
 	Show the equation on a line of its own	数式を独立した行に表示
-	Show the mini toolbar when text is selected	テキストを選択したときにミニ ツール バーを表示する
+	Show the mini toolbar when text is selected	テキストを選択したときにミニ ツールバーを表示する
 	Show the ribbon	リボンを表示
 	Show the tips you asked not to see again.	非表示にしたヒントをもう一度表示します。
 	Show {row}	{row} を表示
@@ -2464,12 +2464,11 @@
 	Specify height	高さを指定
 	Specify height:	高さを指定:
 	Speech	音声
-	Spelling	スペル チェック
-	Spelling & Grammar	スペル チェックと文章校正
-	Spelling &\nGrammar	スペル チェックと文章校正
+	Spelling & Grammar	スペルチェックと文章校正
+	Spelling &\nGrammar	スペルチェックと文章校正
 	Spelling Suggestions	スペルの候補
 	Spelling and grammar are checked in English (United States).	スペルと文法は英語 (米国) でチェックされます。
-	Spelling and grammar are checked in {language}.	スペル チェックと文章校正は {language} で行われます。
+	Spelling and grammar are checked in {language}.	スペルチェックと文章校正は {language} で行われます。
 	Spelling dictionaries and hyphenation for more languages. English is built in.	追加言語用のスペル辞書とハイフネーションです。英語は内蔵されています。
 	Spike	スパイク
 	Split Cells	セルの分割
@@ -2668,7 +2667,7 @@
 	The spelling and hyphenation data WordCraft uses, and their licences.	WordCraft が使用しているスペルおよびハイフネーションデータとそのライセンスです。
 	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	{language} のスペル辞書を読み取れないため、チェックされません。ファイル: {file}。理由: {reason}
 	The system file dialog isn't available, so WordCraft shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	システムのファイル ダイアログを利用できないため、WordCraft 独自のダイアログを表示しています。システムのダイアログを使うには、ファイル選択ポータル (xdg-desktop-portal-gtk など) または zenity をインストールしてください。
-	The text at the insertion point is marked Do not check spelling or grammar.	挿入ポイントのテキストには「スペル チェックと文章校正を行わない」が設定されています。
+	The text at the insertion point is marked Do not check spelling or grammar.	挿入ポイントのテキストには「スペルチェックと文章校正を行わない」が設定されています。
 	The time right now	現在の時刻
 	The {language} dictionary couldn't be downloaded: {error}	{language} の辞書をダウンロードできませんでした: {error}
 	The {language} dictionary is installed.	{language} の辞書がインストールされています。
@@ -2706,7 +2705,7 @@
 	Tilde	チルダ
 	Tip	ヒント
 	Tips ({n})	ヒント ({n})
-	Title Bar	タイトル バー
+	Title Bar	タイトルバー
 	Title from the document properties	文書のタイトル
 	Title:	タイトル:
 	To open Word documents with WordCraft by default: select one in Finder, choose File › Get Info, pick WordCraft under Open with, then click Change All.	Word 文書を既定で WordCraft で開くには: Finder で文書を選択し、「ファイル › 情報を見る」から「このアプリケーションで開く」で WordCraft を選び、「すべてを変更」をクリックします。
@@ -2936,7 +2935,7 @@
 	charts and diagrams can't be moved or resized yet	グラフと図解はまだ移動やサイズ変更ができません
 	cm	cm
 	development build	開発ビルド
-	drop caps can't go in a table	ドロップ キャップは表の中に入れられません
+	drop caps can't go in a table	ドロップキャップは表の中に入れられません
 	from Unicode (hex)	Unicode (16 進)
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
 	i, ii, iii, …	i, ii, iii, …
@@ -3002,7 +3001,7 @@
 	{field}, record {n}	{field}、レコード {n}
 	{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list.	{font} はこのコンピューターにインストールされていないため、{shown} で表示されています。改行位置やページ数が作成元と異なる場合があります。フォントファイルをお持ちの場合は、この一覧の末尾にある「フォントを追加…」から追加してください。
 	{group} settings	{group} の設定
-	{key} checks the spelling and grammar of the whole document.	{key} で文書全体のスペル チェックと文章校正を行います。
+	{key} checks the spelling and grammar of the whole document.	{key} で文書全体のスペルチェックと文章校正を行います。
 	{key} counts your words, characters and paragraphs.	{key} で単語数、文字数、段落数を数えられます。
 	{key} finds and replaces text, formatting and special characters.	{key} で文字列、書式、特殊文字を検索して置換できます。
 	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} で直前の操作を繰り返せます。見出し 10 個の書式設定も、1 クリックと 9 回のキー操作で完了。
@@ -3017,7 +3016,7 @@
 	{language} ({region})	{language} ({region})
 	{language} is now the document's default language.	{language} がこの文書の既定の言語になりました。
 	{language} proofing isn't installed.	{language} の校正ツールはインストールされていません。
-	{language}: WordCraft doesn't check spelling or grammar in this language yet.	{language}: WordCraft はこの言語のスペル チェックと文章校正にまだ対応していません。
+	{language}: WordCraft doesn't check spelling or grammar in this language yet.	{language}: WordCraft はこの言語のスペルチェックと文章校正にまだ対応していません。
 	{language}: no dictionary found	{language}: 辞書が見つかりません
 	{language}: {file}	{language}: {file}
 	{language}: {file} (unreadable: {reason})	{language}: {file} (読み取り不可: {reason})

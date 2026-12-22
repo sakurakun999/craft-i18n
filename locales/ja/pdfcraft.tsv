@@ -121,7 +121,7 @@
 	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.	ページ数を指定すると、その枚数でフィーダーが止まります。キャンセルすると転送は途中で終わり、すでに受け取ったページは文書に残ります。
 	A password-protected file is only checked to reopen when saved; its bytes are not searched again for the removed text.	パスワードで保護されたファイルは、保存時に再び開けるかどうかだけを確認します。削除したテキストをバイト列から再検索することはしません。
 	A pattern over RGB or device-independent colour can't be converted to CMYK yet	RGB またはデバイスに依存しない色の上のパターンは、まだ CMYK に変換できません
-	A picture covers page {pages} (a scan?), so the background won't show there.	{pages} ページは画像（スキャン？）で覆われているため、背景は表示されません。
+	A picture covers page {pages} (a scan?), so the background won't show there.	{pages} ページは画像（スキャン?）で覆われているため、背景は表示されません。
 	A picture with a colour-key mask can't be converted to CMYK yet	カラーキーマスクを持つ画像は、まだ CMYK に変換できません
 	A picture with a decode array or a colour-key mask can't be converted to CMYK yet	デコード配列またはカラーキーマスクを持つ画像は、まだ CMYK に変換できません
 	A picture with other than 8 bits per component can't be converted to CMYK yet	コンポーネントあたりのビット数が 8 ビット以外の画像は、まだ CMYK に変換できません
@@ -573,7 +573,7 @@
 	Change Keywords	キーワードを変更
 	Change Subject	件名を変更
 	Change Title	タイトルを変更
-	Change a signed document?	署名済みの文書を変更しますか？
+	Change a signed document?	署名済みの文書を変更しますか?
 	Change additional metadata	追加メタデータを変更
 	Change anyway	変更する
 	Change colour	色を変更
@@ -1891,7 +1891,7 @@
 	Lbl and LBody must be children of LI	Lbl と LBody は LI の子要素である必要があります
 	Least bleed	最小の塗り足し
 	Least resolution	最小の解像度
-	Leave out files that can't be read?	読み込めないファイルを除外しますか？
+	Leave out files that can't be read?	読み込めないファイルを除外しますか?
 	Left Edge	左端
 	Left Footer Text	左フッターのテキスト
 	Left Header Text	左ヘッダーのテキスト
@@ -1951,7 +1951,7 @@
 	Lock comment	コメントをロック
 	Lock into the page when saving	保存時にページに固定
 	Lock now	今すぐ固定
-	Lock your signature into the page?	署名をページに固定しますか？
+	Lock your signature into the page?	署名をページに固定しますか?
 	Locked	ロック中
 	Logical Reading Order	論理的な読み上げ順序
 	Logo	ロゴ
@@ -1972,7 +1972,7 @@
 	Lowering this forgets the oldest files. At 0 there is no list.	この値を下げると古いファイルから履歴が削除されます。0 にすると履歴は表示されません。
 	MEDIUM (70-89%)	中（70-89%）
 	Make Current Properties Default	現在のプロパティを既定にする
-	Make PdfCraft your default PDF app?	PdfCraft を既定の PDF アプリにしますか？
+	Make PdfCraft your default PDF app?	PdfCraft を既定の PDF アプリにしますか?
 	Make Properties Default	プロパティを既定にする
 	Make accessible	アクセシビリティに対応
 	Make default paper size	既定の用紙サイズに設定
@@ -2800,8 +2800,8 @@
 	Remind Me Later	後で通知
 	Remote signature (OTP)	リモート署名 (OTP)
 	Remote signing isn't available in this build	このビルドではリモート署名を利用できません
-	Remove "{name}" from this list? The certificate stays with the signing service.	「{name}」をこの一覧から削除しますか？証明書は署名サービスに残ります。
-	Remove "{name}" from this list? The file itself is not deleted.	「{name}」をこの一覧から削除しますか？ファイル自体は削除されません。
+	Remove "{name}" from this list? The certificate stays with the signing service.	「{name}」をこの一覧から削除しますか?証明書は署名サービスに残ります。
+	Remove "{name}" from this list? The file itself is not deleted.	「{name}」をこの一覧から削除しますか?ファイル自体は削除されません。
 	Remove Crop	切り抜きを解除
 	Remove JavaScript and actions	JavaScript とアクションを削除
 	Remove Signature	署名を削除
@@ -2828,7 +2828,7 @@
 	Remove saved {what}	保存済みの{what}を削除
 	Remove scan speckle	スキャンの黒点を除去
 	Remove security	セキュリティを解除
-	Remove security?	セキュリティを解除しますか？
+	Remove security?	セキュリティを解除しますか?
 	Remove signature	署名を削除
 	Remove signature…	署名を削除…
 	Remove tag, keep its contents	タグを削除して内容を保持
@@ -2939,7 +2939,7 @@
 	Reverse sides interleaved.	裏面を差し込みました。
 	Reverse the order	並び順を逆にする
 	Revert changes	変更を元に戻す
-	Revert to the previously saved version of “{name}”? Changes since then can't be undone afterwards.	「{name}」を保存済みの状態に戻しますか？それ以降の変更は後から取り消せません。
+	Revert to the previously saved version of “{name}”? Changes since then can't be undone afterwards.	「{name}」を保存済みの状態に戻しますか?それ以降の変更は後から取り消せません。
 	Reverted to the last saved version	最後に保存した状態に戻しました
 	Review & Compare	レビューと比較
 	Review History	レビュー履歴
@@ -3033,8 +3033,8 @@
 	Save as {level}	{level} として保存
 	Save as…	別名で保存…
 	Save attachment…	添付ファイルを保存…
-	Save changes to “{name}” before closing?	閉じる前に「{name}」への変更を保存しますか？
-	Save changes?	変更を保存しますか？
+	Save changes to “{name}” before closing?	閉じる前に「{name}」への変更を保存しますか?
+	Save changes?	変更を保存しますか?
 	Save email draft…	メールの下書きを保存…
 	Save file	ファイルを保存
 	Save guides as a set	ガイドをセットとして保存
@@ -3044,7 +3044,7 @@
 	Save measurement	測定を保存
 	Save model file	モデルファイルを保存
 	Save or revert changes before selecting another tag.	別のタグを選択する前に変更を保存するか元に戻してください。
-	Save over the changed file?	変更されたファイルに上書きしますか？
+	Save over the changed file?	変更されたファイルに上書きしますか?
 	Save pages	ページを保存
 	Save tag properties	タグのプロパティを保存
 	Save the accessibility report	アクセシビリティレポートを保存
@@ -4248,7 +4248,7 @@
 	Words or phrases to redact	墨消しする単語または語句
 	Work, Personal, a name…	仕事用、個人用、名前…
 	Workspace modes	ワークスペースモード
-	Write this email?	このメールを作成しますか？
+	Write this email?	このメールを作成しますか?
 	Writes a new document of visible text; the scan is not changed	表示テキストの新しい文書を書き出します。スキャン画像は変更しません
 	Wrong password	パスワードが違います
 	Wrote 1 file to {dir}	{dir} に 1 ファイルを書き込みました
@@ -4267,7 +4267,7 @@
 	You can keep up to {n} sets of initials. Remove one to add another.	保存できるイニシャルは {n} 個までです。追加するには、いずれかを削除してください。
 	You can keep up to {n} signatures. Remove one to add another.	保存できる署名は {n} 個までです。追加するには、いずれかを削除してください。
 	You can pin up to {n} folders. Unpin one first.	ピン留めできるフォルダーは {n} 個までです。先にいずれかのピン留めを外してください。
-	You choose where the new version is saved. Continue?	新しいバージョンの保存先を指定して保存します。続行しますか？
+	You choose where the new version is saved. Continue?	新しいバージョンの保存先を指定して保存します。続行しますか?
 	You have version {c}. All releases are listed at {page}.	バージョン {c} を使用しています。すべてのリリースは {page} に記載されています。
 	You have version {c}. Download the new version from its release page.	現在のバージョンは {c} です。リリースページから新しいバージョンをダウンロードしてください。
 	Your changes will be lost if you don't save them.	保存しないと変更内容は失われます。
