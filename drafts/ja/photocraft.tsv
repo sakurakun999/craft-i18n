@@ -1,0 +1,211 @@
+	A command was cancelled or stopped during batch processing. Continue with the next file or stop?
+	A file is still being placed; try again when it has finished.
+	Add Path to Selection
+	Answer the open import question first, then import this file again.
+	Arrange Panels
+	Arrowhead options
+	Arrowheads
+	Attribute
+	Batch preview
+	CPU Rendering
+	Calculating…
+	Cancelled opening {name}
+	Cancelled placing {name}
+	Cancelled {label}
+	Centre the gradient (offset 0, 0)
+	Check Again
+	Checking for updates…
+	Click to fill similar colours
+	Click to refresh histogram with uncached data
+	Click to restore the current colour
+	Click to sample the foreground colour  ·  {key}-click for background
+	Close Other Panels in Group
+	Color Blindness — Deuteranopia-type
+	Color Blindness — Protanopia-type
+	Concavity
+	Convert to Shape…
+	Cooling Filter (80)
+	Cooling Filter (82)
+	Cooling Filter (LBB)
+	Could not check for updates.
+	Count:
+	Data Sets as Files is unavailable on the web
+	Default colours (D)
+	Delete Hidden Layers
+	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · arrows nudge · X swaps orientation · {commit} commits · Esc cancels
+	Drag around the centre to rotate the view  ·  Shift constrains to 15°
+	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click to delete.
+	Drawn on the CPU: {reason}. Click for System Info.
+	Dropped files weren't placed: their document was closed.
+	Dropped files weren't placed: too many are waiting for their document.
+	Empty
+	Enable animations
+	End
+	Export As: {n} layers
+	Exported {n} files
+	Fill from History
+	Filter for embedded smart objects
+	Filter for linked smart objects that are missing
+	Filter for smart objects linked locally
+	Fit Layer on Screen
+	Flow:
+	Gradient-corrected interpolation: sharp and fast, with some colour fringing on fine detail.
+	High Memory Photoshop Document
+	Hirakawa–Parks: the cleanest edges and the least colour fringing, the slowest.
+	How the camera's colour filter mosaic is filled in. It is applied when the file opens; the preview shows the method it was opened with.
+	Import as New Group
+	Import as New Group keeps “{group}” and adds the file as a new group beside it.
+	Installed version: {version}
+	Internet Standard RGB
+	Inverse Selection
+	Layer Effects
+	Legacy Macintosh RGB
+	Level:
+	Lining
+	Linked
+	Load Luminosity
+	Minimize Panel
+	New Window for Document
+	No Adv. Blending
+	No Layer Effects
+	No Layer Mask
+	No Vector Mask
+	No import is waiting. Import the file again.
+	No matching fonts
+	Not Clipped
+	Not Empty
+	Not Linked
+	Not Locked
+	Not Visible
+	Not a web colour: click for the nearest web colour
+	Numerals
+	Open Download Page
+	Open Panel in Own Window
+	Open a document to select a colour range.
+	Open anyway
+	Opening this document uses more memory and may slow down your computer or other running applications.
+	Opening “{name}” requires an estimated {est} GiB of memory ({avail} GiB available).
+	Opening “{name}” requires an estimated {est} GiB of memory. The available memory could not be measured.
+	Out of gamut for printing: click for the nearest printable colour
+	Percentile:
+	PhotoCraft Updates
+	PhotoCraft is up to date.
+	PhotoCraft {version} is available.
+	Proportional
+	Proportional Lining
+	Proportional Oldstyle
+	Quick Export As PNG
+	Refine Edge…
+	Release Notes
+	Remember to turn off the printer's own colour management in Print Settings…
+	Replace deletes everything in “{group}” first, including presets you edited or moved there. This can't be undone.
+	Reset Essentials
+	Rounded Rectangle Tool
+	Sample: foreground colour
+	Save cancelled
+	Select Layer Under Cursor
+	Set 
+	Set 1
+	Set 10
+	Set 11
+	Set 12
+	Set 13
+	Set 14
+	Set 15
+	Set 16
+	Set 17
+	Set 18
+	Set 19
+	Set 2
+	Set 20
+	Set 3
+	Set 4
+	Set 5
+	Set 6
+	Set 7
+	Set 8
+	Set 9
+	Set as default
+	Show Channels in Color
+	Show Statistics
+	Source:
+	Start
+	Stylistic Sets
+	Subtract Path from Selection
+	Swap colours (X)
+	Tabular
+	Tabular Lining
+	Tabular Oldstyle
+	Target Layer Mask
+	The fastest and the softest, with colour fringing on fine detail.
+	Tile Horizontally
+	Tile Vertically
+	Uncached Refresh
+	Update and Restart
+	Updates have not been checked yet.
+	Use these settings for new arrows
+	Uses the foreground and background colours.
+	Warming Filter (81)
+	Warming Filter (LBA)
+	Working CMY Plate
+	browser preset storage timed out
+	{label} is writing the file and can no longer be cancelled
+	{message} into “{group}”
+	{ok} written to {dir}
+	{shortcut} is already in use by {commands} and will be removed from it when you click OK.
+	{verb} {mask} {layer}
+@plural	The brush group “{group}” already has {n} brush of yours.|The brush group “{group}” already has {n} brushes of yours.
+@plural	The gradient group “{group}” already exists ({n} gradient).|The gradient group “{group}” already exists ({n} gradients).
+@plural	{n} document|{n} documents
+@plural	{n} pixel|{n} pixels
+@plural	{what}: {n} Image Assets output failed|{what}: {n} Image Assets outputs failed
+cameraRaw	Before (Y)
+cameraRaw	Cancel
+cameraRaw	Canceled opening {name}
+cameraRaw	Canceled {label}
+cameraRaw	Cancelled opening {name}
+cameraRaw	Cancelled {label}
+cameraRaw	Color Priority
+cameraRaw	Darks
+cameraRaw	Developing {name}
+cameraRaw	Exposure
+cameraRaw	Full-resolution preview unavailable
+cameraRaw	Grain
+cameraRaw	Green
+cameraRaw	Highlight Clipping Warning (O)
+cameraRaw	Highlight Priority
+cameraRaw	Load Settings…
+cameraRaw	Load settings from a Camera Raw .xmp file
+cameraRaw	Loaded RAW Develop settings from {file}
+cameraRaw	Noise Reduction
+cameraRaw	OK
+cameraRaw	Open
+cameraRaw	Opened {name}
+cameraRaw	Paint Overlay
+cameraRaw	RAW Develop ({name})
+cameraRaw	RAW Develop Filter ({layer})
+cameraRaw	RAW Develop isn't open
+cameraRaw	Red
+cameraRaw	Save Settings…
+cameraRaw	Save these settings as a Camera Raw .xmp file
+cameraRaw	Shadow Clipping Warning (U)
+cameraRaw	Sharpening
+cameraRaw	Show Lab Color Readouts
+cameraRaw	Show Red at 3 o'clock
+cameraRaw	Show Selected Region
+cameraRaw	Show Skin Tone Indicator
+cameraRaw	Show Vectorscope
+cameraRaw	Tone Histogram
+cameraRaw	Vignetting
+cameraRaw	White Balance: As Shot
+cameraRaw	Whites
+liquify	Rate
+smartSvg	Choose executable…
+smartSvg	Choose the application used to edit this SVG:
+smartSvg	Edit SVG Smart Object
+smartSvg	Other application
+smartSvg	PhotoCraft (internal editor)
+smartSvg	SVG editor opened. Save the SVG to update this Smart Object.
+smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in PhotoCraft.
+smartSvg	Stop syncing this Smart Object
+smartSvg	Updates wait while another document or an editing dialog is active.
