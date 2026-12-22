@@ -1,0 +1,1668 @@
+# 日本語 (ja) interface catalog for EffectCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	    Clear Recently Used	    最近使った項目をクリア
+	    Refresh List	    一覧を更新
+	   OK   	   OK   
+	  Delete  	  削除  
+	 Open Auto-Save 	 自動保存を開く 
+	(missing)	(見つかりません)
+	(no composition)	(コンポジションなし)
+	({}) Selected Objects	({}) 個のオブジェクトを選択中
+	* Animation Presets	* アニメーションプリセット
+	1 View	1 ビュー
+	16 bits per channel	16 ビット/チャンネル
+	2 Views	2 ビュー
+	32 bits per channel (float)	32 ビット/チャンネル (浮動小数点)
+	360 View Orientation	360° ビューの向き
+	3:2 Pulldown: {}	3:2 プルダウン: {}
+	3D Camera Tracker	3D カメラトラッカー
+	3D Channel	3D チャンネル
+	3D Channel Extract	3D チャンネル抽出
+	3D Glasses	3D メガネ
+	3D Layer	3D レイヤー
+	3D Layer Instance	3D レイヤーインスタンス
+	3D Point Control	3D ポイント制御
+	3D Primitive...	3D プリミティブ...
+	3D Reference Axes	3D 基準軸
+	3D Renderer	3D レンダラー
+	3D View	3D ビュー
+	3D...	3D...
+	4 Views	4 ビュー
+	4-Color Gradient	4 色グラデーション
+	8 bits per channel	8 ビット/チャンネル
+	A built-in preset has this name	同じ名前の内蔵プリセットが存在します
+	A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.	モーショングラフィックスと視覚効果のためのクリーンルーム製オープンソースコンポジター。macOS、Windows、Linux のネイティブ環境およびブラウザーで動作します。ArtCraft クリエイティブアプリ群の 1 つです。
+	A script wants to open a file	スクリプトがファイルを開こうとしています
+	A/V Features	A/V 機能
+	About EffectCraft	EffectCraft について
+	About EffectCraft...	EffectCraft について...
+	About...	このアプリについて...
+	Action	アクション
+	Action-safe	アクションセーフ
+	Active Camera	アクティブカメラ
+	Active Camera ({})	アクティブカメラ ({})
+	Adapt Feature	特徴点を適応更新
+	Adapt Feature On Every Frame	毎フレーム特徴点を適応更新
+	Adaptive Resolution	適応解像度
+	Adaptive Resolution Limit	適応解像度の上限
+	Adaptive Sample Limit	適応サンプル上限
+	Adaptive Sample Limit:	適応サンプル上限:
+	Add Animator	アニメーターを追加
+	Add Comment	コメントを追加
+	Add Expression	エクスプレッションを追加
+	Add Footage to Comp	コンポジションにフッテージを追加
+	Add Formatting	書式を追加
+	Add Grain	グレインを追加
+	Add Group	グループを追加
+	Add Guide...	ガイドを追加...
+	Add Keyframe	キーフレームを追加
+	Add Marker	マーカーを追加
+	Add Mirror	ミラーを追加
+	Add Output Module	出力モジュールを追加
+	Add Percentage Guide	パーセンテージガイドを追加
+	Add Percentage Guide...	パーセンテージガイドを追加...
+	Add Point	ポイントを追加
+	Add Property to Essential Graphics	エッセンシャルグラフィックスにプロパティを追加
+	Add Selected As	選択項目を以下として追加
+	Add Text Selector	テキストセレクターを追加
+	Add Vertex Tool	頂点追加ツール
+	Add a shape, fill, stroke or path operation	シェイプ、塗り、線、またはパス操作を追加
+	Add to Composition	コンポジションに追加
+	Add to Favorites	お気に入りに追加
+	Add to Render Queue	レンダーキューに追加
+	Add:	追加:
+	Adjust Exposure	露光量を調整
+	Adjust Exposure (stops)	露光量を調整 (段数)
+	Adjust composition duration to the time span of the selected layers	選択したレイヤーの期間に合わせてコンポジションの長さを調整
+	Adjustment Layer	調整レイヤー
+	Adobe After Effects Project...	Adobe After Effects プロジェクト...
+	Adobe Premiere Pro Project...	Adobe Premiere Pro プロジェクト...
+	Adobe-style built-in	Adobe 形式 (内蔵)
+	Advanced 3D	拡張 3D
+	Advanced Lightning	高度な稲妻
+	Advanced Spill Suppressor	高度なスピルサプレッサー
+	Affect all layers that use this solid	このソリッドを使用するすべてのレイヤーに適用
+	After Effects project	After Effects プロジェクト
+	Align Layers to:	レイヤーの整列基準:
+	Align Video to Data	ビデオをデータに合わせる
+	All 3D Cache...	すべての 3D キャッシュ...
+	All Cache...	すべてのキャッシュ...
+	All Disk Cache...	すべてのディスクキャッシュ...
+	All Footage	すべてのフッテージ
+	All Independently	すべて個別
+	All Keyframes	すべてのキーフレーム
+	All Memory	すべてのメモリ
+	All Memory & Disk Cache...	すべてのメモリとディスクキャッシュ...
+	All Panels	すべてのパネル
+	All Small Caps	すべてスモールキャップス
+	All Transform Properties	すべての変形プロパティ
+	All layers	すべてのレイヤー
+	All six face cameras turn together; the scene is not changed.	6 つの面カメラすべてが連動して回転します。シーン自体は変更されません。
+	All the Same	すべて同一
+	Allow Scripts to Write Files and Access Network	スクリプトによるファイル書き込みとネットワークアクセスを許可
+	Alpha Add	アルファ加算
+	Alpha Expansion:	アルファ拡張:
+	Alpha Inverted Matte	アルファ反転マット
+	Alpha Matte	アルファマット
+	Amount (%)	適用量 (%)
+	Analyze	解析
+	Analyze backward	逆方向に解析
+	Analyze forward	順方向に解析
+	Anchor Point	アンカーポイント
+	Anchor Point...	アンカーポイント...
+	Anchor:	アンカー:
+	Angle Control	角度制御
+	Animate Text	テキストをアニメーション
+	Animation Presets...	アニメーションプリセット...
+	Aperture	絞り
+	Appearance Mode	外観モード
+	Appearance Mode: {}	外観モード: {}
+	Appearance...	外観...
+	Append Bit Depth to File Name	ファイル名にビット深度を付与
+	Application Scripting	アプリケーションスクリプティング
+	Apply Animation Preset...	アニメーションプリセットを適用...
+	Apply Color LUT	カラー LUT を適用
+	Apply Dimensions:	適用する次元:
+	Apply Interpretation	解釈を適用
+	Apply Motion To:	モーションの適用先:
+	Apply To New Layer	新規レイヤーに適用
+	Apply To:	適用先:
+	Aqua	アクア
+	Arithmetic	算術演算
+	Ask User	ユーザーに確認
+	Assign Profile	プロファイルを割り当て
+	Assign Shortcut to 3D View	3D ビューにショートカットを割り当て
+	Assign Shortcut to Workspace	ワークスペースにショートカットを割り当て
+	Assume this frame rate	このフレームレートとして扱う
+	Attach Point	アタッチポイント
+	Audio Hardware	オーディオハードウェア
+	Audio Output Mapping	オーディオ出力マッピング
+	Audio Spectrum	オーディオスペクトラム
+	Audio Waveform	オーディオ波形
+	Audio...	オーディオ...
+	Auto Bezier	自動ベジェ
+	Auto Contrast	自動コントラスト
+	Auto Levels	自動レベル
+	Auto-Orient...	向きの自動調整...
+	Auto-Orientation	向きの自動調整
+	Auto-Save	自動保存
+	Auto-Save Location	自動保存の保存先
+	Auto-Select Graph Type (speed graph for spatial properties, else value graph)	グラフの種類を自動選択 (空間プロパティは速度グラフ、それ以外は値グラフ)
+	Auto-complete	自動補完
+	Auto-saves	自動保存ファイル
+	Auto-trace	自動トレース
+	Auto-trace...	自動トレース...
+	Auto-zoom graph height	グラフの高さを自動調整
+	Automatically Reload Footage	フッテージを自動的に再読み込み
+	Automatically Save Projects	プロジェクトを自動保存
+	Back	背面
+	Back: Color	背面: カラー
+	Background Color:	背景色:
+	Backwards	逆再生
+	Ball Grid	ボールグリッド
+	Basic 3D	基本 3D
+	Basic Text	基本テキスト
+	Bass & Treble	低音と高音
+	Beam	ビーム
+	Best	最高画質
+	Bevel	ベベル
+	Bevel Alpha	ベベル (アルファ)
+	Bevel Edges	ベベルエッジ
+	Bevel and Emboss	ベベルとエンボス
+	Bevel: Color	ベベル: カラー
+	Bezier Warp	ベジェワープ
+	Bilateral Blur	バイラテラルぼかし
+	Bilinear	バイリニア
+	Bitrate (kbps)	ビットレート (kbps)
+	Blend	ブレンド
+	Blend Mode:	描画モード:
+	Blend colors using 1.0 gamma	ガンマ 1.0 を使用して色をブレンド
+	Block Dissolve	ブロックディゾルブ
+	Block Reveal	ブロックリビール
+	Blur & Sharpen	ぼかしとシャープ
+	Blur (pixels before auto-trace)	ぼかし (自動トレース前のピクセル数)
+	Blur In	ぼかしイン
+	Blur Level	ぼかしレベル
+	Bounce In Words	単語単位でバウンスイン
+	Boundary	境界
+	Bracket Matching	括弧の対応強調
+	Brightness & Contrast	明るさとコントラスト
+	Bring Layer Forward	レイヤーを前面へ移動
+	Bring Layer to Front	レイヤーを最前面へ移動
+	Broadcast Colors	ブロードキャストカラー
+	Browse Presets...	プリセットを参照...
+	Browser Storage	ブラウザーストレージ
+	Brush Dynamics	ブラシダイナミクス
+	Brush Tool	ブラシツール
+	Bubbles	泡
+	Building waveform…	波形を生成中…
+	CMX 3600 EDL (.edl, V1 only)	CMX 3600 EDL (.edl, V1 のみ)
+	Cache Before Playback	再生前にキャッシュ
+	Cache Budgets	キャッシュ容量上限
+	Cache Frames When Idle	アイドル時にフレームをキャッシュ
+	Caching frames	フレームをキャッシュ中
+	Calculations	計算
+	Camera	カメラ
+	Camera Lens Blur	カメラレンズぼかし
+	Camera Settings...	カメラ設定...
+	Camera-Shake Deblur	カメラぶれ軽減
+	Camera...	カメラ...
+	Camera…	カメラ…
+	Cancel Capture	キャプチャをキャンセル
+	Cannot import dropped files: {}	ドロップされたファイルを読み込めません: {}
+	Cannot open dropped project {}: {}	ドロップされたプロジェクト {} を開けません: {}
+	Capture speed at:	キャプチャ速度:
+	Card Dance	カードダンス
+	Card Wipe	カードワイプ
+	Cartoon	カートゥーン
+	Cascade (farther pins trail longer)	カスケード (遠いピンほど長く追従)
+	Casts Shadows	シャドウを落とす
+	Caustics	コースティクス
+	Cell Pattern	セルパターン
+	Center Anchor Point in Layer Content	アンカーポイントをレイヤー内容の中央に配置
+	Center In View	ビューの中央に表示
+	Change Color	色の置き換え
+	Change Renderer…	レンダラーを変更…
+	Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	フレームレート、アルファ、開始フレームは、後から「ファイル ▸ フッテージを解釈」で変更できます。
+	Change to Color	指定色に変更
+	Changing a shortcut creates a custom preset; the default stays as it is.	ショートカットを変更するとカスタムプリセットが作成され、既定の設定はそのまま残ります。
+	Channel Blur	チャンネルぼかし
+	Channel Combiner	チャンネル合成
+	Channel Offset	チャンネルオフセット
+	Channel Threshold	チャンネルしきい値
+	Channel:	チャンネル:
+	Chapter:	チャプター:
+	Character Offset	文字オフセット
+	Character Value	文字値
+	Checkbox Control	チェックボックス制御
+	Choose grid and guide options	グリッドとガイドのオプションを選択
+	Choose...	選択...
+	Cineon Converter	Cineon コンバーター
+	Classic 3D	クラシック 3D
+	Classic Color Burn	クラシック焼き込みカラー
+	Classic Color Dodge	クラシック覆い焼きカラー
+	Classic Difference	クラシック差の絶対値
+	Clear Recent Footage	最近のフッテージをクリア
+	Clear Recent Presets	最近のプリセットをクリア
+	Clear Recent Projects	最近のプロジェクトをクリア
+	Clear Recently Used	最近使った項目をクリア
+	Clear list	一覧をクリア
+	Click a key to see its commands.	キーをクリックすると割り当てられたコマンドが表示されます。
+	Click above the bar to add an opacity stop, below it to add a color stop.	バーの上をクリックして不透明度ストップを追加し、下をクリックしてカラーストップを追加します。
+	Click adds a point (½ height = no change)	クリックでポイントを追加 (高さ 1/2 = 変化なし)
+	Click adds a point; drag one off to remove	クリックでポイントを追加、外へドラッグして削除
+	Click in the Composition panel to sample text {}	コンポジションパネル内をクリックしてテキストをサンプル: {}
+	Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	リングをクリックして色を追加 (Alt+クリックまたは外へドラッグで削除)
+	Click to make this viewer active	クリックしてこのビューアーをアクティブにする
+	Click to reveal the expression in the timeline	クリックしてタイムライン内のエクスプレッションを表示
+	Click to sample color	クリックして色をサンプル
+	Click to sample text {}	クリックしてテキストをサンプル: {}
+	Click to show the active composition here	クリックしてアクティブコンポジションをここに表示
+	Click, then click in the Composition panel	クリックしてからコンポジションパネル内をクリック
+	Clip	クリップ
+	Clone Options	クローンオプション
+	Clone Source Overlay:	クローンソースのオーバーレイ:
+	Clone Stamp Tool	クローンスタンプツール
+	Close Project	プロジェクトを閉じる
+	Close font search	フォント検索を閉じる
+	Close tutorial	チュートリアルを閉じる
+	Closed	閉じている
+	Collect Files...	ファイルを収集...
+	Color (#rrggbb)	カラー (#rrggbb)
+	Color Balance (HLS)	カラーバランス (HLS)
+	Color Control	カラー制御
+	Color Correction	カラー補正
+	Color Depth: {}	色深度: {}
+	Color Difference Key	色差キー
+	Color Emboss	カラーエンボス
+	Color Grading	カラーグレーディング
+	Color Key	カラーキー
+	Color Link	カラーリンク
+	Color Neutralizer	カラーニュートラライザー
+	Color Overlay	カラーオーバーレイ
+	Color Profile Converter	カラープロファイルコンバーター
+	Color Range	色域
+	Color Stabilizer	カラースタビライザー
+	Color engine	カラーエンジン
+	Colorama	カララマ
+	Colour map	カラーマップ
+	Comment of {}: {}	{} のコメント: {}
+	Comment:	コメント:
+	Compand	コンパンド
+	Composition	コンポジション
+	Composition - Retain Layer Sizes	コンポジション (レイヤーサイズを維持)
+	Composition Flowchart	コンポジションフローチャート
+	Composition Mini-Flowchart	コンポジションミニフローチャート
+	Composition Name:	コンポジション名:
+	Composition Settings	コンポジション設定
+	Composition Settings ▸ 3D Renderer	コンポジション設定 ▸ 3D レンダラー
+	Composition Settings...	コンポジション設定...
+	Composition Settings…	コンポジション設定…
+	Composition marker bin: drag a marker to the time ruler	コンポジションマーカー置き場: マーカーをタイムルーラーにドラッグ
+	Composition...	コンポジション...
+	Compositions that use this item	この項目を使用しているコンポジション
+	Compound Arithmetic	複合演算
+	Compound Blur	複合ぼかし
+	Compressor	コンプレッサー
+	Cone Angle	円錐角度
+	Cone Feather	円錐のぼかし
+	Conformed Audio Folder	コンフォーム済みオーディオフォルダー
+	Consolidate All Footage	すべてのフッテージを統合
+	Constrain Proportions	縦横比を維持
+	Content-Aware Fill	内容に応じた塗りつぶし
+	Content-Aware Fill Layer...	内容に応じた塗りつぶしレイヤー...
+	Contextual Alternates	文脈に依存する字形
+	Continue Tracking	トラッキングを続行
+	Continuous (Lock Outgoing to Incoming)	連続 (出側を入側に固定)
+	Continuous Bezier	連続ベジェ
+	Control Light with Camera	カメラでライトを制御
+	Convert Audio to Keyframes	オーディオをキーフレームに変換
+	Convert Expression to Keyframes	エクスプレッションをキーフレームに変換
+	Convert Guides to Percentage	ガイドをパーセンテージに変換
+	Convert Guides to Pixels	ガイドをピクセルに変換
+	Convert To Bezier Path	ベジェパスに変換
+	Convert Vertex Tool	頂点変換ツール
+	Convert selected keyframes to Auto Bezier	選択したキーフレームを自動ベジェに変換
+	Convert selected keyframes to Hold	選択したキーフレームをホールドに変換
+	Convert selected keyframes to Linear	選択したキーフレームをリニアに変換
+	Convert to Editable Styles	編集可能なスタイルに変換
+	Convert to Editable Text	編集可能なテキストに変換
+	Convolution Kernel	コンボリューションカーネル
+	Copy Expression Only	エクスプレッションのみコピー
+	Copy Frame to Clipboard	フレームをクリップボードにコピー
+	Copy Presets Folder Path	プリセットフォルダーのパスをコピー
+	Copy Source Path	ソースのパスをコピー
+	Copy with Property Links	プロパティリンク付きでコピー
+	Copy with Relative Property Links	相対プロパティリンク付きでコピー
+	Copying {}	{} をコピー中
+	Corner Pin	コーナーピン
+	Corner Roundness (%)	角の丸み (%)
+	Create 3D Layer Instance	3D レイヤーインスタンスを作成
+	Create Camera	カメラを作成
+	Create Camera from 3D View	3D ビューからカメラを作成
+	Create Cameras from 3D Model	3D モデルからカメラを作成
+	Create Environment Light Background Layer	環境光背景レイヤーを作成
+	Create Intro	イントロを作成
+	Create Keyframes from Data	データからキーフレームを作成
+	Create Layers at Composition Start Time	コンポジション開始時間にレイヤーを作成
+	Create Lights from 3D Model	3D モデルからライトを作成
+	Create Markers	マーカーを作成
+	Create Masks from Text	テキストからマスクを作成
+	Create Null and Camera	ヌルとカメラを作成
+	Create Nulls From Paths	パスからヌルを作成
+	Create Orbit Null	周回ヌルを作成
+	Create Outro	アウトロを作成
+	Create Protected Region from Work Area	ワークエリアから保護領域を作成
+	Create Proxy	プロキシを作成
+	Create Shadow Catcher, Camera and Light	シャドウキャッチャー、カメラ、ライトを作成
+	Create Shapes from Text	テキストからシェイプを作成
+	Create Shapes from Vector Layer	ベクターレイヤーからシェイプを作成
+	Create Solid and Camera	ソリッドとカメラを作成
+	Create Split Layers Above Original Layer	元のレイヤーの上に分割レイヤーを作成
+	Create Stereo 3D Rig	ステレオ 3D リグを作成
+	Create Text and Camera	テキストとカメラを作成
+	Create VR Environment...	VR 環境を作成...
+	Create a new Composition	新規コンポジションを作成
+	Create a new Folder	新規フォルダーを作成
+	Create a new project, or open the demo project to look around.	新規プロジェクトを作成するか、デモプロジェクトを開いて確認できます。
+	Crop Comp to Region of Interest	関心領域に合わせてコンポジションを切り抜き
+	Crop Comp to Selected Layer(s) Bounds	選択レイヤーの範囲に合わせてコンポジションを切り抜き
+	Cross Blur	クロスぼかし
+	Cross Dissolve Front and Back Layers	前面と背面のレイヤーをクロスディゾルブ
+	Cryptomatte	Cryptomatte
+	Cube	立方体
+	Cue Point	キューポイント
+	Curl Noise	カールノイズ
+	Current Frame	現在のフレーム
+	Current Render	現在のレンダリング
+	Current Settings	現在の設定
+	Current Track:	現在のトラック:
+	Current time	現在の時間
+	Custom Location	任意の場所
+	Custom Resolution	カスタム解像度
+	Custom View 1	カスタムビュー 1
+	Custom View 2	カスタムビュー 2
+	Custom View 3	カスタムビュー 3
+	Custom...	カスタム...
+	Cycle Mask Colors	マスクカラーを切り替え
+	Cylinder	円柱
+	Cylinder Wrap	円柱ラップ
+	Dancing Dissolve	ダンシングディゾルブ
+	Dark Green	ダークグリーン
+	Darker	比較 (暗)
+	Darker Color	カラー比較 (暗)
+	Dashed Lines	破線
+	Database and Cache Folder	データベースとキャッシュフォルダー
+	Default 3D Renderer	既定の 3D レンダラー
+	Default Drag Import As	ドラッグ読み込み時の既定形式
+	Default Figure Style	既定の数字スタイル
+	Default Output Folder	既定の出力フォルダー
+	Default Output:	既定の出力:
+	Default Spatial Interpolation to Linear	既定の空間補間をリニアにする
+	Default: {}	既定: {}
+	Defaults	既定値
+	Delay	遅延
+	Delay (s)	遅延 (s)
+	Delete All Markers	すべてのマーカーを削除
+	Delete Preset	プリセットを削除
+	Delete Selected Points	選択したポイントを削除
+	Delete Vertex Tool	頂点削除ツール
+	Delete selected project items	選択したプロジェクト項目を削除
+	Delete this template	このテンプレートを削除
+	Dependencies	依存関係
+	Depth Matte	深度マット
+	Depth of Field	被写界深度
+	Detail-preserving Upscale	ディテール保持拡大
+	Difference Matte	差分マット
+	Directional Blur	方向ぼかし
+	Directional Smear	方向スメア
+	Disable Expressions	エクスプレッションを無効化
+	Disable Per-character 3D	文字ごとの 3D を無効化
+	Disable Video Output When in Background	バックグラウンド時はビデオ出力を無効化
+	Disk	ディスク
+	Disk Cache	ディスクキャッシュ
+	Disk Cache Folder	ディスクキャッシュフォルダー
+	Disk...	ディスク...
+	Displacement Map	ディスプレイスメントマップ
+	Display Color Space	表示色空間
+	Display P3	Display P3
+	Dissolve	ディゾルブ
+	Dissolve Front Layer	前面レイヤーをディゾルブ
+	Distribute Layers:	レイヤーの分布:
+	Dolly Towards Cursor Tool	カーソル方向へドリーツール
+	Dolly to Camera POI Tool	カメラ注視点へドリーツール
+	Dolly to Cursor Tool	カーソルへドリーツール
+	Don't Recover	復元しない
+	Double-click a layer to open it in the Layer panel	レイヤーをダブルクリックしてレイヤーパネルで開く
+	Double-click footage in the Project panel to open it here	プロジェクトパネルのフッテージをダブルクリックしてここに開く
+	Double-click to edit the comment	ダブルクリックしてコメントを編集
+	Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	タイムラインからプロパティをここへドラッグするか、\n「アニメーション > エッセンシャルグラフィックスにプロパティを追加」を使用します。
+	Drag to change	ドラッグして変更
+	Drag to create a guide	ドラッグしてガイドを作成
+	Drag to slip the source	ドラッグしてソースをスリップ
+	Drop Frame	ドロップフレーム
+	Drop In Lines	行ごとにドロップイン
+	Drop file to import	ファイルをドロップして読み込み
+	Drop {} files to import	{} 個のファイルをドロップして読み込み
+	Dropdown Menu Control	ドロップダウンメニュー制御
+	Dual Lens Warp	デュアルレンズワープ
+	Dual Split Warp	デュアルスプリットワープ
+	Duplicate and Assign Material	複製してマテリアルを割り当て
+	Duration (Seconds)	デュレーション (秒)
+	Duration (s)	デュレーション (s)
+	Duration (seconds)	デュレーション (秒)
+	Duration:	デュレーション:
+	Dust & Scratches	ダストとスクラッチ
+	EXR Bit Depth: {}	EXR ビット深度: {}
+	EXR Compression: {}	EXR 圧縮: {}
+	EXR Compression: {} (lossy)	EXR 圧縮: {} (非可逆)
+	EXR Compression: {} (uncompressed at float)	EXR 圧縮: {} (浮動小数点では非圧縮)
+	EXtractoR	EXtractoR
+	Easy Ease	イージーイーズ
+	Easy Ease (F9)	イージーイーズ (F9)
+	Easy Ease In	イージーイーズイン
+	Easy Ease In (Shift+F9)	イージーイーズイン (Shift+F9)
+	Easy Ease Out	イージーイーズアウト
+	Easy Ease Out (Ctrl+Shift+F9)	イージーイーズアウト (Ctrl+Shift+F9)
+	Echo	エコー
+	Edge Blend	エッジブレンド
+	Edge Tile Repeat	エッジタイル繰り返し
+	Edit Gradient…	グラデーションを編集…
+	Edit Label Colors...	ラベルカラーを編集...
+	Edit Original...	オリジナルを編集...
+	Edit Speed Graph	速度グラフを編集
+	Edit Target: {}	編集ターゲット: {}
+	Edit Value Graph	値グラフを編集
+	Edit Value…	値を編集…
+	Edit Workspaces	ワークスペースを編集
+	Edit Workspaces...	ワークスペースを編集...
+	Effect Controls	エフェクトコントロール
+	Effect Reference...	エフェクトリファレンス...
+	EffectCraft	EffectCraft
+	EffectCraft Help...	EffectCraft ヘルプ...
+	EffectCraft Home Page	EffectCraft ホームページ
+	EffectCraft Project...	EffectCraft プロジェクト...
+	EffectCraft always uses its own colour picker (the same on every platform and the web).	EffectCraft は常に独自のカラーピッカーを使用します (すべてのプラットフォームおよび Web で共通)。
+	EffectCraft didn't quit normally last time.	前回、EffectCraft は正常に終了しませんでした。
+	EffectCraft home page	EffectCraft ホームページ
+	EffectCraft may use: {} (installed RAM unknown)	EffectCraft の使用可能容量: {} (搭載 RAM 不明)
+	EffectCraft may use: {} of {}	EffectCraft の使用可能容量: {} / {}
+	EffectCraft on GitHub	GitHub の EffectCraft
+	EffectCraft on getartcraft.com	getartcraft.com の EffectCraft
+	EffectCraft project	EffectCraft プロジェクト
+	Effects & Presets	エフェクトとプリセット
+	Effects & Presets options	エフェクトとプリセットのオプション
+	Effects: {}	エフェクト: {}
+	Embed footage files	フッテージファイルを埋め込む
+	Embed up to (MB)	埋め込み上限 (MB)
+	Embedded / sRGB	埋め込み / sRGB
+	Empty Disk Cache	ディスクキャッシュを空にする
+	Empty folder	空のフォルダー
+	Enable Depth of Field	被写界深度を有効にする
+	Enable Disk Cache	ディスクキャッシュを有効にする
+	Enable Expression	エクスプレッションを有効にする
+	Enable Expressions	エクスプレッションを有効にする
+	Enable JavaScript Debugger	JavaScript デバッガーを有効にする
+	Enable Logging	ログ記録を有効にする
+	Enable Per-character 3D	文字ごとの 3D を有効にする
+	Enable Time Remapping	タイムリマップを有効にする
+	Enable Video Preview Output	ビデオプレビュー出力を有効にする
+	Enhance	補正
+	Enter Full Screen	フルスクリーンにする
+	Entire Duration	デュレーション全体
+	Environment Layer	環境レイヤー
+	Environment Map	環境マップ
+	Equalize	イコライズ
+	Essential Graphics	エッセンシャルグラフィックス
+	Essential Graphics Template...	エッセンシャルグラフィックステンプレート...
+	Essential Properties — {}	エッセンシャルプロパティ — {}
+	Event	イベント
+	Every-line Composer	全行コンポーザー
+	Exponential Scale	指数スケール
+	Export Adobe Premiere Pro Project	Adobe Premiere Pro プロジェクトを書き出し
+	Export Guides...	ガイドを書き出し...
+	Export Scene to Blender...	シーンを Blender に書き出し...
+	Export Template…	テンプレートを書き出し…
+	Export...	書き出し...
+	Expression Controls	エクスプレッションコントロール
+	Expression Language Menu	エクスプレッション言語メニュー
+	Expression Pick Whip Writes Compact English	エクスプレッションのピックウィップで簡潔な英語を記述
+	Expression Reference...	エクスプレッションリファレンス...
+	Expression pick whip: drag onto a property	エクスプレッションのピックウィップ: プロパティへドラッグ
+	Expression:	エクスプレッション:
+	Expressions Editor	エクスプレッションエディター
+	Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	エクスプレッションには JavaScript エンジンを使用します。スクリプトエラーはファイルと行番号をスクリプトコンソールに表示します。ステップデバッガーはありません。
+	Extended Viewer	拡張ビューアー
+	Extract Cubemap...	キューブマップを抽出...
+	Extract Work Area	ワークエリアを抽出
+	Extrapolate Motion	モーションを外挿
+	Eyedropper Fill	スポイト塗り
+	Eyedropper: click, then click in the Composition panel	スポイト: クリック後、コンポジションパネル内をクリック
+	Face Measurements	顔の計測値
+	Face Model	顔モデル
+	Face Track Points	顔トラックポイント
+	Face Tracking	顔トラッキング
+	Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	トラッカーパネルの顔トラッキング (輪郭のみ、および詳細な特徴点) ではここで選んだモデルを使用します。モデルはオープンソースで、必要なときにのみダウンロードされ、公開 SHA-256 で検証されます。
+	Fade Up Characters	文字をフェードアップ
+	Falloff	減衰
+	Falloff Distance	減衰距離
+	Fast Box Blur	高速ボックスぼかし
+	Fast Draft	高速ドラフト
+	Fast Previews	高速プレビュー
+	Fast Previews (Draft 3D, Faster Effects)	高速プレビュー (ドラフト 3D、高速エフェクト)
+	Fast Radial Blur	高速放射状ぼかし
+	Faster	高速
+	Feather Falloff	境界ぼかしの減衰
+	Feet + Frames (16mm)	フィート + フレーム (16mm)
+	Feet + Frames (35mm)	フィート + フレーム (35mm)
+	Field Render: {}	フィールドレンダリング: {}
+	Figures	数字
+	File Path	ファイルパス
+	File...	ファイル...
+	Files per Segment	セグメントごとのファイル数
+	Fill Color	塗りのカラー
+	Fill Color: Brightness	塗りのカラー: 明度
+	Fill Color: Hue	塗りのカラー: 色相
+	Fill Color: Opacity	塗りのカラー: 不透明度
+	Fill Color: RGB	塗りのカラー: RGB
+	Fill Color: Saturation	塗りのカラー: 彩度
+	Fill Method:	塗りつぶし方式:
+	Fill Over Stroke	塗りを線の上に描画
+	Fill Target	ターゲットを塗りつぶし
+	Film Burn	フィルムバーン
+	Filter recent files	最近のファイルを絞り込み
+	Find Edges	輪郭検出
+	Find Missing Effects	リンク切れエフェクトを検索
+	Find Missing Fonts	欠落フォントを検索
+	Find Missing Footage	リンク切れフッテージを検索
+	Finished	完了
+	First Frame	最初のフレーム
+	First sample at (comp seconds)	最初のサンプル位置 (コンポジション秒)
+	Fit all graphs to view	すべてのグラフを表示範囲に合わせる
+	Fit selection to view	選択範囲を表示範囲に合わせる
+	Fit to Comp	コンポジションに合わせる
+	Fit to Comp Height	コンポジションの高さに合わせる
+	Fit to Comp Width	コンポジションの幅に合わせる
+	Fit up to 100%	100% まで合わせる
+	Flange & Chorus	フランジャーとコーラス
+	Flexible Bend	フレキシブルベンド
+	Floating Window	フローティングウィンドウ
+	Flowchart	フローチャート
+	Flowchart: {}	フローチャート: {}
+	Foam	泡
+	Focus Distance	フォーカス距離
+	Fog 3D	フォグ 3D
+	Folders or drives, separated by ;	フォルダーまたはドライブ (; 区切り)
+	Follow Feature Rotation and Scale	特徴点の回転とスケールに追従
+	Footage	フッテージ
+	Footage: {}	フッテージ: {}
+	Force alphabetical order	アルファベット順を強制
+	Format: {}	形式: {}
+	Fractal	フラクタル
+	Fractal Noise	フラクタルノイズ
+	Frame Aspect Ratio: {}	フレームアスペクト比: {}
+	Frame Blending	フレームブレンド
+	Frame Blending: {}	フレームブレンド: {}
+	Frame Mix	フレームミックス
+	Frame Rate	フレームレート
+	Frame Rate presets	フレームレートプリセット
+	Frame Rate:	フレームレート:
+	Frame Render Time  {}ms	フレームレンダリング時間 {}ms
+	Frame Target:	フレームターゲット:
+	Frame rate	フレームレート
+	Frame rate (fps)	フレームレート (fps)
+	Frames	フレーム
+	Frames between key frames (0 = every 2 s)	キーフレーム間隔のフレーム数 (0 = 2 秒ごと)
+	Frames per second	1 秒あたりのフレーム数
+	Free Transform Points	ポイントを自由変形
+	Freeze	フリーズ
+	Freeze Frame	フリーズフレーム
+	Freeze On Last Frame	最終フレームでフリーズ
+	Front	前面
+	Front: Color	前面: カラー
+	Fuchsia	フクシア
+	GPU Acceleration (no GPU: software)	GPU アクセラレーション (GPU なし: ソフトウェア)
+	GPU Acceleration ({})	GPU アクセラレーション ({})
+	GPU Information...	GPU 情報...
+	Gamma/Pedestal/Gain	ガンマ / ペデスタル / ゲイン
+	Gate	ゲート
+	Gaussian Blur (Legacy)	ガウスぼかし (レガシー)
+	General...	一般...
+	Generate Fill Layer	塗りレイヤーを生成
+	Glass Relief	ガラスレリーフ
+	Glass Wipe	ガラスワイプ
+	Go to Time	時間へ移動
+	Go to Time...	時間へ移動...
+	Grab bag	詰め合わせ
+	Gradient Editor	グラデーションエディター
+	Gradient Overlay	グラデーションオーバーレイ
+	Gradient Ramp	グラデーションランプ
+	Gradient Wipe	グラデーションワイプ
+	Grid Wipe	グリッドワイプ
+	Gridline Every	グリッド間隔
+	Grids & Guides	グリッドとガイド
+	Grids & Guides...	グリッドとガイド...
+	Group Shapes	シェイプをグループ化
+	Grow Bounds	境界を拡張
+	Guess	推測
+	Guide Layer	ガイドレイヤー
+	Guide Layers: {}	ガイドレイヤー: {}
+	HDR Compander	HDR コンパンダー
+	HDR Highlight Compression	HDR ハイライト圧縮
+	HDR on SDR displays and outputs	SDR ディスプレイおよび出力での HDR
+	HDTV (Rec. 709)	HDTV (Rec. 709)
+	Half	1/2
+	Hands-on tutorials that run inside EffectCraft. Do each step yourself, or press Show me.	EffectCraft 内で実行できるハンズオンチュートリアルです。各手順を自分で操作するか、「手順を表示」を押してください。
+	Hardware Accelerate Composition, Layer and Footage Panels	コンポジション、レイヤー、フッテージパネルをハードウェアアクセラレーション
+	Hexagonal Tiles	六角形タイル
+	Hide EffectCraft	EffectCraft を非表示
+	Hide Locked Masks	ロックされたマスクを非表示
+	Hide Other Video	他のビデオを非表示
+	Hide This	これを非表示
+	High-Low Pass	ハイ・ローパス
+	Hold In Place	その場で保持
+	Horizontal Type Tool	横書き文字ツール
+	Horizontal ruler	水平ルーラー
+	Hue/Saturation	色相 / 彩度
+	ICC profile (replaces the numbers)	ICC プロファイル (数値を置き換え)
+	ID Matte	ID マット
+	IDentifier	IDentifier
+	If Confidence is Below	信頼度が次の値未満の場合
+	If caching, play cached frames	キャッシュ中はキャッシュ済みフレームを再生
+	Image Cache Memory	画像キャッシュメモリ
+	Immersive Video	イマーシブビデオ
+	Import Adobe After Effects Project	Adobe After Effects プロジェクトを読み込み
+	Import Anyway	このまま読み込み
+	Import Footage…	フッテージを読み込み…
+	Import Guides...	ガイドを読み込み...
+	Import Image Sequence	画像シーケンスを読み込み
+	Import Kind	読み込みの種類
+	Import PDF / Illustrator File	PDF / Illustrator ファイルを読み込み
+	Import Photoshop File	Photoshop ファイルを読み込み
+	Import Recent Footage	最近のフッテージを読み込み
+	Import and Add to Composition	読み込んでコンポジションに追加
+	Import...	読み込み...
+	Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	読み込んだフッテージにラベルなしのアルファチャンネルがあります。解釈方法を選択するには: ファイル ▸ フッテージを解釈 ▸ メイン…
+	Imported media	読み込んだメディア
+	In	イン
+	In-App Tutorials...	アプリ内チュートリアル...
+	Increment and Save	インクリメントして保存
+	Influence:	影響:
+	Inner Glow	光彩 (内側)
+	Inner Shadow	シャドウ (内側)
+	Inner/Outer Key	インナー / アウターキー
+	Install Script File...	スクリプトファイルをインストール...
+	Install ScriptUI Panel...	ScriptUI パネルをインストール...
+	Install from File…	ファイルからインストール…
+	Internet Standard RGB (sRGB)	インターネット標準 RGB (sRGB)
+	Interpret As Linear Light	リニアライトとして解釈
+	Interpret Footage	フッテージを解釈
+	Interpret Premultiplied - Matted With Color	プリマルチプライ - カラーでマット処理
+	Interpret Straight - Unmatted	ストレート - マットなし
+	Interpret Unlabeled Alpha As	ラベルなしアルファの解釈
+	Invert Alpha	アルファを反転
+	Inverted	反転
+	Iris Wipe	アイリスワイプ
+	JavaScript with the After Effects scripting object model — try app.project.numItems	After Effects スクリプトオブジェクトモデル準拠の JavaScript — app.project.numItems を試してください
+	Jitter	ジッター
+	Join the ArtCraft Discord...	ArtCraft Discord に参加...
+	Join the ArtCraft community on Discord	Discord の ArtCraft コミュニティに参加
+	Just now	たった今
+	KIND	種類
+	Kaleidoscope	万華鏡
+	Key Cleaner	キークリーナー
+	Key: {}	キー: {}
+	Keyboard Shortcuts...	キーボードショートカット...
+	Keyframe Assistant	キーフレームアシスタント
+	Keyframe Interpolation...	キーフレーム補間...
+	Keyframe Rate:	キーフレームレート:
+	Keyframe Velocity...	キーフレーム速度...
+	Keyframes	キーフレーム
+	Keying	キーイング
+	Keys	キー
+	LEARN	学習
+	Label Colors and Names:	ラベルカラーと名前:
+	Label of {}: {}	{} のラベル: {}
+	Label {} color	ラベル {} のカラー
+	Label {} name	ラベル {} の名前
+	Label:	ラベル:
+	Labels and Colors	ラベルとカラー
+	Labels...	ラベル...
+	Last Effect	直前のエフェクト
+	Last Frame	最後のフレーム
+	Latest auto-save: {}	最新の自動保存: {}
+	Latin	ラテン文字
+	Lavender	ラベンダー
+	Layer Control	レイヤー制御
+	Layer Controls	レイヤーコントロール
+	Layer Name	レイヤー名
+	Layer Settings...	レイヤー設定...
+	Layer Settings…	レイヤー設定…
+	Layer Style Options...	レイヤースタイルオプション...
+	Layer Styles	レイヤースタイル
+	Layer Transform	レイヤー変形
+	Layer controls	レイヤーコントロール
+	Layer:	レイヤー:
+	Layer: {}	レイヤー: {}
+	Layers Premiere can't show (text, shapes, effects…)	Premiere で表示できないレイヤー (テキスト、シェイプ、エフェクト…)
+	Learn	学習
+	Leave Color	カラーを残す
+	Leave all attributes in "{}"	すべての属性を "{}" に残す
+	Legacy Macintosh RGB (Gamma 1.8)	旧 Macintosh RGB (ガンマ 1.8)
+	Length of Composition	コンポジションの長さ
+	Lens Distortion	レンズ歪み
+	Levels (Individual Controls)	レベル (個別コントロール)
+	Levels of Undo	取り消し回数
+	Licence: {}	ライセンス: {}
+	Lift Work Area	ワークエリアをリフト
+	Ligatures	合字
+	Light Rays	ライトレイ
+	Light Sweep	ライトスイープ
+	Light Wipe	ライトワイプ
+	Light...	ライト...
+	Lighter	明るく
+	Lighting Correction:	照明補正:
+	Lightning	稲妻
+	Light…	ライト…
+	Limited by free disk space	空きディスク容量による制限
+	Line Anchor	行アンカー
+	Line Numbers	行番号
+	Line Removal	ライン除去
+	Line Spacing	行間
+	Line Sweep	ラインスイープ
+	Linear (1.0 Gamma)	リニア (ガンマ 1.0)
+	Linear Color Key	リニアカラーキー
+	Linear Dodge	覆い焼き (リニア)
+	Linear Wipe	リニアワイプ
+	Linearize working space	作業スペースをリニア化
+	Link Focus Distance to Layer	フォーカス距離をレイヤーにリンク
+	Link Focus Distance to Point of Interest	フォーカス距離を目標点にリンク
+	Link Selected Property	選択したプロパティをリンク
+	Liquid Particles	リキッドパーティクル
+	Liquify	ゆがみ
+	Load Effect Plug-in...	エフェクトプラグインを読み込み...
+	Load Plug-ins Through Helper...	ヘルパー経由でプラグインを読み込み...
+	Local Copies Folder	ローカルコピーフォルダー
+	Local copies: {} files, {} of {} GB; {} queued, {} skipped	ローカルコピー: {} ファイル、{} / {} GB、待機 {}、スキップ {}
+	Localize Network Footage	ネットワークフッテージをローカル化
+	Lock Aspect Ratio	縦横比をロック
+	Lock Aspect Ratio to {}	縦横比を {} にロック
+	Lock Markers	マーカーをロック
+	Lock Other Masks	他のマスクをロック
+	Lock To Time	時間にロック
+	Lock to Zoom	ズームにロック
+	Locked: {} — {}	ロック中: {} — {}
+	Log:	ログ:
+	Look at All Layers	すべてのレイヤーを見る
+	Look at Selected Layers	選択したレイヤーを見る
+	Loop	ループ
+	Loop (Trace Path)	ループ (パスをトレース)
+	Loop (times)	ループ (回数)
+	Lottie JSON...	Lottie JSON...
+	Lottie animation	Lottie アニメーション
+	Lottie...	Lottie...
+	Lower Field First	下位フィールド優先
+	Luma Inverted Matte	ルマ反転マット
+	Luma Key	ルマキー
+	Luma Matte	ルママット
+	Luminance Image Wipe	輝度画像ワイプ
+	Luminescent Premul	発光プリマルチプライ
+	MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT または Apache-2.0 • フォント: Inter, JetBrains Mono (OFL)
+	Magnification ratio popup	拡大率ポップアップ
+	Magnify	虫眼鏡
+	Main...	メイン...
+	Make Comp Size	コンポジションサイズにする
+	Manage Effects...	エフェクトを管理...
+	Markers	マーカー
+	Mask Expansion...	マスクの拡張...
+	Mask Feather Tool	マスク境界ぼかしツール
+	Mask Feather...	マスク境界ぼかし...
+	Mask Interpolation	マスク補間
+	Mask Opacity...	マスクの不透明度...
+	Mask Shape	マスクシェイプ
+	Mask Shape...	マスクシェイプ...
+	Mask and Shape Path	マスクとシェイプパス
+	Match Grain	グレインを一致
+	Match System	システムに合わせる
+	Material	マテリアル
+	Matte Choker	マットチョーカー
+	Matte color (premultiplied)	マットカラー (プリマルチプライ)
+	Matte with Layer Above	上のレイヤーでマット
+	Matte with Layer Below	下のレイヤーでマット
+	Maximize Panel	パネルを最大化
+	Maximum Disk Cache Size	ディスクキャッシュの最大サイズ
+	Maximum Local Copies Size	ローカルコピーの最大サイズ
+	Maximum Project Versions	プロジェクトの最大バージョン数
+	Media Browser	メディアブラウザー
+	Media Cache	メディアキャッシュ
+	Media Duration	メディアのデュレーション
+	Media Replacement	メディアの置き換え
+	Median (Legacy)	メディアン (レガシー)
+	Medium Gray (Default)	ミディアムグレー (既定)
+	Memory & CPU	メモリと CPU
+	Memory & CPU...	メモリと CPU...
+	Menu Bar	メニューバー
+	Mesh Warp	メッシュワープ
+	Mesh:	メッシュ:
+	Method Used: {}    Average Error: {} pixels	使用手法: {}    平均誤差: {} ピクセル
+	Minimal	最小
+	Minimax	ミニマックス
+	Minimum Area (pixels)	最小領域 (ピクセル)
+	Minutes	分
+	Mirror on Computer Monitor	コンピューターモニターにミラー表示
+	Models folder: {}	モデルフォルダー: {}
+	Modes	モード
+	Modifiers:	修飾キー:
+	Modulator	モジュレーター
+	More Accurate	高精度
+	More ArtCraft apps	その他の ArtCraft アプリ
+	More tutorials	その他のチュートリアル
+	Motion Blur	モーションブラー
+	Motion Blur: {}	モーションブラー: {}
+	Motion Path	モーションパス
+	Motion Sketch	モーションスケッチ
+	Motion Sketch: drag to record	モーションスケッチ: ドラッグして記録
+	Motion Source:	モーションソース:
+	Motion Target:	モーションターゲット:
+	Motion Tile	モーションタイル
+	Motion Tracker Apply Options	モーショントラッカー適用オプション
+	Motion Tracker Options	モーショントラッカーオプション
+	Motion Tracking	モーショントラッキング
+	Motion graphics and visual effects · version {}	モーショングラフィックス・VFX · バージョン {}
+	Move Panel to Main Window	パネルをメインウィンドウに移動
+	Move Panel to New Window	パネルを新しいウィンドウに移動
+	Move X	X 移動
+	Move Y	Y 移動
+	Move to Project Root	プロジェクトルートに移動
+	Movie...	ムービー...
+	Multi-Tone Tint	マルチトーン着色
+	Multiple Compositions	複数のコンポジション
+	Multiple Files...	複数ファイル...
+	Mute Keyframes	キーフレームをミュート
+	My Custom RGB	カスタム RGB
+	My Custom RGB...	カスタム RGB...
+	NAME	名前
+	Nested sequences	ネストされたシーケンス
+	Network Footage	ネットワークフッテージ
+	Network Footage Locations	ネットワークフッテージの場所
+	Network footage: {}	ネットワークフッテージ: {}
+	New Comp from Selection	選択範囲から新規コンポジション
+	New Comp from Selection...	選択範囲から新規コンポジション...
+	New Composition	新規コンポジション
+	New Composition From Footage	フッテージから新規コンポジション
+	New Composition from Selection	選択範囲から新規コンポジション
+	New Composition...	新規コンポジション...
+	New Duration:	新しいデュレーション:
+	New Folder	新規フォルダー
+	New Mask	新規マスク
+	New Placeholder	新規プレースホルダー
+	New Project	新規プロジェクト
+	New Project Loads Template	新規プロジェクトでテンプレートを読み込む
+	New Project from Template...	テンプレートから新規プロジェクト...
+	New Viewer	新規ビューアー
+	New composition name:	新しいコンポジション名:
+	New from Render Queue item:	レンダーキュー項目から新規作成:
+	Next Blending Mode	次の描画モード
+	Next Frame	次のフレーム
+	Next to Project	プロジェクトの隣
+	Nice work. Pick another tutorial on the Home screen's Learn tab.	完了です。ホーム画面の「学ぶ」タブから別のチュートリアルを選んでください。
+	No More Than (Keyframes)	最大数 (キーフレーム)
+	No More Than (Seconds)	最大時間 (秒)
+	No Motion Path	モーションパスなし
+	No Output Simulation	出力シミュレーションなし
+	No Track Matte	トラックマットなし
+	No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	VR 環境がまだありません。次のメニューから作成できます: コンポジション ▸ VR ▸ VR 環境を作成…
+	No audio layer selected	オーディオレイヤーが選択されていません
+	No background jobs running	実行中のバックグラウンドジョブはありません
+	No composition markers	コンポジションマーカーがありません
+	No contributor data was built into this copy.	このビルドにはコントリビューターデータが含まれていません。
+	No device list from this host; the system default output is used.	このホストからデバイス一覧を取得できないため、システム既定の出力を使用します。
+	No effects. Drag one from Effects & Presets.	エフェクトがありません。「エフェクトとプリセット」からドラッグしてください。
+	No layer selected	レイヤーが選択されていません
+	No matching effects or presets	一致するエフェクトやプリセットがありません
+	No matching fonts	一致するフォントがありません
+	No model credits were built into this copy.	このビルドにはモデルクレジットが含まれていません。
+	No nested compositions	ネストされたコンポジションがありません
+	No recent files match the filter	フィルターに一致する最近のファイルがありません
+	No shortcut	ショートカットなし
+	No unlocked layer selected	ロック解除されたレイヤーが選択されていません
+	No video	ビデオなし
+	Noise & Grain	ノイズとグレイン
+	Noise Alpha	ノイズアルファ
+	Noise HLS	ノイズ HLS
+	Noise HLS Auto	ノイズ HLS オート
+	Noise Type:	ノイズの種類:
+	Non-Sequence Footage	非連番フッテージ
+	None (leave them out)	なし (除外)
+	Not applied: tick it in the list to add it.	未適用: 追加するには一覧でチェックを入れてください。
+	Not assigned	未割り当て
+	Note: Shadows are only cast from layers with Cast Shadows enabled.	注: シャドウは「シャドウを落とす」を有効にしたレイヤーからのみ落ちます。
+	Notify	通知
+	Null Controllers for Path Points	パスポイント用ヌルコントローラー
+	Null Controllers for Positional Points	位置ポイント用ヌルコントローラー
+	Null Object	ヌルオブジェクト
+	Null Settings	ヌル設定
+	Null Tracing Along Path	パスに沿って移動するヌル
+	Nulls Following Path Points	パスポイントに追従するヌル
+	Number of Recent Fonts to Display	表示する最近使用したフォントの数
+	Numbers	数値
+	OCIO (built-in ACES config)	OCIO (組み込み ACES 設定)
+	OCIO CDL Transform	OCIO CDL 変換
+	OCIO Color Space Transform	OCIO カラースペース変換
+	OCIO Display Transform	OCIO ディスプレイ変換
+	OCIO File Transform	OCIO ファイル変換
+	OCIO Look Transform	OCIO ルック変換
+	OMF (.omf, audio)	OMF (.omf、オーディオ)
+	OPENED	オープン済み
+	Object Matte	オブジェクトマット
+	Object Matte Tool	オブジェクトマットツール
+	Object {}	オブジェクト {}
+	Object {} ({})	オブジェクト {} ({})
+	Obsolete	旧バージョン
+	Off (Final Quality)	オフ (最終画質)
+	Offer to Open the Latest Auto-Save After a Crash	クラッシュ後に最新の自動保存を開くよう確認
+	On ({}) stop:	({}) 停止時:
+	On All Layers	すべてのレイヤー
+	On Selected Layers	選択したレイヤー
+	One-Node Camera	1 ノードカメラ
+	Online Tutorials...	オンラインチュートリアル...
+	Only one project can be opened per drop; skipped {} more	1 回のドロップで開けるプロジェクトは 1 つだけです。残りの {} 件をスキップしました
+	Only this layer uses this solid.	このソリッドを使用しているのはこのレイヤーのみです。
+	Opacity...	不透明度...
+	Open Auto-Save	自動保存を開く
+	Open Composition	コンポジションを開く
+	Open Demo Project	デモプロジェクトを開く
+	Open Last Saved Project	最後に保存したプロジェクトを開く
+	Open Layer	レイヤーを開く
+	Open Layer Source	レイヤーソースを開く
+	Open New Composition	新しいコンポジションを開く
+	Open Output	出力を開く
+	Open Project...	プロジェクトを開く...
+	Open Project…	プロジェクトを開く…
+	Open a composition to build Essential Graphics	コンポジションを開いてエッセンシャルグラフィックスを作成します
+	Open a composition to see its scopes	コンポジションを開いてスコープを表示します
+	Open a composition to track motion.	コンポジションを開いてモーショントラッキングを行います。
+	Open in Essential Graphics	エッセンシャルグラフィックスで開く
+	OpenGL (compatibility)	OpenGL (互換)
+	Optics Compensation	レンズ補正
+	Opus Bitrate: {} kbps	Opus ビットレート: {} kbps
+	Opus Tuning: {}	Opus チューニング: {}
+	Orbit Around Camera POI Tool	カメラ目標点を中心にオービットツール
+	Orbit Around Cursor Tool	カーソルを中心にオービットツール
+	Orbit Around Scene Tool	シーンを中心にオービットツール
+	Organic Displacement	有機的ディスプレイスメント
+	Orient Along Path	パスに沿って方向を設定
+	Orient Towards Camera	カメラの方向へ自動回転
+	Orient Towards Point of Interest	目標点の方向へ自動回転
+	Orientation...	方向...
+	Original Duration:	元のデュレーション:
+	Original color: click to go back to it	元の色: クリックして戻す
+	Out	アウト
+	Out-of-Range Display	範囲外表示
+	Outer Glow	光彩 (外側)
+	Output Cycle: {}	出力サイクル: {}
+	Output Module...	出力モジュール...
+	Output To:	出力先:
+	Output color space	出力カラースペース
+	Output file name template	出力ファイル名テンプレート
+	Output file: {}	出力ファイル: {}
+	Overlap	重なり
+	Overlays	オーバーレイ
+	Override Start	開始を上書き
+	PS Arbitrary Map	PS アービトラリマップ
+	Page Curl	ページカール
+	Paint	ペイント
+	Paint Beads	ペイントビーズ
+	Paint Bucket	塗りつぶしツール
+	Palette Map	パレットマップ
+	Pan Behind (Anchor Point) Tool	アンカーポイントツール
+	Pan Camera POI Tool	カメラ目標点の移動ツール
+	Pan Under Cursor Tool	カーソル下をパンツール
+	Panel Background Color	パネルの背景色
+	Panels are always drawn by the GPU (wgpu).	パネルは常に GPU (wgpu) で描画されます。
+	Parameter Name:	パラメーター名:
+	Parametric EQ	パラメトリック EQ
+	Parent & Link	親とリンク
+	Parent pick whip: drag onto a layer	親ピックウィップ: レイヤーへドラッグ
+	Particle Emitter 2D	パーティクルエミッター 2D
+	Particle Emitter 3D	パーティクルエミッター 3D
+	Particle Playground	パーティクルプレイグラウンド
+	Paste Reversed Keyframes	キーフレームを反転して貼り付け
+	Paste Text Formatting Only	テキスト書式のみ貼り付け
+	Paste Text and Match Formatting	書式を合わせてテキストを貼り付け
+	Path Point and Handle Size	パスポイントとハンドルのサイズ
+	Path Text	パステキスト
+	Peach	ピーチ
+	Per Layer	レイヤーごと
+	Perspective Pin	パースペクティブピン
+	Photo Filter	レンズフィルター
+	Photoshop Layers...	Photoshop レイヤー...
+	Pixel Aspect Ratio	ピクセル縦横比
+	Pixel Aspect Ratio:	ピクセル縦横比:
+	Pixel Motion	ピクセルモーション
+	Pixel Motion Blur	ピクセルモーションブラー
+	Pixel Scatter	ピクセル散布
+	Pixel Shatter	ピクセル粉砕
+	Placeholder...	プレースホルダー...
+	Plane	プレーン
+	Plastic Shading	プラスチックシェーディング
+	Play Current Preview	現在のプレビューを再生
+	Play From	再生開始位置
+	Play/Stop	再生/停止
+	Playing on Video Preview	ビデオプレビューで再生中
+	Point Control	ポイント制御
+	Polar Coordinates	極座標
+	Position (percent of the composition)	位置 (コンポジションに対する割合)
+	Position (pixels)	位置 (ピクセル)
+	Position...	位置...
+	Post-Render Action: {}	レンダリング後アクション: {}
+	Post-roll	ポストロール
+	Posterize Time	ポスタライズ時間
+	Pre-compose...	プリコンポーズ...
+	Pre-compose…	プリコンポーズ…
+	Pre-render	プリレンダリング
+	Pre-render (ProRes 4444)	プリレンダリング (ProRes 4444)
+	Pre-render...	プリレンダリング...
+	Pre-roll	プリロール
+	Precomps	プリコンプ
+	Premultiplied	プリマルチプライ
+	Preserve Constant Vertex and Feather Point Count when Editing Masks	マスク編集時に頂点数とぼかしポイント数を一定に保つ
+	Preserve RGB	RGB を保持
+	Preserve Transparency	透明度を保持
+	Preserve frame rate when nested or in render queue	ネスト時またはレンダーキュー内でフレームレートを保持
+	Preserve resolution when nested	ネスト時に解像度を保持
+	Preset Name	プリセット名
+	Preview Sample Rate	プレビューのサンプルレート
+	Previews	プレビュー
+	Previews...	プレビュー...
+	Previous Blending Mode	前の描画モード
+	Previous Frame	前のフレーム
+	Primary:	プライマリ:
+	ProEXR...	ProEXR...
+	Process Before Match	一致前に処理
+	Profile: {}	プロファイル: {}
+	Progress	進行状況
+	Project	プロジェクト
+	Project Settings	プロジェクト設定
+	Project Settings...	プロジェクト設定...
+	Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	プロジェクトの色深度: クリックで 8/16/32 bpc を切り替え、Alt クリックでプロジェクト設定を開く
+	Project color depth: {}	プロジェクトの色深度: {}
+	Project...	プロジェクト...
+	Project: {}	プロジェクト: {}
+	Projects	プロジェクト
+	Property pick whip: drag onto a property	プロパティピックウィップ: プロパティへドラッグ
+	Proportional Grid	プロポーショナルグリッド
+	Proportional Lining	プロポーショナルライニング
+	Proportional Oldstyle	プロポーショナルオールドスタイル
+	Protected Region	保護領域
+	Provide Feedback...	フィードバックを送信...
+	Proxy Use: {}	プロキシ使用: {}
+	Proxy...	プロキシ...
+	Pulsed Ripple	パルス波紋
+	Puppet	パペット
+	Puppet Advanced Pin Tool	パペット高度ピンツール
+	Puppet Bend Pin Tool	パペットベンドピンツール
+	Puppet Follow-Through	パペット追従揺れ
+	Puppet Overlap Pin Tool	パペットオーバーラップピンツール
+	Puppet Position Pin Tool	パペット位置ピンツール
+	Puppet Record Options	パペット記録オプション
+	Puppet Starch Pin Tool	パペットスターチピンツール
+	Purge	パージ
+	Push All to Comp	すべてコンポジションへプッシュ
+	Quarter	1/4
+	Quick Apply...	クイック適用...
+	Quit EffectCraft	EffectCraft を終了
+	RAM Reserved for Other Applications	他のアプリケーション用に確保する RAM
+	RGB Straight	RGB ストレート
+	RGB Threshold	RGB しきい値
+	RPF Camera Import	RPF カメラ読み込み
+	Radial Light Burst	放射状ライトバースト
+	Radial Scale Wipe	放射状スケールワイプ
+	Radial Shadow	放射状シャドウ
+	Radial Wipe	放射状ワイプ
+	Radio Waves	電波
+	Rainfall	雨
+	Rate Control: {}	レート制御: {}
+	Realtime Shadows in Draft	ドラフトでリアルタイムシャドウ
+	Rec. 2020	Rec. 2020
+	Recent Animation Presets	最近のアニメーションプリセット
+	Recent Projects Shown	表示する最近のプロジェクト数
+	Recent Script Files	最近のスクリプトファイル
+	Recently Used	最近使用した項目
+	Record Options...	記録オプション...
+	Recording	記録中
+	Reduce Cache Size When System Is Low on Memory	システムのメモリ不足時にキャッシュサイズを縮小
+	Reduce Interlace Flicker	インターレースフリッカー軽減
+	Reduce Project	プロジェクトの整理
+	Reference Frame:	参照フレーム:
+	Refine Edge Tool	エッジの調整ツール
+	Refine Hard Matte	ハードマットの調整
+	Refine Soft Matte	ソフトマットの調整
+	Refresh List	一覧を更新
+	Region of Interest	関心領域
+	Relink Missing Footage...	リンク切れフッテージを再リンク...
+	Reload Footage	フッテージを再読み込み
+	Remember Interpretation	解釈を記憶
+	Remove All	すべて削除
+	Remove All Masks	すべてのマスクを削除
+	Remove All Text Animators	すべてのテキストアニメーターを削除
+	Remove Color Matting	カラーマッティングを除去
+	Remove Expression	エクスプレッションを削除
+	Remove Grain	グレイン除去
+	Remove Mask	マスクを削除
+	Remove Point	ポイントを削除
+	Remove Unused Footage	未使用フッテージを削除
+	Remove from Favorites	お気に入りから削除
+	Remove this object's strokes	このオブジェクトのストロークを削除
+	Rename to	名前の変更先
+	Render	レンダリング
+	Render Queue	レンダーキュー
+	Render Settings...	レンダリング設定...
+	Render every n-th pixel	n ピクセルごとにレンダリング
+	Render: {} ms  •  UI {} fps{}	レンダリング: {} ms  •  UI {} fps{}
+	Renderer:	レンダラー:
+	Repair	修復
+	Replace Footage	フッテージを置き換え
+	Replace with Precomposition	プリコンポジションに置き換え
+	Replaces your preset with this name	この名前の既存プリセットを上書きします
+	Report Missing Frames	欠落フレームを報告
+	Request Persistent Storage	永続ストレージを要求
+	Rescan Fonts	フォントを再スキャン
+	Reset 3D View	3D ビューをリセット
+	Reset Exposure	露光量をリセット
+	Reset Keyboard Shortcuts	キーボードショートカットをリセット
+	Reset Labels	ラベルをリセット
+	Reset Mask	マスクをリセット
+	Reset Material	マテリアルをリセット
+	Reset Preset	プリセットをリセット
+	Reset Settings	設定をリセット
+	Reset Transform	変形をリセット
+	Reset to Default	既定値にリセット
+	Reset to Saved Layout	保存済みレイアウトにリセット
+	Reshape	リシェイプ
+	Resize floating panel	フローティングパネルのサイズを変更
+	Resolution/Down Sample Factor	解像度/ダウンサンプル係数
+	Resolution/Down Sample Factor Popup	解像度/ダウンサンプル係数ポップアップ
+	Responsive Design — Time	レスポンシブデザイン — 時間
+	Restore Panel Size	パネルサイズを元に戻す
+	Reveal	表示
+	Reveal All Modified Properties	変更されたすべてのプロパティを表示
+	Reveal Composition in Project	プロジェクトでコンポジションを表示
+	Reveal Expression Errors	エクスプレッションエラーを表示
+	Reveal Layer Source in Project	プロジェクトでレイヤーソースを表示
+	Reveal Layer in Project Flowchart	プロジェクトフローチャートでレイヤーを表示
+	Reveal Logging File	ログファイルを表示
+	Reveal Material Source in Project	プロジェクトでマテリアルソースを表示
+	Reveal Properties with Animation	アニメーションのあるプロパティを表示
+	Reveal Properties with Keyframes	キーフレームのあるプロパティを表示
+	Reverb	リバーブ
+	Revert All	すべて元に戻す
+	Ripple	波紋
+	Rolling Shutter Repair	ローリングシャッター修復
+	Roman Hanging Punctuation	欧文ぶら下げ組
+	Rotation (degrees)	回転 (度)
+	Rotation Tool	回転ツール
+	Rotation...	回転...
+	Roto Brush	ロトブラシ
+	Roto Brush & Refine Edge	ロトブラシとエッジの調整
+	Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	ロトブラシ 2.0 および 3.0 はここで選択したモデルを使用します (バージョン 1.0 は常にクラシックエンジンを使用します)。モデルはオープンソースで、要求されたときのみダウンロードされ、公開済みの SHA-256 と照合されます。
+	Roto Brush Tool	ロトブラシツール
+	RotoBezier	ロトベジェ
+	Roughen Edges	ラフエッジ
+	Rounded Rectangle Tool	角丸長方形ツール
+	Rove Across Time	時間に対してロービング
+	Roving:	ロービング:
+	Ruler zero point	定規の原点
+	Ruler zero point (drag to move, double-click to reset)	定規の原点 (ドラッグで移動、ダブルクリックでリセット)
+	Run	実行
+	Run Script File...	スクリプトファイルを実行...
+	SDTV NTSC	SDTV NTSC
+	SDTV PAL	SDTV PAL
+	SIZE	サイズ
+	Safe Margins	セーフマージン
+	Same As Layer	レイヤーと同じ
+	Sample Format: {}	サンプル形式: {}
+	Samples Per Frame	フレームごとのサンプル数
+	Samples Per Frame:	フレームごとのサンプル数:
+	Satin	サテン
+	Save Animation Preset...	アニメーションプリセットを保存...
+	Save As...	名前を付けて保存...
+	Save Changes to this Workspace	このワークスペースの変更を保存
+	Save Current Preview...	現在のプレビューを保存...
+	Save Current as Template…	現在の内容をテンプレートとして保存…
+	Save Every	保存間隔
+	Save Frame As	フレームを別名で保存
+	Save Now	今すぐ保存
+	Save When Starting Render Queue	レンダーキュー開始時に保存
+	Save a Copy As XML...	コピーを XML として保存...
+	Save a Copy...	コピーを保存...
+	Save as New Workspace...	新規ワークスペースとして保存...
+	Save as Template...	テンプレートとして保存...
+	Save from #{}	#{} から保存
+	Saved {}	{} を保存しました
+	Scale Wipe	スケールワイプ
+	Scale X (%)	スケール X (%)
+	Scale Y (%)	スケール Y (%)
+	Scale...	スケール...
+	Scaled Tiles	スケールタイル
+	Scan for Effect Helpers	エフェクトヘルパーをスキャン
+	Scatter	散布
+	Scene Edit Detection	シーン編集検出
+	Scene Edit Detection...	シーン編集検出...
+	Scramble	スクランブル
+	Screen Color Key	スクリーンカラーキー
+	Screen Key	スクリーンキー
+	Scribble	スクリブル
+	Script Console	スクリプトコンソール
+	ScriptUI Panel	ScriptUI パネル
+	Scripting & Expressions	スクリプティングとエクスプレッション
+	Scripting & Expressions...	スクリプティングとエクスプレッション...
+	Scripting Help...	スクリプティングヘルプ...
+	Script… (⌘/Ctrl+Enter runs)	スクリプト… (⌘/Ctrl+Enter で実行)
+	Sea Foam	シーフォーム
+	Search commands or shortcuts	コマンドまたはショートカットを検索
+	Search effects and presets	エフェクトとプリセットを検索
+	Search project	プロジェクトを検索
+	Seconds	秒
+	Segment Movie Files	ムービーファイルを分割
+	Segment Sequences	連番ファイルを分割
+	Segment Size	分割サイズ
+	Segmentation Model	セグメンテーションモデル
+	Select Custom Background Color...	カスタム背景色を選択...
+	Select Keyframe Label Group	キーフレームラベルグループを選択
+	Select Label Group	ラベルグループを選択
+	Select a command to change its shortcut.	ショートカットを変更するコマンドを選択してください。
+	Select a layer to apply to	適用先のレイヤーを選択してください
+	Select a layer to see its effects	エフェクトを表示するレイヤーを選択してください
+	Select a layer to see its properties	プロパティを表示するレイヤーを選択してください
+	Select a layer with a mask or shape path (or the path property), or Puppet pins.	マスクまたはシェイプパス (あるいはパスプロパティ)、またはパペットピンを持つレイヤーを選択してください。
+	Select a text layer	テキストレイヤーを選択してください
+	Select an item in the Project panel	プロジェクトパネルで項目を選択してください
+	Select an item to see its details	詳細を表示する項目を選択してください
+	Select animated properties to show them in the Graph Editor	グラフエディターに表示するアニメーションプロパティを選択してください
+	Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)	先頭のピンを選択してから、追従させたいピン (髪、布、尾など) を Shift クリックしてください
+	Selective Color	特定色域の選択
+	Send Layer Backward	レイヤーを背面へ送る
+	Send Layer to Back	レイヤーを最背面へ送る
+	Sensitivity threshold (0–1, lower finds more)	検出しきい値 (0–1、低いほど多く検出)
+	Separate Dimensions	次元を分割
+	Separate Dimensions (Position)	次元を分割 (位置)
+	Separate Fields	フィールドを分離
+	Sequence Footage	連番フッテージ
+	Sequence Layers	シーケンスレイヤー
+	Sequence Layers...	シーケンスレイヤー...
+	Serrated Wipe	鋸歯ワイプ
+	Set Channels	チャンネル設定
+	Set First Vertex	最初の頂点を設定
+	Set Focus Distance to Layer	レイヤーにフォーカス距離を設定
+	Set Ground Plane and Origin	基準面と原点を設定
+	Set Matte	マット設定
+	Set Paint Colors to Black and White (D)	ペイントカラーを黒と白に設定 (D)
+	Set Poster Time	ポスター時間を設定
+	Set Proxy	プロキシを設定
+	Settings Name:	設定名:
+	Settings...	設定...
+	Shadow Darkness	シャドウの濃さ
+	Shadow Diffusion	シャドウの拡散
+	Shadow/Highlight	シャドウ/ハイライト
+	Shape Layer	シェイプレイヤー
+	Shape…	シェイプ…
+	Share View Options	ビューオプションを共有
+	Shatter	粉砕
+	Shift Channels	チャンネルシフト
+	Show 32 bpc Effects Only	32 bpc エフェクトのみ表示
+	Show 3D Reference Axes	3D 基準軸を表示
+	Show All Video	すべてのビデオを表示
+	Show Animation Presets	アニメーションプリセットを表示
+	Show Channel and Color Management Settings	チャンネルとカラーマネジメント設定を表示
+	Show Effects for All Color Depths	すべての色深度のエフェクトを表示
+	Show Expression Error Banner	エクスプレッションエラーバナーを表示
+	Show Font Names in English	フォント名を英語で表示
+	Show Font Preview	フォントプレビューを表示
+	Show GPU Accelerated Effects Only	GPU 高速化エフェクトのみ表示
+	Show Home Screen When Launching	起動時にホーム画面を表示
+	Show Home Screen When Opening a Project	プロジェクトを開くときにホーム画面を表示
+	Show Internal Wireframes	内部ワイヤーフレームを表示
+	Show Layer Controls	レイヤーコントロールを表示
+	Show Layer Name	レイヤー名を表示
+	Show Reference Graph	参照グラフを表示
+	Show Rendering Progress in Info Panel and Flowchart	情報パネルとフローチャートにレンダリング進行状況を表示
+	Show Snapshot (hold)	スナップショットを表示 (長押し)
+	Show Source Name	ソース名を表示
+	Show Transform Box when multiple keys are selected	複数のキー選択時に変形ボックスを表示
+	Show me	手順を表示
+	Show mesh	メッシュを表示
+	Shutter Angle	シャッター角度
+	Shutter Angle:	シャッター角度:
+	Shutter Phase	シャッター位相
+	Shutter Phase:	シャッター位相:
+	Shy	シャイ
+	Side	側面
+	Side: Color	側面: カラー
+	Silhouette Alpha	シルエットアルファ
+	Silhouette Luma	シルエット輝度
+	Simple Choker	シンプルチョーカー
+	Simulate Output	出力をシミュレート
+	Simulation	シミュレーション
+	Single Composition	単一コンポジション
+	Single-line Composer	単一行コンポーザー
+	Skip	スキップ
+	Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	ローカルパスのないドロップファイル {} 件をスキップしました。次のメニューを使用してください: ファイル ▸ 読み込み ▸ ファイル…
+	Skipped {} more file(s) while a dialog is open; import them again after it	ダイアログが開いているため追加の {} 件をスキップしました。閉じた後に再度読み込んでください
+	Slant	傾斜
+	Slider Control	スライダーコントロール
+	Small Screen	小画面
+	Smear	スミア
+	Smooth	スムーズ
+	Smoother	スムーザー
+	Smoothing	スムージング
+	Snap (key drags snap to the current time and other keys)	スナップ (キーのドラッグを現在時間や他のキーにスナップ)
+	Snap to Guides	ガイドにスナップ
+	Snapping	スナップ
+	Snapping options	スナップオプション
+	Snapshot	スナップショット
+	Snapshot taken	スナップショットを撮影しました
+	Snowfall	降雪
+	Software Rendering	ソフトウェアレンダリング
+	Solid Composite	ソリッド合成
+	Solid Settings	ソリッド設定
+	Solid...	ソリッド...
+	Solid…	ソリッド…
+	Solo	ソロ
+	Solo Supported Properties	サポートされているプロパティをソロ表示
+	Solo Switches: {}	ソロスイッチ: {}
+	Some parts of this project cannot be imported exactly (left out or changed):	このプロジェクトの一部は正確に読み込めません (除外または変更されます):
+	Sort by {}	{} で並べ替え
+	Sort by {}, {}	{}、{} で並べ替え
+	Source Composite	ソース合成
+	Source Name	ソース名
+	South Asian and Middle Eastern	南アジアおよび中東
+	Spatial Interpolation:	空間補間:
+	Spatial Path	空間パス
+	Speed (%)	速度 (%)
+	Speed:	速度:
+	Sphere	球体
+	Sphere Wrap	球体ラップ
+	Spill Suppressor	スピルサプレッサー
+	Split Layer	レイヤーを分割
+	Split Layers	レイヤーを分割
+	Split Warp	ワープを分割
+	Split and Precompose	分割してプリコンポーズ
+	Split with New Locked Viewer	分割して新しいロック済みビューアーで開く
+	Square Pixels	正方形ピクセル
+	Stabilize Motion	モーションスタビライズ
+	Star Tool	スターツール
+	Starfield	スターフィールド
+	Start (s)	開始 (秒)
+	Start Capture	キャプチャ開始
+	Start Timecode	開始タイムコード
+	Start Timecode:	開始タイムコード:
+	Start from a ready-made project. Opening a template makes an untitled copy.	用意されたプロジェクトから始めます。テンプレートを開くと無題のコピーが作成されます。
+	Start: {}   Duration: {}	開始: {}   長さ: {}
+	Startup & Repair	起動と修復
+	Startup & Repair...	起動と修復...
+	Stencil Alpha	ステンシルアルファ
+	Stencil Luma	ステンシル輝度
+	Step {} of {}: {}	ステップ {} / {}: {}
+	Stereo 3D Controls	ステレオ 3D コントロール
+	Stereo Mixer	ステレオミキサー
+	Still Duration	静止画の長さ
+	Still Duration (seconds)	静止画の長さ (秒)
+	Still Footage	静止画フッテージ
+	Still...	静止画...
+	Stop Tracking	トラッキングを停止
+	Stop {} at {}°	ストップ {} ({}°)
+	Stored in: {}	保存先: {}
+	Stored, but not used by EffectCraft yet	保存済み (EffectCraft ではまだ未使用)
+	Straight	ストレート
+	Stretch Factor:	伸縮率:
+	Strobe Light	ストロボライト
+	Stroke Color: Brightness	線のカラー: 明度
+	Stroke Color: Hue	線のカラー: 色相
+	Stroke Color: Opacity	線のカラー: 不透明度
+	Stroke Color: RGB	線のカラー: RGB
+	Stroke Color: Saturation	線のカラー: 彩度
+	Stroke Over Fill	塗りの上に線
+	Stroke Width	線の幅
+	Stroke order	線の順序
+	Stroke width presets	線幅プリセット
+	Stylistic Alternates	デザインの異体字
+	Stylistic Sets	スタイルセット
+	Subpixel Positioning	サブピクセル配置
+	Subscript / Inferior	下付き / 下付き文字
+	Superscript / Superior	上付き / 上付き文字
+	Surface Fibers	表面の繊維
+	Surface Spotlight	サーフェススポットライト
+	Swap Colors	カラーを入れ替え
+	Swap Paint Colors (X)	ペイントカラーを入れ替え (X)
+	Switch 3D View	3D ビューを切り替え
+	Switch View Layout	ビューレイアウトを切り替え
+	Switch to Last 3D View	直前の 3D ビューに切り替え
+	Switches	スイッチ
+	Switches Affect Nested Comps	スイッチをネストされたコンポジションに適用
+	Sync with System	システムと同期
+	Synchronize Time of All Related Items	関連項目のすべての時間を同期
+	Syntax Highlighting	構文ハイライト
+	System Compatibility Report...	システム互換性レポート...
+	System Default	システム既定
+	Tabular Lining	等幅ライニング数字
+	Tabular Oldstyle	等幅オールドスタイル数字
+	Take Snapshot	スナップショットを撮影
+	Template Project	テンプレートプロジェクト
+	Template name	テンプレート名
+	Template: {}\\\\n{}	テンプレート: {}\\\\n{}
+	Template: {}\n{}	テンプレート: {}\n{}
+	Temporal Blend	時間ブレンド
+	Temporal Graph	時間グラフ
+	Temporal Interpolation:	時間補間:
+	Temporal Motion Blur	時間モーションブラー
+	Temporal Path	時間パス
+	Text Animation	テキストアニメーション
+	Text Animation Presets	テキストアニメーションプリセット
+	Text Engine	テキストエンジン
+	Text direction	文字方向
+	Texturize	テクスチャ化
+	The Media Browser is not available here (use File ▸ Import)	ここではメディアブラウザーを使用できません (ファイル ▸ 読み込みを使用)
+	The OpenEXR layer shown in red, green, blue and alpha	赤・緑・青・アルファで表示される OpenEXR レイヤー
+	The render queue is empty.	レンダーキューは空です。
+	These adjacent keyframes cannot interpolate because their stop counts differ.	ストップ数が異なるため、これらの隣接キーフレーム間は補間できません。
+	Third	1/3
+	This ScriptUI panel has closed	この ScriptUI パネルは閉じました
+	This change will create a new solid for this layer.	この変更により、このレイヤー用の新しいソリッドが作成されます。
+	Threshold (%)	しきい値 (%)
+	Tile Grid	タイルグリッド
+	Time Difference	時間差
+	Time Displacement	タイムディスプレイスメント
+	Time Span	時間範囲
+	Time Stretch...	タイムストレッチ...
+	Time Stretch…	タイムストレッチ…
+	Time display style	時間の表示スタイル
+	Time field (empty: automatic)	時間フィールド (空欄: 自動)
+	Time-Reverse Keyframes	キーフレームを時間反転
+	Time-Reverse Layer	レイヤーを時間反転
+	Time:	時間:
+	Time: {}	時間: {}
+	Timewarp	タイムワープ
+	Title-safe	タイトルセーフ
+	Title/Action Safe	タイトル / アクションセーフ
+	Title/action safe	タイトル / アクションセーフ
+	Titling Alternates	タイトル用字形
+	Toggle Hold Keyframe	停止キーフレームを切り替え
+	Toggle Mask and Shape Path Visibility	マスクとシェイプパスの表示を切り替え
+	Toggle Switches / Modes	スイッチ / モードを切り替え
+	Toggle Transparency Grid	透明グリッドを切り替え
+	Tolerance (pixels)	許容値 (ピクセル)
+	Tone	トーン
+	Tone map	トーンマップ
+	Tool Creates Mask	ツールでマスクを作成
+	Tool Creates Shape	ツールでシェイプを作成
+	Torus	トーラス
+	Total Offset	合計オフセット
+	Track	トラック
+	Track Camera	カメラトラッキング
+	Track Mask	マスクトラッキング
+	Track Mask:	マスクトラッキング:
+	Track Matte	トラックマット
+	Track Matte pick whip: drag onto a layer	トラックマットのピックウィップ: レイヤーにドラッグ
+	Track Motion	モーショントラッキング
+	Track Name	トラック名
+	Track Name:	トラック名:
+	Track Type:	トラックの種類:
+	Track this Property	このプロパティをトラッキング
+	Tracked Shape Matte	トラッキングされたシェイプマット
+	Tracker	トラッカー
+	Tracking In	トラッキング (イン)
+	Trained models are available in the desktop app; the browser uses the classic engine.	学習済みモデルはデスクトップアプリで利用できます。ブラウザーでは従来エンジンを使用します。
+	Transition	トランジション
+	Transparency grid	透明グリッド
+	Trim Comp to Work Area	コンポジションをワークエリアにトリミング
+	Tritone	トライトーン
+	Try another name or folder.	別の名前またはフォルダーを試してください。
+	Turbulent Displace	タービュレントディスプレイス
+	Turbulent Noise	タービュレントノイズ
+	Tutorial complete	チュートリアル完了
+	Twirl (Legacy)	渦巻き (旧版)
+	Twist Wipe	ツイストワイプ
+	Two-Node Camera	2 ノードカメラ
+	Two-Point Bend	2 点ベンド
+	Type a command or effect…	コマンドまたはエフェクトを入力…
+	Type...	種類...
+	UHDTV (Rec. 2020)	UHDTV (Rec. 2020)
+	UI Scale	UI スケール
+	UNC paths (\\\\server\\share)	UNC パス (\\\\server\\share)
+	URL:	URL:
+	Unable to solve camera	カメラを解析できません
+	Undock Panel	パネルのドッキングを解除
+	Undocked Panels	ドッキング解除されたパネル
+	Unfreeze	固定解除
+	Ungroup Shapes	シェイプのグループ解除
+	Unlink {}	{} のリンクを解除
+	Unlock All Layers	すべてのレイヤーのロック解除
+	Unlock All Masks	すべてのマスクのロック解除
+	Unmult	アンマルチ
+	Unmute Keyframes	キーフレームのミュート解除
+	Update Markers From Source	ソースからマーカーを更新
+	Upper Field First	上部フィールド優先
+	Use Current Time	現在時間を使用
+	Use Dimensions From	寸法の参照元
+	Use Display Color Management	ディスプレイカラーマネジメントを使用
+	Use Draft Deformation	ドラフト変形を使用
+	Use Gradients	グラデーションを使用
+	Use In-Window Menu Bar on macOS	macOS でウィンドウ内メニューバーを使用
+	Use Label Color for Layer Handles and Paths	レイヤーハンドルとパスにラベルカラーを使用
+	Use Label Color for Related Tabs	関連タブにラベルカラーを使用
+	Use Source File Timecode	ソースファイルのタイムコードを使用
+	Use System Color Picker	システムカラーピッカーを使用
+	Use the sRGB curve (ignore Gamma)	sRGB カーブを使用 (ガンマを無視)
+	Use this option to place the currently selected layers together into a new intermediate composition.	このオプションを使用すると、選択中のレイヤーを新しい中間コンポジションにまとめます。
+	User Presets	ユーザープリセット
+	Utility	ユーティリティ
+	VR	VR
+	VR Blur	VR ぼかし
+	VR Chromatic Aberrations	VR 色収差
+	VR Color Gradients	VR カラーグラデーション
+	VR Comp Editor	VR コンポエディター
+	VR Converter	VR コンバーター
+	VR De-Noise	VR ノイズ除去
+	VR Digital Glitch	VR デジタルグリッチ
+	VR Environments	VR 環境
+	VR Fractal Noise	VR フラクタルノイズ
+	VR Glow	VR グロー
+	VR Plane to Sphere	VR 平面から球体
+	VR Rotate Sphere	VR 球体回転
+	VR Sharpen	VR シャープ
+	VR Sphere to Plane	VR 球体から平面
+	Vanishing Point (.vpe)...	消失点 (.vpe)...
+	Variable Font Axes	バリアブルフォント軸
+	Variable Radial Blur	可変放射状ぼかし
+	Variable fonts only	バリアブルフォントのみ
+	Vector Blur	ベクターブラー
+	Vegas	ベガス
+	Venetian Blinds	ブラインド
+	Vertical ruler	垂直ルーラー
+	Video Codec: {}	ビデオコーデック: {}
+	Video Device	ビデオデバイス
+	Video Limiter	ビデオリミッター
+	Video Output During Playback	再生中のビデオ出力
+	Video Scopes	ビデオスコープ
+	Video preview is off (Preview panel): audio only	ビデオプレビューはオフです (プレビューパネル): 音声のみ
+	Video preview off: audio only	ビデオプレビューオフ: 音声のみ
+	Video rendering and effects	ビデオレンダリングとエフェクト
+	Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	ビデオ開始時刻 (ISO 日時、hh:mm:ss、タイムコード。空欄: ファイル日時)
+	Video...	ビデオ...
+	View Options...	表示オプション...
+	View:	表示:
+	Viewer Zoom Quality	ビューアーのズーム品質
+	Viewer controls	ビューアーコントロール
+	Views:	ビュー:
+	Vignette	ビネット
+	Visible Keyframes on All Layers	すべてのレイヤーの表示中キーフレーム
+	Visible Keyframes on Selected Layers	選択レイヤーの表示中キーフレーム
+	Waiting to solve	解析待ち
+	Warn User When Executing Files	ファイル実行時にユーザーに警告
+	Warp Dissolve	ワープディゾルブ
+	Warp Stabilizer	ワープスタビライザー
+	Warp Stabilizer VFX	ワープスタビライザー VFX
+	Watch Folder...	監視フォルダー...
+	Water Ripples	水面の波紋
+	Wave Warp	波形ワープ
+	Wave World	ウェーブワールド
+	Waveform	波形
+	Welcome to EffectCraft	EffectCraft へようこそ
+	Wiggler	ウィグラー
+	Wiggly	ウィグリー
+	Window Graphics	ウィンドウグラフィックス
+	Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.	ウィンドウグラフィックスの設定は次回起動時から反映されます。ウィンドウ起動時にグラフィックスドライバーによって EffectCraft が停止した場合、次回起動時は OpenGL に切り替わります。
+	Wireframe	ワイヤーフレーム
+	With Layered Comp	レイヤー付きコンポジションで
+	Word Wrap	単語の折り返し
+	Work Area	ワークエリア
+	Working gamma	作業ガンマ
+	Working space	作業スペース
+	Woven Threads	織り糸
+	Write-on	ライトオン
+	Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.	Premiere Pro の「ファイル ▸ 読み込み」で開ける Final Cut Pro XML (.xml) を書き出します。ネイティブの .prproj ファイルは書き出されません。
+	X and Y	X と Y
+	X only	X のみ
+	Y only	Y のみ
+	Yesterday	昨日
+	You can undo this.	この操作は元に戻せます。
+	You can't undo this.	この操作は元に戻せません。
+	Your recent files will show here	最近使用したファイルがここに表示されます
+	built-in	内蔵
+	channel	チャンネル
+	files	ファイル
+	frames per second	フレーム/秒
+	per second	/秒
+	sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (既定)
+	steps	ステップ
+	template name	テンプレート名
+	track point	トラックポイント
+	used once	1 回使用
+	used {} times	{} 回使用
+	{} contributors · {} commits	{} 人のコントリビューター · {} 件のコミット
+	{} day ago	{} 日前
+	{} days ago	{} 日前
+	{} hour ago	{} 時間前
+	{} hours ago	{} 時間前
+	{} minute ago	{} 分前
+	{} minutes ago	{} 分前
+	{} x {}, {}MB per 8bpc frame	{} x {}、8bpc フレームあたり {} MB
+	{} — coming soon	{} — 近日公開
+	{} — double-click to open, {}-click to reveal	{} — ダブルクリックで開く、{}+クリックで表示
+	{}: {} left out or changed	{}: {} 件を除外または変更
+	… and {} more	… 他 {} 件
+	⌘/Ctrl-drag a pin to record its motion	⌘/Ctrl を押しながらピンをドラッグして動きを記録
+	▣ {}	▣ {}
+	⚠ {} is used by:	⚠ {} の使用元:

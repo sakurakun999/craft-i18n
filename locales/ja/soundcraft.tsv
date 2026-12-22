@@ -1,0 +1,2094 @@
+# 日本語 (ja) interface catalog for SoundCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	 "{name}" is used by {users}	「{name}」は {users} で使用されています
+	 (alternate playlist)	 (代替プレイリスト)
+	 (resampled to the device rate)	 (デバイスのサンプルレートにリサンプル)
+	 It is used by {users}	 {users} で使用されています
+	 The file stays on disk.	 ファイルはディスクに残ります。
+	 The files stay on disk.	 ファイルはディスクに残ります。
+	 They are used by {users}	 {users} で使用されています
+	 {n} of the files are used by {users}	 {n} 個のファイルが {users} で使用されています
+	(redo) {r}	(やり直し) {r}
+	+	+
+	+ Marker	+ マーカー
+	+ Selection	+ 選択範囲
+	+Bin	+ ビン
+	+LOC	+ ロケーター
+	/	/
+	0 dB	0 dB
+	0 frames	0 フレーム
+	0 samples	0 サンプル
+	0.5 seconds	0.5 秒
+	1	1
+	1 bar	1 小節
+	1 foot	1 フィート
+	1 frame	1 フレーム
+	1 ms	1 ms
+	1 sample	1 サンプル
+	1 second	1 秒
+	1 subframe	1 サブフレーム
+	1 track	1 トラック
+	1 {what}	1 {what}
+	1 — Shortest	1 — 最短
+	1/16 note	16 分音符
+	1/2 frame	1/2 フレーム
+	1/2 note	2 分音符
+	1/32 note	32 分音符
+	1/4 frame	1/4 フレーム
+	1/4 note	4 分音符
+	1/64 note	64 分音符
+	1/8 note	8 分音符
+	10 ms	10 ms
+	10 samples	10 サンプル
+	100 dB in 1.00 s	1.00 秒で 100 dB
+	100 ms	100 ms
+	100 samples	100 サンプル
+	1000 samples	1000 サンプル
+	10000 samples	10000 サンプル
+	16-bit	16 ビット
+	1st Order Ambisonics	1 次アンビソニックス
+	2	2
+	2 samples	2 サンプル
+	2.00 seconds	2.00 秒
+	24-bit	24 ビット
+	25 minutes	25 分
+	29.97 Drop	29.97 ドロップ
+	2nd Order Ambisonics	2 次アンビソニックス
+	3	3
+	3 Seconds	3 秒
+	30 frames	30 フレーム
+	32-bit float	32 ビット浮動小数点
+	3rd Order Ambisonics	3 次アンビソニックス
+	4	4
+	4th Order Ambisonics	4 次アンビソニックス
+	5	5
+	5 frames	5 フレーム
+	5 minutes	5 分
+	5.0	5.0
+	5.0.2	5.0.2
+	5.0.4	5.0.4
+	5.1	5.1
+	5.1.2	5.1.2
+	5.1.4	5.1.4
+	59.94 Drop	59.94 ドロップ
+	5th Order Ambisonics	5 次アンビソニックス
+	6.0	6.0
+	6.1	6.1
+	6th Order Ambisonics	6 次アンビソニックス
+	7.0	7.0
+	7.0 SDDS	7.0 SDDS
+	7.0.2	7.0.2
+	7.0.4	7.0.4
+	7.0.6	7.0.6
+	7.1	7.1
+	7.1 SDDS	7.1 SDDS
+	7.1.2	7.1.2
+	7.1.4	7.1.4
+	7.1.6	7.1.6
+	7th Order Ambisonics	7 次アンビソニックス
+	9.0.4	9.0.4
+	9.0.6	9.0.6
+	9.1.4	9.1.4
+	9.1.6	9.1.6
+	<ALL>	<すべて>
+	<factory default>	<出荷時の既定値>
+	@{}: {} PRs, {} commits, +{} / −{} lines (Δ {}), +{} / −{} binary assets, {} – {}	@{}: PR {} 件, コミット {} 件, +{} / −{} 行 (Δ {}), バイナリアセット +{} / −{} 件, {} – {}
+	A bounce is already running	バウンスは既に実行中です
+	A browser with WebGPU or WebGL2 is required.	WebGPU または WebGL2 に対応したブラウザーが必要です。
+	AFL (After Fader Listen)	AFL (アフターフェーダーリッスン)
+	AI Agents	AI エージェント
+	ARA	ARA
+	ARA Note Overlay	ARA ノートオーバーレイ
+	ARA Plugins	ARA プラグイン
+	Ableton Link	Ableton Link
+	About SoundCraft	SoundCraft について
+	Activate HEAT	HEAT を有効化
+	Active audio end time is unknown (invalid session sample rate)	有効なオーディオの終了時刻が不明です (セッションのサンプルレートが無効です)
+	Active audio ends at {seconds:.2} seconds	有効なオーディオの終了位置: {seconds:.2} 秒
+	Active plugin instances: {plugins}	有効なプラグインインスタンス: {plugins}
+	Add Automation Breakpoint	オートメーションのブレイクポイントを追加
+	Add Key Change...	調号の変更を追加...
+	Add MIDI Note	MIDI ノートを追加
+	Add New Playlists	新しいプレイリストを追加
+	Add Note	ノートを追加
+	Add a row below	下に行を追加
+	Additional Empty Bars in the Score Editor	スコアエディターに追加する空の小節数
+	Adds ±1 LSB triangular dither when writing 16- or 24-bit files. Leave it off when the master chain already dithers.	16 ビットまたは 24 ビットのファイルを書き出す際に ±1 LSB の三角分布ディザーを追加します。マスターチェーンで既にディザーを適用している場合はオフのままにしてください。
+	Adjusting Pinned Area Resizes Tracks	ピン留め領域の調整でトラックサイズを変更
+	Advanced Meter Type Settings	メーター種別の詳細設定
+	Advanced Video Logging	ビデオログの詳細記録
+	After Every Pass	パスごと
+	After Playback	再生後
+	After Write Pass, Switch To	書き込みパス後の切り替え先
+	All Automation	すべてのオートメーション
+	All Files	すべてのファイル
+	All MIDI	すべての MIDI
+	All MIDI Notes Off	すべての MIDI ノートオフ
+	All Marker Rulers	すべてのマーカールーラー
+	All audio clips checked	すべてのオーディオクリップを確認済み
+	All audio clips have loaded media within source bounds.	すべてのオーディオクリップはソース範囲内のメディアを読み込み済みです。
+	All devices	すべてのデバイス
+	All — Summed	すべて — 合算
+	Allow External Track-Arm Commands in Local Mode	ローカルモードで外部からの録音待機コマンドを許可
+	Allow External Transport Commands in Local Mode	ローカルモードで外部からのトランスポートコマンドを許可
+	Allow Latch Prime in Stop	停止中のラッチ待機を許可
+	Allow Sends to Persist During Low-Latency Monitoring	低レイテンシーモニタリング中にセンドを維持
+	Always Fill Channel Strips when Banking	バンク切り替え時に常にチャンネルストリップを埋める
+	Always On	常にオン
+	Always Show Assignable Knob Highlight	割り当て可能ノブのハイライトを常に表示
+	Always Use 32-bit	常に 32 ビットを使用
+	Amp Attack	アンプアタック
+	Amp Decay	アンプディケイ
+	Amp Release	アンプリリース
+	Amp Sustain	アンプサステイン
+	An open-source digital audio workstation from the ArtCraft team.	ArtCraft チームによるオープンソースのデジタルオーディオワークステーションです。
+	Analyses the edit selection on the selected tracks.	選択中のトラックの編集選択範囲を解析します。
+	Analyze	解析
+	Anonymous Usage Data	匿名の使用状況データ
+	Applies across the edit selection (constant: at the insertion point; scale: factor = end / start; stretch: factor = start / end).	編集選択範囲全体に適用されます (一定: 挿入位置、拡大縮小: 倍率 = 終了 / 開始、ストレッチ: 倍率 = 開始 / 終了)。
+	Applies to the selected MIDI clips (or those under the selection).	選択中の MIDI クリップ (または選択範囲内のクリップ) に適用されます。
+	Apply to selected tracks (Shift: selected clips)	選択トラックに適用 (Shift: 選択クリップ)
+	Arrange Panel	アレンジパネル
+	Assign Send	センドを割り当て
+	Assign to VCA	VCA に割り当て
+	Asymmetry	非対称性
+	At Bottom	下部
+	At Insertion or Selection	挿入位置または選択範囲
+	At Selection	選択範囲
+	At Timecode Lock	タイムコードロック時
+	At Transients	トランジェント位置
+	Attack	アタック
+	Audio Device	オーディオデバイス
+	Audio During Fast Forward and Rewind	早送り・巻き戻し中にオーディオを再生
+	Audio Engine Errors Stop All Linked Systems	オーディオエンジンエラーで全リンクシステムを停止
+	Audio Track	オーディオトラック
+	Audio Track Record Lock	オーディオトラックの録音ロック
+	Audio Units	Audio Units
+	Audio as MIDI	オーディオを MIDI 化
+	Audio files	オーディオファイル
+	Audio input: {what} {then}	オーディオ入力: {what} {then}
+	Audio output: {cause} {then}	オーディオ出力: {cause} {then}
+	Audio system	オーディオシステム
+	Audio...	オーディオ...
+	Audio: {}	オーディオ: {}
+	AudioSuite	AudioSuite
+	AudioSuite Process	AudioSuite 処理
+	AudioSuite · {title}	AudioSuite · {title}
+	Auto Accept Adjust Bounds	範囲調整を自動確定
+	Auto Backup	自動バックアップ
+	Auto Insert Default Plugins from Control Surfaces	コントロールサーフェスから既定プラグインを自動インサート
+	Auto Pan	オートパン
+	Auto Rename...	自動リネーム...
+	Auto Rename…	自動リネーム…
+	Auto-Adjust Pinned Area for Tracks	トラックに合わせてピン留め領域を自動調整
+	Auto-Name Memory Locations when Playing	再生中にメモリロケーションを自動命名
+	Auto-Name Separated Clips	分割クリップを自動命名
+	Auto-Spot Clips	クリップを自動スポット
+	Auto-Switch Input Language	入力言語を自動切り替え
+	Auto-Update Active Configuration	有効な設定を自動更新
+	Auto-update configuration	設定を自動更新
+	Automatic Analysis on Tick-Based Tracks	ティックベーストラックを自動解析
+	Automatically Copy Files on Import	読み込み時にファイルを自動コピー
+	Automatically Create Click Track in New Sessions	新規セッションにクリックトラックを自動作成
+	Automatically Create Fades	フェードを自動作成
+	Automatically Download New Shared Tracks	新しい共有トラックを自動ダウンロード
+	Automation	オートメーション
+	Automation Follows Edit	オートメーションを編集に追従
+	Automation Glide Time	オートメーションのグライド時間
+	Automation Match Time	オートメーションのマッチ時間
+	Automation Mode	オートメーションモード
+	Automation mode	オートメーションモード
+	Automation mode for {}	{} のオートメーションモード
+	Autosave failed: {e}	自動保存に失敗しました: {e}
+	Aux Input	Aux 入力
+	BED	ベッド
+	BF-76	BF-76
+	BYPASSED	バイパス中
+	Back/Forward Amount	早送り/巻き戻し量
+	Back/Forward Time Scale	早送り/巻き戻しの時間単位
+	Backup Every	バックアップ間隔
+	Bars per system	段あたりの小節数
+	Bars|Beats	小節|拍
+	Basics	基本
+	Beat Analysis	ビート解析
+	Beat Detective	ビート検出
+	Big Counter	大型カウンター
+	Bit Depth	ビット深度
+	Bit depth	ビット深度
+	Bounce	バウンス
+	Bounce Mix	ミックスをバウンス
+	Bounce Mix...	ミックスをバウンス...
+	Bounce Mix…	ミックスをバウンス…
+	Bounce Stems...	ステムをバウンス...
+	Bounce cancelled	バウンスをキャンセルしました
+	Bounce...	バウンス...
+	Bounced {} (peak {:.1} dBFS, {:.1} LUFS)	{} をバウンスしました (ピーク {:.1} dBFS, {:.1} LUFS)
+	Bounces the edit selection, or the whole session when nothing is selected.	編集選択範囲をバウンスします。未選択時はセッション全体を対象にします。
+	Bouncing {name}	{name} をバウンス中
+	Bouncing {} ({:.0}%)	{} をバウンス中 ({:.0}%)
+	Browse… isn't available on this page yet: type the folder's path.	このページではまだ「参照…」を使用できません。フォルダーのパスを入力してください。
+	Buffer size	バッファーサイズ
+	Built-in	内蔵
+	Bus	バス
+	Bus name: {name}	バス名: {name}
+	Busses	バス
+	Bypass	バイパス
+	Bypass Insert	インサートをバイパス
+	Bypass Inserts	インサートをバイパス
+	C major	C メジャー
+	C3	C3
+	C4	C4
+	CLAP	CLAP
+	CLIPS	クリップ
+	COMMENTS	コメント
+	Calibration Mode	キャリブレーションモード
+	Calibration Reference Level	キャリブレーション基準レベル
+	Can't Redo	やり直し不可
+	Can't Undo	元に戻す不可
+	Cancel Zoom Toggle	ズームトグルをキャンセル
+	Cannot record: no MIDI input device is connected (Setup > Playback Engine lists them)	録音できません: MIDI 入力デバイスが接続されていません (設定 > 再生エンジンで確認できます)
+	Cannot record: the audio engine has not finished the previous record pass yet (is the audio device running?)	録音できません: オーディオエンジンが前回の録音パスをまだ完了していません (オーディオデバイスは動作していますか?)
+	Cannot record: {err}	録音できません: {err}
+	Capture...	キャプチャ...
+	Category & Manufacturer	カテゴリとメーカー
+	Ceiling	シーリング
+	Center Playhead	再生ヘッドを中央に配置
+	Change Documentation and Settings Location	ドキュメントと設定の保存場所を変更
+	Change Duration...	長さを変更...
+	Change Edit to Match Timeline	編集範囲をタイムラインに合わせる
+	Change Meter...	拍子を変更...
+	Change Project Media Cache Location	プロジェクトのメディアキャッシュ保存場所を変更
+	Change Sound Libraries Location	サウンドライブラリの保存場所を変更
+	Change Timeline to Match Edit	タイムラインを編集範囲に合わせる
+	Change Track Width	トラック幅を変更
+	Change Velocity...	ベロシティを変更...
+	Channel Name	チャンネル名
+	Channel Strip	チャンネルストリップ
+	Channel format	チャンネル形式
+	Check for Updates…	更新を確認…
+	Check the audio device, then use Reconnect audio device in Setup › Playback Engine.	オーディオデバイスを確認してから、設定 › 再生エンジンで「オーディオデバイスを再接続」を実行してください。
+	Check the disk, then record again.	ディスクを確認してから、もう一度録音してください。
+	Checks loaded media only, not files on disk, signal levels, plugins or routing.	読み込まれたメディアのみを確認します。ディスク上のファイル、信号レベル、プラグイン、ルーティングは対象外です。
+	Chord Symbols	コード記号
+	Chords	コード
+	Chorus	コーラス
+	Clear All Clip Indicators	すべてのクリップインジケーターをクリア
+	Clear All Mutes	すべてのミュートをクリア
+	Clear All Solos	すべてのソロをクリア
+	Clear Automation	オートメーションをクリア
+	Clear Clips	クリップをクリア
+	Clear Recent	最近の項目をクリア
+	Clear Room Tone	ルームトーンをクリア
+	Clear Sampler Sample	サンプラーのサンプルをクリア
+	Clear Special	特殊クリア
+	Clear Trim Automation	トリムオートメーションをクリア
+	Clear…	クリア…
+	Click	クリック
+	Click a take (or the selection) to promote it to the main playlist	テイク (または選択範囲) をクリックしてメインプレイリストに昇格します
+	Click keys to step-enter notes into the selected MIDI clip at the insertion point.	鍵盤をクリックして、選択中の MIDI クリップの挿入位置にノートをステップ入力します。
+	Click to add a MIDI clip to {name} at the insertion point.	クリックすると挿入位置の {name} に MIDI クリップを追加します。
+	Click/Countoff...	クリック/カウントオフ...
+	Click: open instrument · right-click: change	クリック: 音源を開く · 右クリック: 変更
+	Clip	クリップ
+	Clip Auto Fade In/Out Length	クリップ自動フェードイン/アウト長
+	Clip Color	クリップカラー
+	Clip Effects	クリップエフェクト
+	Clip Effects Status	クリップエフェクトの状態
+	Clip Gain	クリップゲイン
+	Clip Gain Info	クリップゲイン情報
+	Clip Gain Line	クリップゲインライン
+	Clip Gain Nudge Value	クリップゲインのナッジ量
+	Clip Groups...	クリップグループ...
+	Clip Indication	クリップ表示
+	Clip List	クリップリスト
+	Clip List Selection Follows Edit Selection	クリップリストの選択を編集選択に追従
+	Clip Looping	クリップループ
+	Clip effects gain (dB)	クリップエフェクトゲイン (dB)
+	Clip end pad ms	クリップ終了パッド (ms)
+	Clip start pad ms	クリップ開始パッド (ms)
+	Clips	クリップ
+	Clips/Markers	クリップ/マーカー
+	Close All Workspaces	すべてのワークスペースを閉じる
+	Close Plugin Editor	プラグインエディターを閉じる
+	Close Session	セッションを閉じる
+	Close Window	ウィンドウを閉じる
+	Close folder	フォルダーを閉じる
+	Close “{name}” without saving?	「{name}」を保存せずに閉じますか?
+	Closed Hat Decay	クローズドハイハットディケイ
+	Cloud Storage Services	クラウドストレージサービス
+	Coalesce Clip Gain to Volume Automation	クリップゲインをボリュームオートメーションに統合
+	Coalesce Pan Guide Automation	パンガイドオートメーションを統合
+	Coalesce Trim Automation	トリムオートメーションを統合
+	Coalesce VCA Controller Automation	VCA コントローラーオートメーションを統合
+	Coalesce Volume Automation to Clip Gain	ボリュームオートメーションをクリップゲインに統合
+	Coalesce when Removing Members from a VCA Group	VCA グループからメンバーを外す際に統合
+	Collaboration	コラボレーション
+	Collapsed folder. Clips play at these times. {times}	折りたたまれたフォルダーです。クリップは次の位置で再生されます: {times}
+	Collapsed folder. No clips in view.	折りたたまれたフォルダーです。表示範囲にクリップがありません。
+	Collapsed folder. No clips on the active playlists.	折りたたまれたフォルダーです。有効なプレイリストにクリップがありません。
+	Color Break High	カラー切替 (上限)
+	Color Break Low	カラー切替 (下限)
+	Color Palette	カラーパレット
+	Columns beside the track headers: inserts, sends, I/O…	トラックヘッダー横の列: インサート、センド、I/O…
+	Commands Keyboard Focus (single-key editing)	コマンドキーボードフォーカス (単一キー編集)
+	Comments for {}	{} のコメント
+	Commit	コミット
+	Commit...	コミット...
+	Comp	コンプ
+	Comp Attack	コンプ アタック
+	Comp Makeup	コンプ メイクアップ
+	Comp Ratio	コンプ レシオ
+	Comp Release	コンプ リリース
+	Comp Thresh	コンプ スレッショルド
+	Compensate Hardware Inputs	ハードウェア入力を補正
+	Compensate Side Chains	サイドチェーンを補正
+	Composer	コンポーザー
+	Composite Playlist	コンポジットプレイリスト
+	Compressor/Limiter	コンプレッサー/リミッター
+	Compressor/Limiter Only	コンプレッサー/リミッターのみ
+	Configuration {n}	設定 {n}
+	Configurations	設定一覧
+	Conform to Tempo	テンポに合わせる
+	Console-Style Input Monitoring Indicators	コンソール風入力モニタリング表示
+	Consolidate	統合
+	Constant...	一定...
+	Continuous	連続
+	Controlled Device Type	制御対象デバイス種別
+	Controllers	コントローラー
+	Convert Aux to Routing Folder	Aux をルーティングフォルダーに変換
+	Convert Clip Gain to Volume Automation	クリップゲインをボリュームオートメーションに変換
+	Convert Copied Files to Session Format	コピーしたファイルをセッション形式に変換
+	Convert Imported WAV Files to Broadcast Wave	読み込んだ WAV ファイルを Broadcast Wave に変換
+	Convert Volume Automation to Clip Gain	ボリュームオートメーションをクリップゲインに変換
+	Copy Selection to...	選択範囲をコピー先へ...
+	Copy Special	特殊コピー
+	Copy to Send...	センドへコピー...
+	Copy/Move Indicators	コピー/移動インジケーター
+	Could not open {path}: {e}	{path} を開けませんでした: {e}
+	Could not save the preset	プリセットを保存できませんでした
+	Couldn't recover “{name}”: {e}	「{name}」を復元できませんでした: {e}
+	Count Off	カウントオフ
+	Counters	カウンター
+	Create Click Track	クリックトラックを作成
+	Create Group	グループを作成
+	Create New Playlists when Loop Recording	ループ録音時に新しいプレイリストを作成
+	Create up to 128 tracks at a time.	一度に最大 128 トラックを作成できます。
+	Create...	作成...
+	Current Feet+Frames Position...	現在のフィート+フレーム位置...
+	Current Session 5.x to 7.x/9.x	現在のセッション 5.x → 7.x/9.x
+	Current Session 7.x/9.x to 5.x	現在のセッション 7.x/9.x → 5.x
+	Current Session Fold Down	現在のセッションのフォールドダウン
+	Current Session Includes LFE in Fold Down	現在のセッションのフォールドダウンに LFE を含める
+	Current Session Surround to Stereo	現在のセッションのサラウンド→ステレオ変換
+	Current Timecode Position...	現在のタイムコード位置...
+	Custom Fast Forward/Rewind Speed	カスタム早送り/巻き戻し速度
+	Custom Shuttle Lock Speed	カスタムシャトルロック速度
+	Cut Special	特殊切り取り
+	Cut Time...	時間を切り取り...
+	Cutoff	カットオフ
+	Cymbal Decay	シンバルディケイ
+	D-Verb	D-Verb
+	DC Offset Removal	DC オフセット除去
+	DC Rmv	DC 除去
+	DESTINATION	出力先
+	DSP Management	DSP 管理
+	Dashboard...	ダッシュボード...
+	Data Collection and Personalization	データ収集とパーソナライズ
+	De-Esser	ディエッサー
+	DeEss	ディエッサー
+	Decay	ディケイ
+	Decrease Track Height	トラックの高さを縮小
+	Default ({default})	既定 ({default})
+	Default Automatic Naming to English	自動命名の既定言語を英語にする
+	Default Clip Color Coding	既定のクリップ色分け
+	Default Crossfade	既定のクロスフェード
+	Default Dynamics	既定のダイナミクス
+	Default Dynamics Insert Slot	既定のダイナミクス インサートスロット
+	Default EQ	既定の EQ
+	Default EQ Insert Slot	既定の EQ インサートスロット
+	Default Fade In	既定のフェードイン
+	Default Fade Out	既定のフェードアウト
+	Default Handle Length	既定のハンドル長
+	Default Input Gain	既定の入力ゲイン
+	Default Plugin	既定のプラグイン
+	Default Settings	既定の設定
+	Default Sliced-Loop Fade	既定のスライスループフェード
+	Default Track Color Coding	既定のトラック色分け
+	Degree of Thinning	間引き度合い
+	Delay	ディレイ
+	Delay (ticks)	ディレイ (ティック)
+	Delay Compensation	ディレイ補正
+	Delay Compensation for External Devices	外部デバイスのディレイ補正
+	Delay after Play Command	再生コマンド後の遅延
+	Delay before Locking to Longitudinal Timecode	LTC ロック前の遅延
+	Delay before Locking to Serial Timecode	シリアルタイムコードロック前の遅延
+	Delay compensation	ディレイ補正
+	Delete Memory Location	メモリロケーションを削除
+	Delete Notes	ノートを削除
+	Delete Unused Playlists	未使用プレイリストを削除
+	Delete Unused...	未使用項目を削除...
+	Delete marker	マーカーを削除
+	Delete note	ノートを削除
+	Designate as Target Playlist	ターゲットプレイリストとして指定
+	Desktop Drag-and-Drop Conforms to Session Tempo	デスクトップからのドラッグ&ドロップをセッションテンポに合わせる
+	Destructive Punch File Length	破壊パンチファイル長
+	Destructive Record	破壊録音
+	DestructivePunch	破壊パンチ
+	Detailed Tool Tips	詳細なツールチップ
+	Device default	デバイス既定
+	Device default ({} samples)	デバイス既定 ({} サンプル)
+	Digital VU	デジタル VU
+	Direct Gain	ダイレクトゲイン
+	Direct Solo	ダイレクトソロ
+	Direct to Rear Surrounds	リアサラウンドへ直接出力
+	Disable	無効化
+	Disable DSP Mode when Disabling Record and Input	録音と入力を無効にしたときに DSP モードも無効にする
+	Disable Input Monitoring when Disarming a Stopped Track	停止中のトラックで録音待機を解除したときに入力モニタリングを無効にする
+	Disabled While Looping	ループ中は無効
+	Disk Allocation...	ディスク割り当て...
+	Disk Usage	ディスク使用量
+	Display Events as Modified by Real-Time Properties	リアルタイムプロパティの変更をイベント表示に反映
+	Display Waveforms in Low Resolution While Loading	読み込み中は波形を低解像度で表示
+	Display on All Channels	全チャンネルに表示
+	Dither	ディザ
+	Dither (TPDF)	ディザ (TPDF)
+	Divergence (0 = point source)	ダイバージェンス (0 = 点音源)
+	Do Not Convert Sample Rate on Import	読み込み時にサンプルレートを変換しない
+	Docked MIDI Editor	ドック表示の MIDI エディター
+	Double Edit	編集範囲を 2 倍にする
+	Double-Click Selects Automation Breakpoints	ダブルクリックでオートメーションのブレークポイントを選択
+	Double-Clicking a MIDI Clip Opens	MIDI クリップのダブルクリックで開く先
+	Double-Clicking an Audio Clip Opens	オーディオクリップのダブルクリックで開く先
+	Double-click to import audio/MIDI at the insertion point or open a session.	ダブルクリックすると挿入位置にオーディオ/MIDI を読み込むか、セッションを開きます。
+	Download failed: {}	ダウンロードに失敗しました: {}
+	Downmix to Surrounds	サラウンドへダウンミックス
+	Drag to change the tempo (Shift: fine steps), or click to type it	ドラッグでテンポを変更 (Shift: 微調整)、クリックで直接入力
+	Drive	ドライブ
+	Drop an audio file here	ここにオーディオファイルをドロップ
+	Drop an audio file on this window	このウィンドウにオーディオファイルをドロップ
+	Dropped Video Frame Indicator	ビデオフレームドロップ表示
+	Drum Synth	ドラムシンセ
+	Drums	ドラム
+	Dual-licensed MIT OR Apache-2.0. Made with Rust and egui.	MIT または Apache-2.0 のデュアルライセンス。Rust と egui で作成。
+	Duplicate Dolby Atmos Plugin Automation to Pan Automation	Dolby Atmos プラグインのオートメーションをパンオートメーションに複製
+	Duplicate Pan Automation to Dolby Atmos Plugin Automation	パンオートメーションを Dolby Atmos プラグインのオートメーションに複製
+	Duplicate Playlist	プレイリストを複製
+	Duplicate and Extend Edit	編集範囲を複製して拡張
+	Duplicate of Main Playlist	メインプレイリストの複製
+	Duplicate...	複製...
+	Duration %	長さ %
+	Dyn3 Compressor/Limiter	Dyn3 コンプレッサー/リミッター
+	Dyn3 De-Esser	Dyn3 ディエッサー
+	Dyn3 Expander/Gate	Dyn3 エキスパンダー/ゲート
+	Dynamic Transport	ダイナミックトランスポート
+	Dynamic Transport Follows Selection During Playback	再生中にダイナミックトランスポートを選択範囲に追従
+	EQ	EQ
+	EQ 1-Band	EQ 1 バンド
+	EQ 7-Band	EQ 7 バンド
+	EQ Curve	EQ カーブ
+	EQ and Dynamics Cycling Starts at Insert	EQ とダイナミクスの切り替え開始インサート
+	EQ1	EQ1
+	EQ3 1-Band	EQ3 1 バンド
+	EQ3 7-Band	EQ3 7 バンド
+	EQ7	EQ7
+	Edit Insertion Follows Scrub and Shuttle	編集カーソルをスクラブとシャトルに追従
+	Edit Lock/Unlock	編集ロック/ロック解除
+	Edit Memory Location	メモリロケーションを編集
+	Edit Mode	編集モード
+	Edit Note	ノートを編集
+	Edit Parameters…	パラメーターを編集…
+	Edit Selection Follows Clip List Selection	編集選択をクリップ一覧の選択に追従
+	Edit Tool	編集ツール
+	Edit Window Default Length	編集ウィンドウの既定の長さ
+	Edit Window Follows Banking	編集ウィンドウをバンク移動に追従
+	Edit Window Follows Selection	編集ウィンドウを選択範囲に追従
+	Edit Window Scrolling	編集ウィンドウのスクロール
+	Edit Window Views	編集ウィンドウの表示項目
+	Edit group	編集グループ
+	Edit/Tool Mode Keyboard Lock	編集/ツールモードのキーボードロック
+	Elastic Audio	エラスティックオーディオ
+	Elastic Properties	エラスティックプロパティ
+	Elevation (height speakers)	エレベーション (高さスピーカー)
+	Eleven Lite	Eleven Lite
+	Enable Analog Console Processing in New Sessions	新規セッションでアナログコンソール処理を有効にする
+	Enable Automation in Record	録音中のオートメーションを有効にする
+	Enable DSP Mode for Record-Armed or Input-Monitored Tracks	録音待機中または入力モニター中のトラックで DSP モードを有効にする
+	Enable Elastic Audio on New Tracks	新規トラックでエラスティックオーディオを有効にする
+	Enable GPU Processing	GPU 処理を有効にする
+	Enable Session File Auto Backup	セッションファイルの自動バックアップを有効にする
+	Enable Track Notes Dialog	トラックメモダイアログを有効にする
+	Enabled parameters	有効なパラメーター
+	End	終了
+	End tempo (BPM)	終了テンポ (BPM)
+	End to Fill Selection	末尾を選択範囲に合わせて埋める
+	End to Insertion	末尾を挿入位置に合わせる
+	English	英語
+	Equal Power	等パワー
+	Event	イベント
+	Expanded	展開済み
+	Expanded Sends	展開センド
+	Expanded folder. Clips are shown on their tracks.	展開されたフォルダー。クリップは各トラック上に表示されます。
+	Expander/Gate	エキスパンダー/ゲート
+	Expander/Gate Only	エキスパンダー/ゲートのみ
+	Exponential	指数
+	Export Clip Groups...	クリップグループを書き出し...
+	Export Clips as Files...	クリップをファイルとして書き出し...
+	Export — MIDI	書き出し — MIDI
+	Export — MusicXML	書き出し — MusicXML
+	Export — Selected Tracks as New Session	書き出し — 選択トラックを新規セッションへ
+	Exported {} clip(s) to {}	{} 個のクリップを {} に書き出しました
+	Extend	拡張
+	Extend Edit Down	編集選択を下へ拡張
+	Extend Edit Down to Members	編集選択をメンバーまで下へ拡張
+	Extend Edit Selection To Marker Lane Above	編集選択を上のマーカーレーンまで拡張
+	Extend Edit Selection To Marker Lane Below	編集選択を下のマーカーレーンまで拡張
+	Extend Edit Up	編集選択を上へ拡張
+	Extend Edit Up to Members	編集選択をメンバーまで上へ拡張
+	External Timecode Offset...	外部タイムコードオフセット...
+	Extract Chords from Selection	選択範囲からコードを抽出
+	Extract MIDI to New Track	MIDI を新規トラックに抽出
+	Factory Default	工場出荷時設定
+	Fade to End	末尾までフェード
+	Fade to Start	先頭までフェード
+	Fades	フェード
+	Fades Dialog Preview Post-Roll	フェードダイアログのプレビューポストロール
+	Fades Dialog Preview Pre-Roll	フェードダイアログのプレビュープリロール
+	Fast Forward	早送り
+	Feedback	フィードバック
+	Feet+Frames	フィート+フレーム
+	File path	ファイルパス
+	File — Print Score	ファイル — 楽譜を印刷
+	File — Save As Template	ファイル — テンプレートとして保存
+	Fill Gaps with Room Tone	隙間をルームトーンで埋める
+	Fill Window With Session	セッションをウィンドウ全体に合わせる
+	Fill window with session (Alt+A)	セッションをウィンドウ全体に合わせる (Alt+A)
+	Fills the selection on the selected tracks with a new clip.	選択トラックの選択範囲を新しいクリップで埋めます。
+	Filter Attack	フィルターアタック
+	Filter Decay	フィルターディケイ
+	Filter Env	フィルターエンベロープ
+	Filter Release	フィルターリリース
+	Filter Sustain	フィルターサステイン
+	Find Talent	演者を探す
+	Fine	微調整
+	Fine Tune	ファインチューン
+	Finish or cancel the bounce first	先にバウンスを完了するかキャンセルしてください
+	First Invite Shares All Tracks	最初の招待で全トラックを共有
+	First clip: {}	最初のクリップ: {}
+	Fit To	合わせる対象
+	Fit to Window	ウィンドウに合わせる
+	Flanger	フランジャー
+	Flatten Performance...	演奏を統合...
+	Folder Lines	フォルダーのライン
+	Folder path	フォルダーパス
+	Follow Main Time Scale	メインタイムスケールに追従
+	Follow Session Settings	セッション設定に追従
+	Format Time	時間の書式
+	Freeze	フリーズ
+	Freq	周波数
+	FreqShft	FreqShft
+	Frequency Shifter	フリーケンシーシフター
+	From {start} to {end}.	{start} から {end} まで。
+	Function Tool Tips	機能ツールチップ
+	G major	G メジャー
+	GRID	グリッド
+	GROUPS	グループ
+	Gain	ゲイン
+	Gain Reduction Meter Type	ゲインリダクションメーターの種類
+	Gate	ゲート
+	Gate Range	ゲートレンジ
+	Gate Release	ゲートリリース
+	Gate Thresh	ゲートスレッショルド
+	General Color	基本カラー
+	Get Info...	情報を見る...
+	Glide	グライド
+	Glide Pan Only	パンのみグライド
+	Glide to All Enabled	有効な全項目にグライド
+	Glide to Current	現在の値へグライド
+	Global MIDI Playback Offset	全体の MIDI 再生オフセット
+	Go to End	末尾へ移動
+	Go to End (End)	末尾へ移動 (End)
+	Go to Next Marker	次のマーカーへ移動
+	Go to Previous Marker	前のマーカーへ移動
+	Grab bag	その他の項目
+	Grabber	グラバー
+	Grid Value	グリッド値
+	Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes	グリッドモード ({fkey}、再押下で相対グリッド)。他モードでは Shift+クリックでグリッドにスナップ
+	Group for {}	{} のグループ
+	Group...	グループ...
+	HEAT	HEAT
+	HF Damping	HF ダンピング
+	HF Freq	HF 周波数
+	HF Gain	HF ゲイン
+	HF Q	HF Q
+	HMF Freq	HMF 周波数
+	HMF Gain	HMF ゲイン
+	HMF Q	HMF Q
+	HP Freq	HP 周波数
+	HP Q	HP Q
+	HPF	HPF
+	HPF Freq	HPF 周波数
+	HPF Slope	HPF スロープ
+	Half-Speed Playback	半速再生
+	Halve Edit	編集範囲を半分にする
+	Handle Length	ハンドル長
+	Hardware...	ハードウェア...
+	Harmonic	倍音
+	Heal Separation	分割を結合
+	Hide All Floating Windows	すべてのフローティングウィンドウを隠す
+	Hide Track	トラックを隠す
+	Hide automation	オートメーションを隠す
+	High Freq	高域周波数
+	High Gain	高域ゲイン
+	Highest	最高
+	Highest Key	最高キー
+	Highest Velocity	最高ベロシティ
+	Hold	ホールド
+	Horizontal Zoom	水平ズーム
+	Hz	Hz
+	I/O	I/O
+	I/O Setup	I/O 設定
+	I/O...	I/O...
+	INSERTS A-E	インサート A-E
+	INSERTS F-J	インサート F-J
+	INSTRUMENT	インストゥルメント
+	Identify Beat...	拍を検出...
+	Identify Beat: selection is	拍の検出: 選択範囲は
+	Identify Sync Point	同期ポイントを識別
+	Identify beat bars	拍を検出する小節数
+	Ignore Track Arming	トラックの録音待機を無視
+	Import Audio	オーディオを読み込み
+	Import MIDI	MIDI を読み込み
+	Import Sliced Loops as Clip Groups	スライス済みループをクリップグループとして読み込み
+	Import — Clip Groups	読み込み — クリップグループ
+	Import — Session Data	読み込み — セッションデータ
+	Import — Video	読み込み — ビデオ
+	Imported {name}	{name} を読み込みました
+	Importing {name}{more}	{name} を読み込み中{more}
+	In 1-{}	入力 1-{}
+	In {}	入力 {}
+	Include Control Changes in Undo Queue	コントロールチェンジを元に戻す履歴に含める
+	Include Sends in Trim Mode	トリムモードにセンドを含める
+	Includes alternate takes and muted clips. Refresh after editing.	別テイクとミュート済みクリップを含みます。編集後に更新してください。
+	Increase Track Height	トラックの高さを広げる
+	Infinite	無限
+	Input	入力
+	Input Monitoring	入力モニター
+	Input Quantize...	入力クオンタイズ...
+	Input Trim	入力トリム
+	Input device	入力デバイス
+	Input for {}	{} の入力
+	Input monitoring	入力モニター
+	Input monitoring for {}	{} の入力モニター
+	Input trim (dB)	入力トリム (dB)
+	Insert Plugin	プラグインをインサート
+	Insert Silence	無音を挿入
+	Insert Time...	時間を挿入...
+	Insert {} for {}	インサート {} ({})
+	Insertion Follows Playback	挿入位置を再生に追従
+	Inserts A-E	インサート A-E
+	Inserts F-J	インサート F-J
+	Inspect Clip	クリップを検査
+	Inspect Session	セッションを検査
+	Inspect Track	トラックを検査
+	Instrument	インストゥルメント
+	Instrument Track	インストゥルメントトラック
+	Instrument for {}	{} のインストゥルメント
+	Instruments	インストゥルメント
+	Integration Time	積分時間
+	Interface scale	インターフェース倍率
+	Joining a Project Downloads All Shared Tracks	プロジェクト参加時に共有トラックをすべてダウンロード
+	K-12	K-12
+	K-14	K-14
+	K-20	K-20
+	Keep Most Recent Session Backups	保持する最新セッションバックアップ数
+	Keep Unused Folders on Session Close	セッションを閉じる際に未使用フォルダーを保持
+	Key	キー
+	Key Signature	調号
+	Key Signature Staff	調号譜表
+	Key Tracking	キートラッキング
+	Keyboard Focus	キーボードフォーカス
+	Keyboard Shortcuts...	キーボードショートカット...
+	Kick Decay	キックディケイ
+	Kick Tune	キックチューン
+	Knee	ニー
+	LCR	LCR
+	LCRS	LCRS
+	LF Freq	LF 周波数
+	LF Gain	LF ゲイン
+	LF Q	LF Q
+	LMF Freq	LMF 周波数
+	LMF Gain	LMF ゲイン
+	LMF Q	LMF Q
+	LP Freq	LP 周波数
+	LP Q	LP Q
+	LPF	LPF
+	LPF Freq	LPF 周波数
+	LPF Slope	LPF スロープ
+	Latch	ラッチ
+	Latch Audio Tracks	オーディオトラックをラッチ
+	Latch Fast Forward and Rewind	早送りと巻き戻しをラッチ
+	Latch Switch Controls in Touch Mode	タッチモードでスイッチ操作をラッチ
+	Latch Until Next Event	次のイベントまでラッチ
+	Layered Editing	レイヤー編集
+	Learn	ラーン
+	Legato	レガート
+	Length ratio	長さの比率
+	Levels of Undo	取り消し回数
+	Limit	リミット
+	Linear Extended	リニア拡張
+	Linear...	リニア...
+	Link Object and Audio Recording	オブジェクト録音とオーディオ録音をリンク
+	Link Record and Play Faders	録音フェーダーと再生フェーダーをリンク
+	Link Timeline and Edit Selection	タイムラインと編集選択をリンク
+	Link Track and Edit Selection	トラックと編集選択をリンク
+	Link to Tempo	テンポにリンク
+	Linked Systems	リンクシステム
+	List CLAP Plugins	CLAP プラグイン一覧
+	List Commands	コマンド一覧
+	List MIDI Notes	MIDI ノート一覧
+	List Plugins	プラグイン一覧
+	List VST3 Plugins	VST3 プラグイン一覧
+	Listen	リッスン
+	Live Peak	ライブピーク
+	Live RMS	ライブ RMS
+	Lo-Fi	Lo-Fi
+	LoFi	LoFi
+	Load Sampler Sample	サンプラーのサンプルを読み込み
+	Load Sample…	サンプルを読み込み…
+	Load Track Preset	トラックプリセットを読み込み
+	Load and edit sounds in the plugin's own editor.	プラグイン独自のエディターでサウンドを読み込み・編集します。
+	Loading SoundCraft…	SoundCraft を読み込み中…
+	Local Waveform Cache Versions	ローカル波形キャッシュのバージョン数
+	Locate	ロケート
+	Lock File Extension	ロックファイルの拡張子
+	Logarithmic	対数
+	Logging	ログ記録
+	Lookahead	ルックアヘッド
+	Loop End	ループ終了
+	Loop Length	ループの長さ
+	Loop Playback	ループ再生
+	Loop Playback (Cmd+Shift+L)	ループ再生 (Cmd+Shift+L)
+	Loop Rec	ループ録音
+	Loop Record	ループ録音
+	Loop Start	ループ開始
+	Loop Until End of Session or Next Clip	セッション末尾または次のクリップまでループ
+	Loop-recorded {} take(s)	{} テイクをループ録音しました
+	Loop...	ループ...
+	Low Cut	ローカット
+	Low Freq	低域周波数
+	Low Gain	低域ゲイン
+	Low Latency Monitoring	低レイテンシーモニター
+	Lower Dock	下部ドック
+	Lower Gain	下部ゲイン
+	Lower Solo	下部ソロ
+	Lowest Key	最低キー
+	Lowest Velocity	最低ベロシティ
+	MEMORY LOCATIONS	メモリロケーション
+	MF Freq	MF 周波数
+	MF Gain	MF ゲイン
+	MF Q	MF Q
+	MIDI	MIDI
+	MIDI / Score Editor Display	MIDI / 楽譜エディター表示
+	MIDI Beat Clock	MIDI ビートクロック
+	MIDI Beat Clock...	MIDI ビートクロック...
+	MIDI Controls	MIDI コントロール
+	MIDI EDITOR	MIDI エディター
+	MIDI Editor	MIDI エディター
+	MIDI Editors	MIDI エディター
+	MIDI Editors to Back	MIDI エディターを背面へ
+	MIDI Editors to Front	MIDI エディターを前面へ
+	MIDI Event List	MIDI イベントリスト
+	MIDI Input Devices...	MIDI 入力デバイス...
+	MIDI Input Display	MIDI 入力表示
+	MIDI Input Filter...	MIDI 入力フィルター...
+	MIDI Input Monitoring Follows Selected Track	MIDI 入力モニターを選択トラックに追従
+	MIDI Keyboard	MIDI キーボード
+	MIDI Live Mode	MIDI ライブモード
+	MIDI Merge	MIDI マージ
+	MIDI Merge Release Mode	MIDI マージ解除モード
+	MIDI Note 60	MIDI ノート 60
+	MIDI Note Color Shows Velocity	MIDI ノートの色でベロシティを表示
+	MIDI Notes and Controllers	MIDI ノートとコントローラー
+	MIDI Operations	MIDI 操作
+	MIDI Operations Window	MIDI 操作ウィンドウ
+	MIDI Real-Time Properties	MIDI リアルタイムプロパティ
+	MIDI Studio...	MIDI スタジオ...
+	MIDI Thru	MIDI スルー
+	MIDI Timecode	MIDI タイムコード
+	MIDI Track	MIDI トラック
+	MIDI Track Offsets	MIDI トラックオフセット
+	MIDI in: all	MIDI 入力: すべて
+	MIDI input	MIDI 入力
+	MIDI input was dropped during the take: it is incomplete, and notes held at that point end there	テイク中に MIDI 入力が欠落しました。録音は不完全で、その時点で押されていたノートはそこで終了します
+	MIDI...	MIDI...
+	Machine Chases Memory Location	マシンをメモリロケーションに追従
+	Machine Control	マシンコントロール
+	Machine Cues Intelligently	マシンをスマートにキュー出し
+	Machine Follows Edit Insertion and Scrub	マシンを編集カーソルとスクラブに追従
+	Machine Track Arming	マシンのトラックアーム
+	Machine Track Arming Profiles...	マシンのトラックアームプロファイル...
+	Main Counter	メインカウンター
+	Main Output Format	メイン出力フォーマット
+	Main output	メイン出力
+	Main output: {}	メイン出力: {}
+	Make Inactive	非アクティブにする
+	Makeup	メイクアップ
+	Manual	手動
+	Manual Trigger	手動トリガー
+	Manually	手動で
+	Marker Colors	マーカーの色
+	Marker Controls	マーカーコントロール
+	Marker Displays	マーカー表示
+	Marker Target Follows First Selected Track	マーカー対象を最初の選択トラックに追従
+	Markers	マーカー
+	Markers 2	マーカー 2
+	Markers 3	マーカー 3
+	Markers 4	マーカー 4
+	Markers 5	マーカー 5
+	Markers Follow Edit	マーカーを編集に追従
+	Master Fader	マスターフェーダー
+	Master Meters	マスターメーター
+	Max	最大
+	Maxim	Maxim
+	Maximizer	マキシマイザー
+	Melodyne	Melodyne
+	Memory Locations	メモリロケーション
+	Merge MIDI	MIDI を結合
+	Merge Markers	マーカーを結合
+	Messages	メッセージ
+	Metadata Inspector	メタデータインスペクター
+	Meter	メーター
+	Meter Type	メーターの種類
+	Meter denominator	拍子の分母
+	Meter numerator	拍子の分子
+	Metering	メータリング
+	Meters and Faders	メーターとフェーダー
+	Mic Preamps	マイクプリアンプ
+	Mid Freq	中域周波数
+	Mid Gain	中域ゲイン
+	Mid Q	中域 Q
+	Middle C	中央 C
+	Min strip duration ms	最小ストリップ時間 (ms)
+	Min:Secs	分:秒
+	Minimal	最小
+	Minimum Sync Delay	最小同期ディレイ
+	Mirrored MIDI Editing	ミラー MIDI 編集
+	Miscellaneous	その他
+	Mix	ミックス
+	Mix Window Follows Banking	ミックスウィンドウをバンク移動に追従
+	Mix Window Follows Selection	ミックスウィンドウを選択範囲に追従
+	Mix Window View	ミックスウィンドウの表示項目
+	Mix Window Views	ミックスウィンドウの表示項目
+	Mix group	ミックスグループ
+	Mix in Separate Window	別ウィンドウでミックス
+	Mixing	ミキシング
+	Mod Delay	Mod ディレイ
+	Mod Delay III	Mod ディレイ III
+	Mod Depth	モジュレーション深度
+	Mod Rate	モジュレーション速度
+	Mod Source	モジュレーションソース
+	ModDly	ModDly
+	Modify Group	グループを変更
+	Modify Group…	グループを変更…
+	Modulation	モジュレーション
+	Momentary	モーメンタリ
+	Mouse Wheel Scrolling Snaps to Track	マウスホイールスクロールをトラックにスナップ
+	Move Clips	クリップを移動
+	Move Edit Left	編集選択を左へ移動
+	Move Edit Right	編集選択を右へ移動
+	Move Edit Selection To Marker Lane Above	編集選択を上のマーカーレーンへ移動
+	Move Edit Selection To Marker Lane Below	編集選択を下のマーカーレーンへ移動
+	Move Insert	インサートを移動
+	Move Notes	ノートを移動
+	Move Selection to...	選択範囲を移動...
+	Move Song Start...	曲の開始位置を移動...
+	Move Track	トラックを移動
+	Move to Folder	フォルダーへ移動
+	Move to New Folder...	新規フォルダーへ移動...
+	Movies	ムービー
+	MusicXML	MusicXML
+	MusicXML...	MusicXML...
+	Mute	ミュート
+	Mute Record-Armed Tracks While Stopped	停止中は録音待機トラックをミュート
+	Mute Sends	センドをミュート
+	Mute for {}	{} のミュート
+	Mute send	センドをミュート
+	Name Dialog	名前ダイアログ
+	Narrow Mix	幅狭ミックス
+	New Bus	新規バス
+	New Configuration	新規構成
+	New Configuration...	新規構成...
+	New Configuration…	新規構成…
+	New Group…	新規グループ…
+	New MIDI Clip	新規 MIDI クリップ
+	New Memory Location	新規メモリ位置
+	New Playlist	新規プレイリスト
+	New Session	新規セッション
+	New Session 5.x to 7.x/9.x	新規セッション 5.x → 7.x/9.x
+	New Session 7.x/9.x to 5.x	新規セッション 7.x/9.x → 5.x
+	New Session Fold Down	新規セッションのフォールドダウン
+	New Session Includes LFE in Fold Down	新規セッションのフォールドダウンに LFE を含める
+	New Session Surround to Stereo	新規セッションのサラウンド → ステレオ変換
+	New Tracks	新規トラック
+	New Tracks Are Shared	新規トラックを共有
+	New Tracks Default to Tick Timebase	新規トラックの既定をティックタイムベースにする
+	New Tracks…	新規トラック…
+	New Tracks… ({})	新規トラック… ({})
+	New...	新規...
+	No Audio Units found	Audio Units が見つかりません
+	No CLAP plugins found	CLAP プラグインが見つかりません
+	No Change	変更なし
+	No Files	ファイルなし
+	No MIDI input device found	MIDI 入力デバイスが見つかりません
+	No Recent Sessions	最近のセッションはありません
+	No Scrolling	スクロールなし
+	No Time	時間なし
+	No VST3 plugins found	VST3 プラグインが見つかりません
+	No Video track — File › Import › Video…	ビデオトラックがありません — ファイル › 読み込み › ビデオ…
+	No audio input: {e}	オーディオ入力がありません: {e}
+	No background tasks are running.	実行中のバックグラウンドタスクはありません。
+	No contributor data was built into this copy.	このビルドには貢献者データが組み込まれていません。
+	No engine	エンジンなし
+	No matches	一致なし
+	No model credits were built into this copy.	このビルドにはモデルクレジットが組み込まれていません。
+	No object tracks. Use the Object view in the Mix window to route tracks as objects.	オブジェクトトラックがありません。ミックスウィンドウのオブジェクトビューで、トラックをオブジェクトとしてルーティングしてください。
+	No parameters.	パラメーターはありません。
+	No sample	サンプルなし
+	No track is record-enabled: click the R button on the track to record.	録音待機のトラックがありません。録音するには、トラックの R ボタンをクリックしてください。
+	Noise Burst Peak Protection	ノイズバーストピーク保護
+	Noise Shaping	ノイズシェーピング
+	Non-Linear Device	非線形デバイス
+	Non-Linear Transport Error Suppression	非線形トランスポートエラー抑制
+	Non-destructive, applied at playback to the selected MIDI tracks.	非破壊で、選択した MIDI トラックの再生時に適用されます。
+	Normalize	ノーマライズ
+	Normalize to -0.1 dBFS	-0.1 dBFS にノーマライズ
+	Not available yet.	まだ利用できません。
+	Notation view of the MIDI clip; edit notes in the MIDI Editor or Event List.	MIDI クリップの譜面表示です。ノートの編集は MIDI エディターまたはイベントリストで行います。
+	Note	ノート
+	Note Display	ノート表示
+	Note velocity	ノートベロシティ
+	Nothing to record on yet: add a track with Track › New…, then click its R button.	録音できるトラックがありません。「トラック › 新規…」でトラックを追加し、R ボタンをクリックしてください。
+	Nothing was recorded: the record-enabled tracks received no input	録音されませんでした。録音待機のトラックに入力がありませんでした。
+	Nudge	ナッジ
+	Nudge Clip Gain Down	クリップゲインをナッジで下げる
+	Nudge Clip Gain Up	クリップゲインをナッジで上げる
+	Nudge Value	ナッジ値
+	Number Keys 1–5 Control	数字キー 1–5 の割り当て
+	Number of Loops	ループ回数
+	Number of Places	桁数
+	Numeric Keypad	テンキー
+	OBJECT	オブジェクト
+	Object / Bed	オブジェクト / ベッド
+	Offline Processing	オフライン処理
+	On Exiting Trim Mode	トリムモード終了時
+	On Grid	グリッド上
+	Online Recording Starts	オンライン録音の開始条件
+	Only During Playback	再生中のみ
+	Open Hat Decay	オープンハイハット減衰
+	Open Plugin Editor	プラグインエディターを開く
+	Open Session	セッションを開く
+	Open Session...	セッションを開く...
+	Open Unresourced DSP Plugins as Native	リソース不足の DSP プラグインをネイティブで開く
+	Open folder	フォルダーを開く
+	Open/Close Folder	フォルダーを開閉
+	Opened {name}	{name} を開きました
+	Opened {name} ({missing} missing media)	{name} を開きました (メディア {missing} 件が見つかりません)
+	Operation	操作
+	Organize Plugin Menus By	プラグインメニューの分類方法
+	Organize Track I/O Menus By	トラック I/O メニューの分類方法
+	Original Time Stamp	元のタイムスタンプ
+	Original Track Height While Pinned	ピン留め中の元トラック高さ
+	Osc 2 Detune	Osc 2 デチューン
+	Osc 2 Pitch	Osc 2 ピッチ
+	Osc Mix	Osc ミックス
+	Other Displays	その他の表示
+	Out 1-2	出力 1-2
+	Outlines	アウトライン
+	Output Meters	出力メーター
+	Output device	出力デバイス
+	Output for {}	{} の出力
+	Output window	出力ウィンドウ
+	Outputs	出力
+	Overlap Shadows	重複部分の影
+	Overlapped Crossfades	クロスフェードの重複
+	Overwrite Indicator	上書きインジケーター
+	PFL (Pre Fader Listen)	PFL (プリフェーダーリッスン)
+	PPM BBC	PPM BBC
+	PPM DIN	PPM DIN
+	PPM Digital	PPM Digital
+	PPM EBU	PPM EBU
+	PPM Nordic	PPM Nordic
+	PREAMP	プリアンプ
+	Pan	パン
+	Pan Automation	パンオートメーション
+	Panel layout could not be restored: {error}	パネルレイアウトを復元できませんでした: {error}
+	Panel move was not applied: {error}	パネルの移動を適用できませんでした: {error}
+	Panel windows could not be arranged: {error}	パネルウィンドウを整列できませんでした: {error}
+	Parabolic...	放物線...
+	Parallel Task Optimization	並列タスク最適化
+	Parent folder	親フォルダー
+	Parity Report	パリティレポート
+	Paste Clip Effects	クリップエフェクトを貼り付け
+	Paste Clip Gain	クリップゲインを貼り付け
+	Peak	ピーク
+	Peak / Clip	ピーク / クリップ
+	Peak Hold	ピークホールド
+	Peak dB	ピーク dB
+	Pencil Resolution for Controller Data	コントローラーデータの鉛筆解像度
+	Peripherals...	周辺機器...
+	Personalize the Experience	操作性のカスタマイズ
+	Phase Invert	位相反転
+	Phaser	フェイザー
+	Pin Track	トラックをピン留め
+	Pinned Tracks	ピン留めトラック
+	Pitch	ピッチ
+	Pitch II	Pitch II
+	Pitch Shift	ピッチシフト
+	Pitch Shift Legacy	ピッチシフト (レガシー)
+	Pitch Shifter	ピッチシフター
+	Place Audio File	オーディオファイルを配置
+	Place on New Track	新規トラックに配置
+	Place on Selected Track	選択トラックに配置
+	Plate	プレート
+	Plate Reverb	プレートリバーブ
+	Play (Space)	再生 (Space)
+	Play Edit	編集範囲を再生
+	Play Start Follows Timeline Selection	再生開始位置をタイムライン選択に追従
+	Play Start Latency	再生開始レイテンシー
+	Play Timeline	タイムラインを再生
+	Play/Stop	再生/停止
+	Playback Engine	再生エンジン
+	Playback Engine...	再生エンジン...
+	Playback stopped: {cause} {then}	再生を停止しました: {cause} {then}
+	Playlists	プレイリスト
+	Plugin Automation	プラグインオートメーション
+	Plugin Controls Default to Auto-Enabled	プラグインの操作項目を既定で自動有効化
+	Polyphonic	ポリフォニック
+	Portuguese (Brazil)	ポルトガル語 (ブラジル)
+	Post-Roll Amount	ポストロール量
+	Post-roll	ポストロール
+	Power	電源
+	Pre-Delay	プリディレイ
+	Pre-Fader Metering	プリフェーダーメーター
+	Pre-Roll Amount	プリロール量
+	Pre-fader	プリフェーダー
+	Pre-roll	プリロール
+	Pre/Post	プリ/ポスト
+	Pre/Post-Roll	プリ/ポストロール
+	Preferences...	環境設定...
+	Prepare DPE Tracks	DPE トラックを準備
+	Preserve Fades when Editing	編集時にフェードを保持
+	Preset name	プリセット名
+	Presets v	プリセット v
+	Prevent Others from Overwriting an Open Session	開いているセッションの他者による上書きを防止
+	Prevent Tearing	ティアリングを防止
+	Print Score...	スコアを印刷...
+	Priority Compressor/Limiter	優先コンプレッサー/リミッター
+	Priority Expander/Gate	優先エキスパンダー/ゲート
+	Pro Tools Projects	Pro Tools プロジェクト
+	Pro Tools Search	Pro Tools 検索
+	Processes selected clips offline	選択したクリップをオフラインで処理
+	Processes the selected clips and replaces them with rendered audio.	選択したクリップを処理し、レンダリングされたオーディオに置き換えます。
+	Processing	処理中
+	Processing State	処理状態
+	Processor	プロセッサー
+	Project...	プロジェクト...
+	Promote to Main Playlist	メインプレイリストへ昇格
+	Punch In Frame Offset	パンチインフレームオフセット
+	Punch Out Frame Offset	パンチアウトフレームオフセット
+	Punch Recording	パンチ録音
+	Punch Recording Crossfade Length	パンチ録音のクロスフェード長
+	Q	Q
+	Quad	クワッド
+	Quantize	クオンタイズ
+	Quantize strength	クオンタイズ強度
+	Quantize to Grid	グリッドにクオンタイズ
+	Quantize to the grid	グリッドにクオンタイズ
+	Quantize...	クオンタイズ...
+	QuickPunch	クイックパンチ
+	Quit	終了
+	REL GRID	相対グリッド
+	RMS	RMS
+	Randomize Marker Color Upon Creation	作成時にマーカーの色をランダム化
+	Rate	レート
+	Rate (BPM)	レート (BPM)
+	Rating	評価
+	Read	リード
+	Readout	数値表示
+	Real-Time Properties	リアルタイムプロパティ
+	Recall	呼び出し
+	Recall Memory Location	メモリ位置を呼び出し
+	Recall Memory Location at Original Track	元のトラックでメモリ位置を呼び出し
+	Receive Play Selections	再生選択範囲を受信
+	Receive Solos	ソロを受信
+	Reconnect audio device	オーディオデバイスを再接続
+	Reconnect it, then use Reconnect audio device in Setup › Playback Engine.	再接続してから、「設定 › 再生エンジン」の「オーディオデバイスを再接続」を実行してください。
+	Record	録音
+	Record (F12 or Cmd+Space)	録音 (F12 または Cmd+Space)
+	Record Enable	録音待機
+	Record Enable Buttons	録音待機ボタン
+	Record enable	録音待機
+	Record enable for {}	{} の録音待機
+	Recorded {} clip(s)	{} 個のクリップを録音しました
+	Recording at 24-bit uses {per_min:.1} MB per mono track-minute	24 ビット録音ではモノラルトラック 1 分あたり {per_min:.1} MB を使用します
+	Recording stopped: {cause} The take is kept up to there. {then}	録音を停止しました: {cause} ここまでのテイクは保持されています。{then}
+	Recording stopped: {what} The take is kept up to there. {then}	録音を停止しました: {what} ここまでのテイクは保持されています。{then}
+	Recover Unsaved Work	未保存の作業を復元
+	Recovered “{name}”, but {n} audio file(s) are missing. Save it to keep the changes.	「{name}」を復元しましたが、{n} 個のオーディオファイルが見つかりません。変更を保持するには保存してください。
+	Recovered “{name}”. Save it to keep the changes.	「{name}」を復元しました。変更を保持するには保存してください。
+	Recti-Fi	Recti-Fi
+	Rectified	整流済み
+	Rectifier	整流器
+	Rectify	整流
+	Redo {l}	{l} をやり直し
+	Reduce Visual Effects	視覚効果を減らす
+	Reduce motion	モーションを減らす
+	Reduce visual effects	視覚効果を減らす
+	Refresh Report	レポートを更新
+	Refresh devices	デバイスを更新
+	Regroup	再グループ化
+	Release	リリース
+	Remote Mode	リモートモード
+	Remove Duplicate Notes	重複ノートを削除
+	Remove Edit from Bottom	下部から編集を削除
+	Remove Edit from Top	上部から編集を削除
+	Remove Insert	インサートを削除
+	Remove Pitch Shift	ピッチシフトを削除
+	Remove Range Selection after Opening a MIDI or Score Editor	MIDI またはスコアエディターを開いた後に範囲選択を解除
+	Remove Range Selection after Zooming In	拡大後に範囲選択を解除
+	Remove Send	センドを削除
+	Remove Sync Point	同期ポイントを削除
+	Remove Tempo Change	テンポ変更を削除
+	Remove Warp	ワープを削除
+	Remove configuration	構成を削除
+	Remove deletes the loop iterations and keeps the source clip. Flatten keeps each loop iteration as its own clip.	削除ではループの繰り返し部分を消去し、元のクリップを残します。フラット化では各繰り返し部分を個別のクリップとして保持します。
+	Remove from Folder	フォルダーから取り除く
+	Remove send	センドを削除
+	Remove this row	この行を削除
+	Remove {what} from the session?	「{what}」をセッションから削除しますか?
+	Rename Clip	クリップ名を変更
+	Rename Marker	マーカー名を変更
+	Rename Selected Clips	選択クリップの名前を変更
+	Rename Track	トラック名を変更
+	Rename bus…	バス名を変更…
+	Rename...	名前を変更...
+	Render	レンダリング
+	Render Clip Gain	クリップゲインをレンダリング
+	Rendered File Bit Depth	レンダリングファイルのビット深度
+	Renderer	レンダラー
+	Renders and AudioSuite processes run to completion before returning.	レンダリングと AudioSuite 処理は、完了するまで待機してから制御を返します。
+	Renumber Bars...	小節番号を振り直す...
+	Reopen the audio devices with these settings	これらの設定でオーディオデバイスを開き直す
+	Repeat to Fill Selection	選択範囲を埋めるまで繰り返し
+	Repeat...	繰り返し...
+	Report a problem	問題を報告
+	Reserve Voices for Preview in Context	コンテキスト内プレビュー用にボイスを確保
+	Reset Advanced Meter Settings	詳細メーター設定をリセット
+	Reset Edit Settings	編集設定をリセット
+	Reset Logging	ログ設定をリセット
+	Reset Panel Layout	パネルレイアウトをリセット
+	Reset “Don’t Show This Again” Settings	「今後表示しない」の設定をリセット
+	Resonance	レゾナンス
+	Restore Last Selection	前回の選択範囲を復元
+	Restore Performance...	パフォーマンスを復元...
+	Retrospective Record	レトロスペクティブ録音
+	Return to Zero	先頭に戻る
+	Return to Zero (Home)	先頭に戻る (Home)
+	Reverb	リバーブ
+	Revert Session to Saved...	セッションを保存時の状態に戻す...
+	Revert to Saved	保存時の状態に戻す
+	Revert “{name}” to its last saved version?	「{name}」を最後に保存された状態に戻しますか?
+	Rewind	巻き戻し
+	Ring Modulator	リングモジュレーター
+	RingMod	リングモッド
+	Room	ルーム
+	Room Reverb	ルームリバーブ
+	Room Tone	ルームトーン
+	Root Note	ルートノート
+	Route as an immersive object or to the bed	イマーシブオブジェクトまたはベッドへルーティング
+	Routing Coefficients	ルーティング係数
+	Routing Folder Track	ルーティングフォルダートラック
+	Ruler Lane Color	ルーラーレーンの色
+	Ruler Lines	ルーラーの線
+	S-Curve	S カーブ
+	S-Curve...	S カーブ...
+	SC HPF	SC HPF
+	SC HPF Freq	SC HPF 周波数
+	SENDS A-E	センド A-E
+	SENDS F-J	センド F-J
+	SHUFFLE	シャッフル
+	SIP (Solo In Place)	SIP (ソロインプレイス)
+	SLIP	スリップ
+	SPOT	スポット
+	Sample Peak	サンプルピーク
+	Sample Rate	サンプルレート
+	Sample Rate Conversion Quality	サンプルレート変換品質
+	Sample Start	サンプル開始位置
+	Sample rate	サンプルレート
+	Sampler	サンプラー
+	Samples	サンプル
+	SansAmp PSA-1	SansAmp PSA-1
+	Satur	サチュレーター
+	Saturator	サチュレーター
+	Save As Template...	テンプレートとして保存...
+	Save Logs	ログを保存
+	Save Session	セッションを保存
+	Save Session As	セッションに名前を付けて保存
+	Save Session As...	セッションに名前を付けて保存...
+	Save Session Copy In...	セッションのコピーを保存...
+	Save Track Preset...	トラックプリセットを保存...
+	Save changes to “{name}” before closing?	閉じる前に「{name}」の変更を保存しますか?
+	Saved preset {clean}	プリセット {clean} を保存しました
+	Scale...	スケール...
+	Scan CLAP	CLAP をスキャン
+	Scan VST3	VST3 をスキャン
+	Scene And Take	シーンとテイク
+	Sci-Fi	SF
+	Score Editor	スコアエディター
+	Score Setup	スコア設定
+	Score Setup...	スコア設定...
+	Score composer	スコアの作曲者
+	Score title	スコアのタイトル
+	Scroll Into View	表示範囲内へスクロール
+	Scroll Timeline	タイムラインをスクロール
+	Scroll to Track Banks Controllers	トラックへスクロール時にコントローラーをバンク切り替え
+	Scroll to Track...	トラックへスクロール...
+	Scrubber	スクラバー
+	Search buses…	バスを検索…
+	Search commands…	コマンドを検索…
+	Search inputs…	入力を検索…
+	Search instruments…	インストゥルメントを検索…
+	Search outputs…	出力を検索…
+	Search plugins…	プラグインを検索…
+	Select Playlist	プレイリストを選択
+	Select Tracks in Group	グループ内のトラックを選択
+	Select a MIDI clip (or a MIDI track) to edit its notes.	ノートを編集するには、MIDI クリップ (または MIDI トラック) を選択してください。
+	Select a MIDI clip or MIDI track.	MIDI クリップまたは MIDI トラックを選択してください。
+	Select a MIDI clip.	MIDI クリップを選択してください。
+	Select an audio clip.	オーディオクリップを選択してください。
+	Select an instrument track	インストゥルメントトラックを選択
+	Select/Split Notes...	ノートの選択/分割...
+	Selected Tracks as New AAF/OMF...	選択トラックを新規 AAF/OMF として作成...
+	Selected Tracks as New Media Composer Compatible Session...	選択トラックを新規 Media Composer 互換セッションとして作成...
+	Selected Tracks as New Session...	選択トラックを新規セッションとして作成...
+	Selector	セレクター
+	Semitones	半音
+	Send A	センド A
+	Send B	センド B
+	Send C	センド C
+	Send D	センド D
+	Send E	センド E
+	Send F	センド F
+	Send Fully Overlapped Clips to a Playlist While Editing	編集時に完全に重なったクリップをプレイリストへ送る
+	Send Fully Overlapped Clips to a Playlist While Recording	録音時に完全に重なったクリップをプレイリストへ送る
+	Send G	センド G
+	Send H	センド H
+	Send I	センド I
+	Send J	センド J
+	Send Level	センドレベル
+	Send Pans Default to Follow Main Pan	センドパンを既定でメインパンに追従
+	Send To...	送り先...
+	Send level	センドレベル
+	Send level fader	センドレベルフェーダー
+	Send {which}	センド {which}
+	Send {which} level for {track}	{track} のセンド {which} レベル
+	Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · {fine_drag} or Shift-drag for fine control · Alt-click for 0 dB · right-click for options	センド {which} の送信先 {name}: {db} dB\nクリックでセンドフェーダーを表示 · 上下ドラッグで調整 · {fine_drag} または Shift+ドラッグで微調整 · Alt+クリックで 0 dB · 右クリックでオプション
+	Send {which} · Choose destination	センド {which} · 送信先を選択
+	Send {} for {}	センド {} ({})
+	Send {} · {}	センド {} · {}
+	Sends A-E	センド A-E
+	Sends Default to	センドの既定先
+	Sends F-J	センド F-J
+	Separate	分割
+	Separate Clip Operates on All Related Takes	クリップ分割を関連するすべてのテイクに適用
+	Separate Grid Settings when Zoomed In	拡大時にグリッド設定を分ける
+	Separate clips at detected beats	検出されたビート位置でクリップを分割
+	Session	セッション
+	Session Audio Health	セッションオーディオの状態
+	Session Data...	セッションデータ...
+	Session Info	セッション情報
+	Session Info as Text...	セッション情報をテキストとして書き出し...
+	Session Setup	セッション設定
+	Session comments	セッションコメント
+	Session file: {p}	セッションファイル: {p}
+	Session media: {} files, {:.1} MB in memory (32-bit float)	セッションメディア: {} ファイル、メモリ上 {:.1} MB (32 ビット浮動小数点)
+	Session rate	セッションレート
+	Session...	セッション...
+	Set Clip Effects	クリップエフェクトを設定
+	Set Edit Selection	編集選択範囲を設定
+	Set Instrument	インストゥルメントを設定
+	Set Instrument Parameter	インストゥルメントパラメーターを設定
+	Set Pan	パンを設定
+	Set Plugin Parameter	プラグインパラメーターを設定
+	Set Plugin Parameters	プラグインパラメーターを設定
+	Set Record Tracks to Input Only	録音トラックを入力のみに設定
+	Set Room Tone	ルームトーンを設定
+	Set Send Surround Pan	センドのサラウンドパンを設定
+	Set Servo Lock at Play	再生時にサーボロックを設定
+	Set Surround Pan	サラウンドパンを設定
+	Set Tempo	テンポを設定
+	Set UI State	UI 状態を設定
+	Set Video Start	ビデオ開始位置を設定
+	Set Volume	音量を設定
+	Set Zoom	ズームを設定
+	Set the session tempo from the beats	ビートからセッションのテンポを設定
+	Setup	設定
+	Shift (seconds)	シフト (秒)
+	Shift...	シフト...
+	Show / Hide...	表示 / 非表示...
+	Show Dashboard After Closing a Session	セッションを閉じた後にダッシュボードを表示
+	Show Dashboard Window at Startup	起動時にダッシュボードウィンドウを表示
+	Show Edit and Mix at once, e.g. one per monitor	編集ウィンドウとミックスウィンドウを同時に表示 (モニターごとに 1 つなど)
+	Show Grid Lines	グリッド線を表示
+	Show Insert Assignment Gain Reduction Meter	インサート割り当てのゲインリダクションメーターを表示
+	Show Marker Lane Colors in Timeline Rulers	タイムラインルーラーにマーカーレーンの色を表示
+	Show Marker Lane Colors in Tracks	トラックにマーカーレーンの色を表示
+	Show Send Assignment Level Meter	センド割り当てのレベルメーターを表示
+	Show Sound Libraries in Workspace Locations	ワークスペースの場所にサウンドライブラリを表示
+	Show Target Playlist	対象プレイリストを表示
+	Show Target Playlists after Sending a Clip Selection	クリップ選択範囲の送信後に対象プレイリストを表示
+	Show Track Gain Reduction Meter	トラックのゲインリダクションメーターを表示
+	Show grid lines	グリッド線を表示
+	Show in the Mix window	ミックスウィンドウに表示
+	Show track names	トラック名を表示
+	Show volume automation	ボリュームオートメーションを表示
+	Shuffle Lock	シャッフルロック
+	Shuffle is locked ({cmd}-click to unlock)	シャッフルはロック中です ({cmd}+クリックでロック解除)
+	Shuffle mode ({fkey}); {cmd}-click locks it out	シャッフルモード ({fkey})。{cmd}+クリックでロック
+	Shuttle	シャトル
+	Sibelius	Sibelius
+	Sibelius...	Sibelius...
+	SigGen	SigGen
+	Sign In	サインイン
+	Signal Generator	信号ジェネレーター
+	Simplified Chinese	簡体字中国語
+	Sketch to Front	スケッチを前面へ
+	Sketch...	スケッチ...
+	Slewing	スルーイング
+	Slip mode ({fkey}); Shift-click adds Snap to Grid	スリップモード ({fkey})。Shift+クリックでグリッドにスナップを追加
+	Slow Down	スローダウン
+	Smart Tool	スマートツール
+	Smart Tool (F6+F7 / F7+F8)	スマートツール (F6+F7 / F7+F8)
+	Smart Tool Fade Adjustment	スマートツールのフェード調整
+	Smooth and Thin Data after Pass	パス後にデータを平滑化・間引き
+	Snap to	スナップ先
+	Snare Decay	スネアディケイ
+	Snare Snappy	スネアスナッピー
+	Snare Tune	スネアチューン
+	Solo	ソロ
+	Solo Independent of Linked State	リンク状態に依存せずソロ
+	Solo Mode	ソロモード
+	Solo Safe	ソロセーフ
+	Solo for {}	{} のソロ
+	Some	一部
+	SoundCraft	SoundCraft
+	SoundCraft Preferences	SoundCraft 環境設定
+	SoundCraft Session	SoundCraft セッション
+	SoundCraft failed to start: {}	SoundCraft を起動できませんでした: {}
+	SoundCraft hit an internal error (see the log). Restart SoundCraft to be safe.	SoundCraft で内部エラーが発生しました (ログを確認してください)。安全のため SoundCraft を再起動してください。
+	SoundCraft hit an internal error (see the log). Your changes were autosaved: save them, then restart SoundCraft.	SoundCraft で内部エラーが発生しました (ログを確認してください)。変更は自動保存されています。保存してから SoundCraft を再起動してください。
+	SoundFlow	SoundFlow
+	Soundbase	Soundbase
+	Space Clips…	クリップの間隔を調整…
+	Speed Ramp	スピードランプ
+	Speed Up	スピードアップ
+	Splice	スプライス
+	Split into Mono	モノラルに分割
+	Spot	スポット
+	Spot mode ({fkey}); Shift-click adds Snap to Grid	スポットモード ({fkey})。Shift+クリックでグリッドにスナップを追加
+	Spot to where it was recorded	録音時の位置にスポット
+	Spread	スプレッド
+	Standard VCA Logic for Group Attributes	グループ属性に標準 VCA ロジックを使用
+	Start	開始
+	Start (ticks)	開始 (ティック)
+	Start Collaboration...	コラボレーションを開始...
+	Start from the demo session	デモセッションから開始
+	Start tempo (BPM)	開始テンポ (BPM)
+	Start to Fill Selection	開始位置から選択範囲を埋める
+	Start to Insertion	開始位置から挿入位置まで
+	Starting Number	開始番号
+	Steep Breakpoint Smoothing Time	急峻なブレークポイントの平滑化時間
+	Step Input...	ステップ入力...
+	Stereo	ステレオ
+	Stop (Space)	停止 (Space)
+	Stop at Shuttle Speed Zero	シャトル速度 0 で停止
+	Stop recording before recovering other work.	別の作業を復元する前に録音を停止してください。
+	Stop recording first	先に録音を停止してください
+	Store Plugin State	プラグインの状態を保存
+	Strength %	強さ %
+	Stretch...	ストレッチ...
+	Strip	ストリップ
+	Strip Silence	無音部分の削除
+	Strip Silence Rectangles	無音削除の矩形表示
+	Sub	サブ
+	Sub Counter	サブカウンター
+	SubHarm	SubHarm
+	SubSynth	SubSynth
+	Subharmonic	サブハーモニック
+	Subtractive Synth	減算シンセ
+	Suffix	接尾辞
+	Suppress Automation Write-To Warnings	オートメーションの書き込み先警告を非表示
+	Suppress Name Dialog when Creating New Playlists	新規プレイリスト作成時の名前ダイアログを非表示
+	Surround pan: drag the puck · double-click: front centre · Alt-drag: divergence	サラウンドパン: パックをドラッグ · ダブルクリック: フロントセンター · Alt+ドラッグ: ダイバージェンス
+	Sustain	サステイン
+	Swing %	スイング %
+	Sync Point	シンクポイント
+	Synchronization	同期
+	System Usage	システム使用状況
+	TCE Edit to Timeline Selection	タイムライン選択範囲に合わせて TCE 編集
+	TRACKS	トラック
+	TShift	TShift
+	Tab Respects Breakpoints in Automation Lanes	オートメーションレーンのブレークポイントを Tab 移動の対象にする
+	Tab to Transient	トランジェントへ Tab 移動
+	Tagged Loop Files Only	タグ付きループファイルのみ
+	Target Playlist	対象プレイリスト
+	Task Manager	タスクマネージャー
+	Tempo	テンポ
+	Tempo (BPM)	テンポ (BPM)
+	Tempo Change	テンポ変更
+	Tempo Change (BPM)	テンポ変更 (BPM)
+	Tempo Editor	テンポエディター
+	Tempo Operations	テンポ操作
+	Tempo Operations Window	テンポ操作ウィンドウ
+	Tempo Sync	テンポ同期
+	Text for naming the clips that editing makes from the selected clips:	選択したクリップの編集で作成されるクリップの名前:
+	The audio engine did not answer when the pass ended: the last MIDI notes played may be missing from the take	パス終了時にオーディオエンジンから応答がありませんでした。最後に演奏した MIDI ノートがテイクに含まれていない可能性があります。
+	The audio settings were changed outside this window; your unapplied changes were replaced.	オーディオ設定がこのウィンドウ外で変更されました。未適用の変更は置き換えられました。
+	The device allows {}–{} samples; it runs at its default buffer, {} samples.	このデバイスで指定できるのは {}–{} サンプルです。既定のバッファーサイズ ({} サンプル) で動作します。
+	The device allows {}–{} samples; it runs at its default buffer.	このデバイスで指定できるのは {}–{} サンプルです。既定のバッファーサイズで動作します。
+	The device did not take {} samples; it runs at its default buffer, {} samples.	このデバイスは {} サンプルを受け付けませんでした。既定のバッファーサイズ ({} サンプル) で動作します。
+	The device did not take {} samples; it runs at its default buffer.	このデバイスは {} サンプルを受け付けませんでした。既定のバッファーサイズで動作します。
+	The device runs at {} samples, not {}.	このデバイスは {} サンプルで動作しています ({} サンプルではありません)。
+	The device runs only at {} samples.	このデバイスは {} サンプルでのみ動作します。
+	The disk is too slow: this take has lost {lost} ms of input so far.	ディスクの書き込みが遅いため、このテイクではこれまでに {lost} ms の入力が欠落しました。
+	The mix runs in 512-sample blocks; the buffer size sets the device's own latency.	ミックスは 512 サンプル単位のブロックで処理されます。バッファーサイズはデバイス固有のレイテンシーを設定します。
+	These settings are saved as you change them; Cancel doesn't undo them.	これらの設定は変更すると即座に保存されます。キャンセルしても元に戻りません。
+	Thin	間引き
+	Thin All	すべて間引き
+	This plugin has no editor of its own, or it is not loaded	このプラグインには専用エディターがないか、読み込まれていません。
+	This preference is not available yet.	この設定はまだ利用できません。
+	Threshold dB	スレッショルド dB
+	Ticks	ティック
+	Tile Horizontal	横に並べて表示
+	Tile Vertical	縦に並べて表示
+	Time (seconds)	時間 (秒)
+	Time Compression / Expansion	タイムコンプレッション / エクスパンション
+	Time Compression Expansion	タイムコンプレッション・エクスパンション
+	Time Lock/Unlock	タイムロック/ロック解除
+	Time Mode	タイムモード
+	Time Operations	時間操作
+	Time Operations Window	時間操作ウィンドウ
+	Time Scale	タイムスケール
+	Time Shift	タイムシフト
+	Time Stretch	タイムストレッチ
+	Timebase	タイムベース
+	Timebase: samples	タイムベース: サンプル
+	Timebase: ticks	タイムベース: ティック
+	Timecode 2	タイムコード 2
+	Timecode Rate	タイムコードレート
+	Timecode burn-in	タイムコードの焼き込み
+	Timecode rate	タイムコードレート
+	Timeline Insertion and Play Start Follow Playback	タイムラインの挿入位置と再生開始位置を再生に追従
+	To Current Automation Type	現在のオートメーション種類へ
+	To File Boundaries	ファイル境界まで
+	To File End	ファイル末尾まで
+	To File Start	ファイル先頭まで
+	To Fill Selection	選択範囲を埋めるまで
+	To Selection	選択範囲まで
+	Toggle Group Active	グループの有効/無効を切り替え
+	Toggle Mix/Edit	ミックス/編集を切り替え
+	Toggle Recent Playlist	最近のプレイリストを切り替え
+	Tom Decay	タムディケイ
+	Tom Tune	タムチューン
+	Tone	トーン
+	Touch	タッチ
+	Touch Timeout	タッチタイムアウト
+	Touch/Latch	タッチ/ラッチ
+	Track	トラック
+	Track Collaboration	トラックコラボレーション
+	Track Color	トラックカラー
+	Track Comments	トラックコメント
+	Track Height	トラックの高さ
+	Track Input	トラック入力
+	Track Lane	トラックレーン
+	Track Lane Color	トラックレーンカラー
+	Track List	トラックリスト
+	Track Meters	トラックメーター
+	Track Number	トラック番号
+	Track Output	トラック出力
+	Track Position Numbers Stay with Hidden Tracks	非表示トラックにもトラック位置番号を保持
+	Track Presets	トラックプリセット
+	Track Timebase	トラックのタイムベース
+	Track Transcription Lane	トラックの文字起こしレーン
+	Track Type	トラック種別
+	Track View	トラック表示
+	Track and Master Meter Types	トラックとマスターのメーター種類
+	Track and Master Meter Types Linked	トラックとマスターのメーター種類をリンク
+	Track kind	トラック種類
+	Track options	トラックオプション
+	Track tint in the Edit window	編集ウィンドウでのトラックの色合い
+	Track view for {}	{} のトラック表示
+	Track — Save Track Preset	トラック — トラックプリセットを保存
+	TrackPunch	トラックパンチ
+	Tracks	トラック
+	Tracks and Groups	トラックとグループ
+	Tracks: {}	トラック: {}
+	Transcript	文字起こし
+	Transcription Settings...	文字起こし設定...
+	Transmit Play Selections	再生選択範囲を送信
+	Transmit Solos	ソロを送信
+	Transport	トランスポート
+	Transport Online	トランスポートオンライン
+	Transport Record Lock	トランスポート録音ロック
+	Transport Status	トランスポート状態
+	Transpose	トランスポーズ
+	Transpose...	トランスポーズ...
+	Trim	トリム
+	Trim Clip	クリップをトリム
+	Trim Playlist	プレイリストをトリム
+	Trim and Downmix	トリムとダウンミックス
+	Trim to All Enabled	有効なすべてをトリム
+	Trim to Current	現在の項目をトリム
+	Triplet	3 連符
+	Type to search preferences	入力して環境設定を検索
+	UI Customization	UI カスタマイズ
+	UI Theme	UI テーマ
+	UI frame time: {:.1} ms	UI フレーム時間: {:.1} ms
+	UNDO HISTORY	元に戻す履歴
+	Undo History	元に戻す履歴
+	Undo steps: {}	元に戻す回数: {}
+	Undo {l}	{l} を元に戻す
+	Unfreeze	フリーズ解除
+	Ungroup All	すべてのグループを解除
+	Universe	ユニバース
+	Unknown label	不明なラベル
+	Unknown vendor	不明なベンダー
+	Unloop	ループ解除
+	Unloop...	ループ解除...
+	Unsaved Changes	未保存の変更
+	Update Active Configuration	現在の構成を更新
+	Update check is not supported in the web browser.	Web ブラウザーでは更新チェックに対応していません。
+	Updated by ArtCraft Launcher.	ArtCraft Launcher により更新されました。
+	Upper Gain	アッパーゲイン
+	Upper Solo	アッパーソロ
+	Use	使用
+	Use Absolute Pan Linking	絶対パンリンクを使用
+	Use F11 for Wait for Note	ノート待機に F11 を使用
+	Use MIDI to Tap Tempo	MIDI でタップテンポを使用
+	Use Reconnect audio device in Setup › Playback Engine, or restart SoundCraft.	設定 › 再生エンジンで「オーディオデバイスを再接続」を実行するか、SoundCraft を再起動してください。
+	Use Reconnect audio device in Setup › Playback Engine.	設定 › 再生エンジンで「オーディオデバイスを再接続」を実行してください。
+	Use Separate Play and Stop Keys	再生と停止に別のキーを使用
+	User Media and Settings Location	ユーザーメディアと設定の保存場所
+	User Time Stamp	ユーザータイムスタンプ
+	User presets need the desktop app.	ユーザープリセットにはデスクトップアプリが必要です。
+	Uses the edit selection.	編集選択範囲を使用します。
+	VCA Master	VCA マスター
+	VENUE Channel Names as Track Names	VENUE チャンネル名をトラック名として使用
+	VST3	VST3
+	VU	VU
+	Value in {suffix}	{suffix} の値
+	Vari-Fi	Vari-Fi
+	Vel +10	ベロシティ +10
+	Vel −10	ベロシティ −10
+	Velocity	ベロシティ
+	Velocity +	ベロシティ +
+	Velocity Sens	ベロシティ感度
+	Version {}	バージョン {}
+	Vertical MIDI Zoom	MIDI の縦方向ズーム
+	Video Sync Offset...	ビデオ同期オフセット...
+	Video Track	ビデオトラック
+	Video Track Offline	ビデオトラックオフライン
+	Video Track Online	ビデオトラックオンライン
+	Video Universe	ビデオユニバース
+	Video...	ビデオ...
+	View Flags	表示フラグ
+	Views	表示
+	Voice for {}	{} のボイス
+	Voice: dyn plays the track, off makes it inactive	ボイス: dyn でトラックを再生し、off で非アクティブにします
+	Warnings & Dialogs	警告とダイアログ
+	Waveform	波形
+	Waveform Zoom	波形ズーム
+	Waveform zoom in (Cmd+Alt+])	波形を拡大 (Cmd+Alt+])
+	Waveforms	波形
+	Wet Solo	ウェットソロ
+	Whole File	ファイル全体
+	Whole note	全音符
+	Window Configuration List	ウィンドウ構成リスト
+	Window Configurations	ウィンドウ構成
+	Window configuration could not be restored: {error}	ウィンドウ構成を復元できませんでした: {error}
+	Without a name, the clips keep their names.	名前を指定しない場合、クリップは現在の名前を維持します。
+	Workspaces to Front	ワークスペースを前面へ
+	Write	ライト
+	Write Automation	オートメーションを書き込み
+	Write MIDI Real-Time Properties	MIDI リアルタイムプロパティを書き込み
+	Write Trim Automation	トリムオートメーションを書き込み
+	Write automation for the selected tracks:	選択したトラックにオートメーションを書き込み:
+	Write to All Enabled	有効なすべてに書き込み
+	Write to Current	現在の項目に書き込み
+	Write to Notes	ノートへ書き込み
+	X-OR (Cancels Previous Solo)	X-OR (前のソロを解除)
+	Zeros	ゼロ
+	Zoom By	ズーム倍率
+	Zoom Preset	ズームプリセット
+	Zoom Presets	ズームプリセット
+	Zoom Toggle	ズーム切り替え
+	Zoom Toggle (E)	ズーム切り替え (E)
+	Zoom Toggle Follows Edit Selection	ズーム切り替えを編集選択範囲に追従
+	Zoom in (Cmd+])	拡大 (Cmd+])
+	Zoom out (Cmd+[)	縮小 (Cmd+[)
+	Zoom preset (click to recall, Cmd-click to store)	ズームプリセット (クリックで呼び出し、Cmd+クリックで保存)
+	Zoom to Selection	選択範囲にズーム
+	Zoomer	ズームツール
+	a clip on the timeline, which is removed too.	タイムライン上のクリップ 1 件 (これも削除されます)。
+	audio	オーディオ
+	audio on	オーディオオン
+	auto {}	オート {}
+	automation filesystem access is not granted: read authority is absent: {shown_path}	自動化ファイルシステムへのアクセスが許可されていません: 読み取り権限がありません: {shown_path}
+	automation filesystem access is not granted: write authority is absent: {shown_path}	自動化ファイルシステムへのアクセスが許可されていません: 書き込み権限がありません: {shown_path}
+	automation path rejected: a link that leads nowhere: {}	自動化パスが拒否されました: リンク先が存在しません: {}
+	automation path rejected: cannot resolve {}: {e}	自動化パスが拒否されました: {} を解決できません: {e}
+	automation path rejected: outside the read root {root}: {shown_path}	自動化パスが拒否されました: 読み取りルート {root} の外にあります: {shown_path}
+	automation path rejected: outside the read roots {}: {shown_path}	自動化パスが拒否されました: 読み取りルート {} の外にあります: {shown_path}
+	automation path rejected: outside the write root {root}: {shown_path}	自動化パスが拒否されました: 書き込みルート {root} の外にあります: {shown_path}
+	automation path rejected: outside the write roots {}: {shown_path}	自動化パスが拒否されました: 書き込みルート {} の外にあります: {shown_path}
+	automation path rejected: parent traversal below a folder that doesn't exist: {}	自動化パスが拒否されました: 存在しないフォルダーより上への親ディレクトリ参照です: {}
+	automation path rejected: path is empty	自動化パスが拒否されました: パスが空です
+	automation path rejected: reserved device names are not allowed: {}	自動化パスが拒否されました: 予約済みデバイス名は使用できません: {}
+	aux	AUX
+	bar(s)	小節
+	blocks	ブロック
+	bpm	BPM
+	change meter	拍子を変更
+	change velocity	ベロシティを変更
+	clip	クリップ
+	clip_gain	クリップゲイン
+	comments	コメント
+	constant	一定
+	custom	カスタム
+	cut	カット
+	day	日
+	default buffer	既定のバッファー
+	end bpm 	終了 BPM 
+	extreme	最大
+	file	ファイル
+	fit to window	ウィンドウに合わせる
+	flatten performance	演奏を統合
+	folder	フォルダー
+	front	フロント
+	hour	時間
+	in	イン
+	insert	インサート
+	inst	インスト
+	internal error (see the log)	内部エラー (ログを確認してください)
+	invert	反転
+	is unavailable	利用できません
+	jumbo	特大
+	key:Down	下矢印
+	key:Left	左矢印
+	key:Right	右矢印
+	key:Space	Space
+	key:Up	上矢印
+	large	大
+	latch	ラッチ
+	less than a minute ago	1 分未満前
+	linear	リニア
+	make an edit selection first	先に編集選択範囲を作成してください
+	marker	マーカー
+	master	マスター
+	media offline	メディアオフライン
+	media offline: {e}	メディアオフライン: {e}
+	media offline: {why}	メディアオフライン: {why}
+	medium	中
+	micro	極小
+	midi	MIDI
+	mini	ミニ
+	minute	分
+	modified	変更済み
+	move song start	曲の開始位置を移動
+	movie missing from session	セッションにムービーが見つかりません
+	movie offline	ムービーオフライン
+	mute	ミュート
+	new	新規
+	new bus...	新規バス...
+	new mono bus	新規モノラルバス
+	new stereo bus	新規ステレオバス
+	no audio engine	オーディオエンジンがありません
+	no audio input device	オーディオ入力デバイスがありません
+	no audio track is record-enabled	録音有効なオーディオトラックがありません
+	no automation has been copied	コピーされたオートメーションがありません
+	no clip effects have been copied	コピーされたクリップエフェクトがありません
+	no clip gain has been copied	コピーされたクリップゲインがありません
+	no device (silent clock)	デバイスなし (サイレントクロック)
+	no group	グループなし
+	no input	入力なし
+	no insert	インサートなし
+	no instrument	インストゥルメントなし
+	no markers on the clipboard	クリップボードにマーカーがありません
+	no output	出力なし
+	no previous selection to restore	復元できる前の選択範囲がありません
+	no selected clip has a sync point	選択したクリップにシンクポイントがありません
+	nogrp	グループなし
+	none	なし
+	not opened: the path is not valid	開けませんでした: パスが無効です
+	notes	ノート
+	nothing is selected	何も選択されていません
+	nothing to redo	やり直す操作がありません
+	nothing to undo	元に戻す操作がありません
+	off	オフ
+	opened on first record or monitor	最初の録音またはモニター時に開く
+	pan	パン
+	parabolic	放物線
+	quantize	クオンタイズ
+	read	リード
+	recently	最近
+	regions	リージョン
+	restore performance	演奏を復元
+	s-curve	S 字カーブ
+	samples	サンプル
+	saved	保存済み
+	scale	スケール
+	score too large: over {} bytes	スコアが大きすぎます: {} バイトを超えています
+	select a clip in the Clip List	クリップリストでクリップを選択してください
+	select clips or files in the Clip List	クリップリストでクリップまたはファイルを選択してください
+	selection	選択範囲
+	send level	センドレベル
+	send mute	センドミュート
+	send pan	センドパン
+	silent clock	サイレントクロック
+	small	小
+	start bpm 	開始 BPM 
+	stop recording before changing the audio device	オーディオデバイスを変更する前に録音を停止してください
+	stopped asking for audio	オーディオの要求を停止しました
+	stretch	ストレッチ
+	the audio engine hit an internal error (see the log)	オーディオエンジンで内部エラーが発生しました (ログを確認してください)
+	the clip "{name}"	クリップ「{name}」
+	the clipboard is empty	クリップボードは空です
+	the file "{name}"	ファイル「{name}」
+	the session has no tracks	セッションにトラックがありません
+	the session has not been saved	セッションはまだ保存されていません
+	times	回
+	touch	タッチ
+	touch/latch	タッチ/ラッチ
+	transpose	トランスポーズ
+	trim	トリム
+	unsaved changes	未保存の変更
+	unsaved changes and an unfinished recording	未保存の変更と未完了の録音
+	vca	VCA
+	video	ビデオ
+	volume	ボリューム
+	waveform	波形
+	write	ライト
+	{bars} bars	{bars} 小節
+	{b}-bit	{b} ビット
+	{clips} and {files}	{clips} と {files}
+	{name} (not connected)	{name} (未接続)
+	{name} clip preview	{name} クリッププレビュー
+	{name} loaded into the sampler	{name} をサンプラーに読み込みました
+	{name} on {track} put out invalid audio, so it is bypassed until playback stops or starts again.	{track} の {name} が無効なオーディオを出力したため、再生の停止または再開までバイパスされます。
+	{name} send level	{name} センドレベル
+	{name} · Send {letter}	{name} · センド {letter}
+	{n} ch	{n} ch
+	{n} clips on the timeline, which are removed too.	タイムライン上のクリップ {n} 件 (これらも削除されます)。
+	{n} tracks	{n} トラック
+	{n} {unit} ago	{n} {unit}前
+	{n} {unit}s ago	{n} {unit}前
+	{n} {what}s	{n} {what}
+	{path}\nnot found	{path}\n見つかりません
+	{question} Your changes will be lost.	{question} 変更内容は失われます。
+	{seconds:.2} s	{seconds:.2} 秒
+	{sr} Hz{note}	{sr} Hz{note}
+	{undo}   {ms:.1} ms/frame	{undo}   {ms:.1} ms/フレーム
+	{v} {unit}	{v} {unit}
+	{}  (missing)	{}  (見つかりません)
+	{} / {} / {}{}	{} / {} / {}{}
+	{} @ {} Hz	{} @ {} Hz
+	{} audio clips checked · {} issues	{} 個のオーディオクリップを確認 · {} 件の問題
+	{} ch	{} ch
+	{} contributors · {} commits	{} 人のコントリビューター · {} 件のコミット
+	{} folder	{} フォルダー
+	{} folder: {}	{} フォルダー: {}
+	{} for {}	{} ({} 用)
+	{} object track(s)	{} 個のオブジェクトトラック
+	{} pan {}	{} パン {}
+	{} samples	{} サンプル
+	{} volume	{} 音量
+	{} · {} Hz · {} ch	{} · {} Hz · {} ch
+	{} · {} Hz · {} ch · {}	{} · {} Hz · {} ch · {}
+	{} · {} Hz · {} · {} · {}	{} · {} Hz · {} · {} · {}
+	{} — {} from channel {}	{} — チャンネル {} からの {}
+	{}: missing	{}: 不足
+	·	·
+	ΔLOC	ΔLOC
+	“{name}” has {what} from an earlier run, autosaved {age}.	「{name}」には前回の実行時の {what} が残っています (自動保存: {age})。
+	“{}” already exists. Do you want to replace it?	「{}」はすでに存在します。置き換えますか?
+	−	−
+	−LOC	−LOC
+	−∞	−∞
+	♩ = {bpm:.2}   {n}/{d}	♩ = {bpm:.2}   {n}/{d}
+	⬆	⬆
+	🔍 Find clips	🔍 クリップを検索
+@msg	Clips/Markers is available only for Grid	Clips/Markers はグリッドモードでのみ使用できます。
+@msg	Grid mode always snaps	グリッドモードでは常にスナップします。
+@msg	MIDI file exceeds a limit of {events} events, {tracks} tracks, or {bytes} bytes of SysEx payload	MIDI ファイルが上限 ({events} イベント、{tracks} トラック、または SysEx ペイロード {bytes} バイト) を超えています。
+@msg	MIDI file: more than {n} meter changes	MIDI ファイル: 拍子変更が {n} 件を超えています。
+@msg	MIDI file: more than {n} tempo changes	MIDI ファイル: テンポ変更が {n} 件を超えています。
+@msg	MIDI file: more than {n} tracks	MIDI ファイル: トラック数が {n} 件を超えています。
+@msg	MIDI track {n}: longer than 24 hours	MIDI トラック {n}: 24 時間を超えています。
+@msg	Shuffle is locked	シャッフルはロックされています。
+@msg	`at` required	`at` が必要です。
+@msg	`bars`/`beats` must describe a positive length	`bars`/`beats` は正の長さを指定してください。
+@msg	`buffer_size` must be a number in 16..=8192 or null	`buffer_size` は 16..=8192 の数値または null でなければなりません。
+@msg	`bus` required	`bus` が必要です。
+@msg	`by` is required	`by` が必要です。
+@msg	`clip` id required	`clip` の ID が必要です。
+@msg	`clip` required	`clip` が必要です。
+@msg	`clips` must be an array of ids	`clips` は ID の配列でなければなりません。
+@msg	`color` components must be integers 0..=255	`color` の各成分は 0..=255 の整数でなければなりません。
+@msg	`color` must be [r,g,b] or a palette index	`color` は [r,g,b] またはパレットインデックスでなければなりません。
+@msg	`color` must be [r,g,b] or null	`color` は [r,g,b] または null でなければなりません。
+@msg	`db` (number) required	`db` (数値) が必要です。
+@msg	`db` or `delta_db` required	`db` または `delta_db` が必要です。
+@msg	`db` required	`db` が必要です。
+@msg	`device` must be a string or null	`device` は文字列または null でなければなりません。
+@msg	`dir` required	`dir` が必要です。
+@msg	`end_bpm` required	`end_bpm` が必要です。
+@msg	`feet_frames` required (F+FF)	`feet_frames` が必要です (F+FF)。
+@msg	`folder` is not a folder track	`folder` はフォルダートラックではありません。
+@msg	`folder` required	`folder` が必要です。
+@msg	`format` required	`format` が必要です。
+@msg	`from` slot	移動元スロット (`from`)
+@msg	`index` required	`index` が必要です。
+@msg	`name` and `suffix` together must be at most {n} characters	`name` と `suffix` を合わせて {n} 文字以内でなければなりません。
+@msg	`name` must not be empty	`name` を空にすることはできません。
+@msg	`name` required	`name` が必要です。
+@msg	`new_name` required	`new_name` が必要です。
+@msg	`new_tracks: false` needs `track` or a selected audio track	`new_tracks: false` の場合は `track` を指定するか、オーディオトラックを選択する必要があります。
+@msg	`number`, `zeros` and `suffix` need a `name`	`number`、`zeros`、`suffix` を指定する場合は `name` が必要です。
+@msg	`pan` (number) required	`pan` (数値) が必要です。
+@msg	`param` required	`param` が必要です。
+@msg	`params` must be an object	`params` はオブジェクトでなければなりません。
+@msg	`params` must be an object of numbers	`params` は数値のオブジェクトでなければなりません。
+@msg	`path` or `paths` required	`path` または `paths` が必要です。
+@msg	`path` required	`path` が必要です。
+@msg	`playlist` index required	`playlist` のインデックスが必要です。
+@msg	`plugin` required	`plugin` が必要です。
+@msg	`process` required	`process` が必要です。
+@msg	`rows` must be an array	`rows` は配列でなければなりません。
+@msg	`rows` must contain 1–128 rows	`rows` には 1〜128 行を含めてください。
+@msg	`slot` must be 0..{n} or a..j	`slot` は 0..{n} または a..j でなければなりません。
+@msg	`slot` must be 0..{n} or a..{m}	`slot` は 0..{n} または a..{m} でなければなりません。
+@msg	`slot` must be a number or a letter	`slot` は数値または英字でなければなりません。
+@msg	`slot` required	`slot` が必要です。
+@msg	`source` id required	`source` の ID が必要です。
+@msg	`state` is not valid base64 (or is too large)	`state` は有効な base64 ではないか、大きすぎます。
+@msg	`state` must be a base64 string or null	`state` は base64 文字列または null でなければなりません。
+@msg	`timecode` required (HH:MM:SS:FF)	`timecode` が必要です (HH:MM:SS:FF)。
+@msg	`to` required	`to` が必要です。
+@msg	`to` slot	移動先スロット (`to`)
+@msg	`track` is not a MIDI or instrument track	`track` は MIDI トラックまたはインストゥルメントトラックではありません。
+@msg	`track` required	`track` が必要です。
+@msg	`tracks` must be an array of track ids or names	`tracks` はトラック ID またはトラック名の配列でなければなりません。
+@msg	`value` must be a number	`value` は数値でなければなりません。
+@msg	`value` required	`value` が必要です。
+@msg	`vca` must be a VCA Master track	`vca` は VCA マスタートラックでなければなりません。
+@msg	`view` required	`view` が必要です。
+@msg	`{c}` is not available: {why}	`{c}` は利用できません: {why}
+@msg	`{k}` must be a number	`{k}` は数値でなければなりません。
+@msg	`{k}` must be a whole number from 0 to {max}	`{k}` は 0 から {max} までの整数でなければなりません。
+@msg	`{k}` must be an array of ids	`{k}` は ID の配列でなければなりません。
+@msg	`{k}` must be text	`{k}` は文字列でなければなりません。
+@msg	`{k}` required	`{k}` が必要です。
+@msg	`{name}` has more than a day of clips to scan	`{name}` のスキャン対象クリップが 1 日分を超えています。
+@msg	`{name}` has no parameter `{param}`	`{name}` にパラメーター `{param}` はありません。
+@msg	`{name}` has no parameter(s): {list}	`{name}` に次のパラメーターはありません: {list}
+@msg	`{name}` is a hosted plugin; AudioSuite runs built-in plugins only (engine.plugins)	`{name}` は外部ホストプラグインです。AudioSuite では内蔵プラグインのみ実行できます (engine.plugins)。
+@msg	`{name}` is not a Video track	`{name}` はビデオトラックではありません。
+@msg	`{name}` is not a built-in instrument	`{name}` は内蔵インストゥルメントではありません。
+@msg	`{name}` is used by {n} clip{plural} on the timeline; pass `with_clips: true` to remove them too	`{name}` はタイムライン上の {n} 個のクリップ (clip{plural}) で使用されています。これらも削除するには `with_clips: true` を指定してください。
+@msg	`{path}` has no track named `{n}`	`{path}` に `{n}` という名前のトラックはありません。
+@msg	`{plugin}` has no parameter `{k}`	`{plugin}` にパラメーター `{k}` はありません。
+@msg	`{plugin}` is not an instrument	`{plugin}` はインストゥルメントではありません。
+@msg	a bus named `{name}` exists	`{name}` という名前のバスはすでに存在します。
+@msg	a group named `{name}` already exists	`{name}` という名前のグループはすでに存在します。
+@msg	a group needs at least one track	グループには少なくとも 1 つのトラックが必要です。
+@msg	a single creation is limited to 128 tracks	一度に作成できるトラックは 128 個までです。
+@msg	a track named `{name}` already exists	`{name}` という名前のトラックはすでに存在します。
+@msg	all insert slots are in use	インサートスロットがすべて使用中です。
+@msg	all send slots are in use	センドスロットがすべて使用中です。
+@msg	an output named `{name}` exists	`{name}` という名前の出力はすでに存在します。
+@msg	analyse at most 20 minutes at a time	一度に解析できるのは最大 20 分までです。
+@msg	audio files go on audio tracks	オーディオファイルはオーディオトラックに配置してください。
+@msg	audio has no channels for clip `{name}`	クリップ `{name}` のオーディオにチャンネルがありません。
+@msg	audio path escapes the group folder: {path}	オーディオパスがグループフォルダー外を参照しています: {path}
+@msg	audio unavailable for clip `{name}`	クリップ `{name}` のオーディオは利用できません。
+@msg	automation filesystem access is not granted: read authority is absent: {path}	オートメーションのファイルシステムアクセスが許可されていません (読み取り権限がありません): {path}
+@msg	automation filesystem access is not granted: write authority is absent: {path}	オートメーションのファイルシステムアクセスが許可されていません (書き込み権限がありません): {path}
+@msg	automation path rejected: a link that leads nowhere: {path}	オートメーションのパスが拒否されました (リンク先が存在しません): {path}
+@msg	automation path rejected: cannot resolve {path}: {why}	オートメーションのパスが拒否されました ({path} を解決できません): {why}
+@msg	automation path rejected: outside the read root {root}: {path}	オートメーションのパスが拒否されました (読み取りルート {root} の外です): {path}
+@msg	automation path rejected: outside the read roots {root}: {path}	オートメーションのパスが拒否されました (読み取りルート {root} の外です): {path}
+@msg	automation path rejected: outside the write root {root}: {path}	オートメーションのパスが拒否されました (書き込みルート {root} の外です): {path}
+@msg	automation path rejected: outside the write roots {root}: {path}	オートメーションのパスが拒否されました (書き込みルート {root} の外です): {path}
+@msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	オートメーションのパスが拒否されました (存在しないフォルダーの親階層への参照です): {path}
+@msg	automation path rejected: reserved device names are not allowed: {path}	オートメーションのパスが拒否されました (予約済みデバイス名は使用できません): {path}
+@msg	bad feet	feet の値が無効です。
+@msg	bad frames	frames の値が無効です。
+@msg	bad parameters for `{c}`: {why}	`{c}` のパラメーターが無効です: {why}
+@msg	bit_depth must be 16, 24 or 32f	bit_depth は 16、24、32f のいずれかでなければなりません。
+@msg	bundle: {why}	バンドル: {why}
+@msg	cannot create `{id}`	`{id}` を作成できません。
+@msg	cannot write `{name}` files (supported: {list})	`{name}` 形式のファイルは書き込めません (対応形式: {list})。
+@msg	clip fades cannot also specify tracks or an edit range	クリップフェードではトラックや編集範囲を同時に指定できません。
+@msg	clip group file has too many clips	クリップグループファイルのクリップ数が多すぎます。
+@msg	clip has no length	クリップの長さがありません。
+@msg	clip must be an id	clip は ID でなければなりません。
+@msg	clip not found	クリップが見つかりません。
+@msg	curvature must be a finite number from -1 to 1	曲率は -1 から 1 までの有限な数値でなければなりません。
+@msg	curvature requires a clip and side	曲率の設定にはクリップと側 (in/out) の指定が必要です。
+@msg	designate a target playlist first (Track › Designate as Target Playlist)	先に対象プレイリストを指定してください (トラック › 対象プレイリストとして指定)。
+@msg	each note needs `start` or `start_ticks`	各ノートには `start` または `start_ticks` が必要です。
+@msg	each row must be an object without nested rows	各行はネストした行を含まないオブジェクトでなければなりません。
+@msg	empty send slot	センドスロットが空です。
+@msg	empty slot	スロットが空です。
+@msg	factor must be a positive number	factor は正の数でなければなりません。
+@msg	feet must be 0.. and frames 0..15	feet は 0 以上、frames は 0..15 の範囲でなければなりません。
+@msg	give `factor` (0.05..20) or a new `length`	`factor` (0.05..20) または新しい `length` を指定してください。
+@msg	give `start` and `end`	`start` と `end` を指定してください。
+@msg	give `start` and `length` or `end`	`start` と、`length` または `end` を指定してください。
+@msg	index out of range	インデックスが範囲外です。
+@msg	internal error in `{c}`: {why}	`{c}` で内部エラーが発生しました: {why}
+@msg	journal entry cap	ジャーナルエントリの上限に達しました。
+@msg	leave Shuffle mode before locking it	シャッフルをロックする前にシャッフルモードを終了してください。
+@msg	length must be a positive sample count	length は正のサンプル数でなければなりません。
+@msg	make a timeline selection first	先にタイムライン上で範囲を選択してください。
+@msg	missing media: {list}	メディアが見つかりません: {list}
+@msg	mode must be shuffle|slip|spot|grid|relative_grid	mode は shuffle|slip|spot|grid|relative_grid のいずれかでなければなりません。
+@msg	mode must be strip, extract or separate	mode は strip、extract、separate のいずれかでなければなりません。
+@msg	no MIDI or instrument tracks to notate	記譜できる MIDI トラックまたはインストゥルメントトラックがありません。
+@msg	no audio file with id {id}	ID {id} のオーディオファイルはありません。
+@msg	no bus `{name}`	バス `{name}` がありません。
+@msg	no bus named "{name}"	"{name}" という名前のバスはありません。
+@msg	no clip with id {id}	ID {id} のクリップはありません。
+@msg	no clips	クリップがありません。
+@msg	no clips selected	クリップが選択されていません。
+@msg	no clips to export	書き出すクリップがありません。
+@msg	no markers on the clipboard (copy a range that contains markers)	クリップボードにマーカーがありません (マーカーを含む範囲をコピーしてください)。
+@msg	no output `{name}`	出力 `{name}` がありません。
+@msg	no path yet: pass `path` (Save As)	パスがまだありません。`path` を指定してください (名前を付けて保存)。
+@msg	no such audio file	該当するオーディオファイルがありません。
+@msg	no such clip	該当するクリップがありません。
+@msg	no such clip, or it is edit-locked	該当するクリップがないか、編集ロックされています。
+@msg	no such playlist	該当するプレイリストがありません。
+@msg	no such track	該当するトラックがありません。
+@msg	no track	トラックがありません。
+@msg	none of the requested tracks hold MIDI	指定されたトラックに MIDI を含むものはありません。
+@msg	not a MIDI clip	MIDI クリップではありません。
+@msg	not a MIDI or instrument track	MIDI トラックまたはインストゥルメントトラックではありません。
+@msg	not a SoundCraft clip group file	SoundCraft クリップグループファイルではありません。
+@msg	not a clip group file: {why}	クリップグループファイルではありません: {why}
+@msg	not a regular file	通常のファイルではありません。
+@msg	not a take SoundCraft recorded	SoundCraft で録音したテイクではありません。
+@msg	not in a folder SoundCraft records into	SoundCraft の録音先フォルダー内ではありません。
+@msg	nothing to clear: pass `clips` or `sources`, or select them in the Clip List	クリアする対象がありません。`clips` または `sources` を指定するか、クリップリストで選択してください。
+@msg	nothing to import	読み込む対象がありません。
+@msg	nothing to move into that folder	そのフォルダーへ移動する対象がありません。
+@msg	only instrument tracks have a sampler	サンプラーを持てるのはインストゥルメントトラックのみです。
+@msg	only instrument tracks have an instrument	インストゥルメントを持てるのはインストゥルメントトラックのみです。
+@msg	parameter(s) need a numeric value: {list}	パラメーターには数値が必要です: {list}
+@msg	pass `start` and/or `end`	`start` と `end` のいずれかまたは両方を指定してください。
+@msg	read {a}; write {b}	読み込み: {a}、書き込み: {b}
+@msg	record-enable (or pass) the audio tracks to prepare	準備するオーディオトラックを録音待機にするか、引数で指定してください。
+@msg	score too large: over {n} bytes	スコアが大きすぎます ({n} バイトを超えています)。
+@msg	select MIDI clips	MIDI クリップを選択してください。
+@msg	select a MIDI or instrument track	MIDI トラックまたはインストゥルメントトラックを選択してください。
+@msg	select a VCA master	VCA マスターを選択してください。
+@msg	select a clip	クリップを選択してください。
+@msg	select a clip in the Clip List, or pass `clips`	クリップリストでクリップを選択するか、`clips` を指定してください。
+@msg	select a range on the timeline	タイムライン上で範囲を選択してください。
+@msg	select a range to analyse	解析する範囲を選択してください。
+@msg	select an audio clip	オーディオクリップを選択してください。
+@msg	select an audio track to generate on	生成先のオーディオトラックを選択してください。
+@msg	select audio clips first	先にオーディオクリップを選択してください。
+@msg	select audio on an audio track	オーディオトラック上のオーディオを選択してください。
+@msg	select one or more aux input tracks	AUX 入力トラックを 1 つ以上選択してください。
+@msg	select some audio first	先にオーディオを選択してください。
+@msg	select two or more clips	2 つ以上のクリップを選択してください。
+@msg	selection is empty	選択範囲が空です。
+@msg	shape must be linear|equal power|s-curve|exponential|logarithmic	shape は linear|equal power|s-curve|exponential|logarithmic のいずれかでなければなりません。
+@msg	side must be in or out	side は in または out でなければなりません。
+@msg	slot out of range	スロットが範囲外です。
+@msg	source channel unavailable	ソースチャンネルは利用できません。
+@msg	source_bpm must be 5..1000	source_bpm は 5..1000 の範囲でなければなりません。
+@msg	split would copy too much audio	分割するとコピーするオーディオ量が多すぎます。
+@msg	stop recording first	先に録音を停止してください。
+@msg	stretch ratio {ratio} is outside 0.1..10	ストレッチ比率 {ratio} が範囲 (0.1..10) 外です。
+@msg	that playlist is already active	そのプレイリストはすでにアクティブです。
+@msg	the Video track has no clips	ビデオトラックにクリップがありません。
+@msg	the clip has no clip effects	クリップにクリップエフェクトがありません。
+@msg	the clip is locked	クリップはロックされています。
+@msg	the clip is too long to stretch: one render holds at most {secs} s of {channels}-channel audio	クリップが長すぎてストレッチできません。1 回のレンダリングで扱えるのは {channels} チャンネル音声の最大 {secs} 秒までです。
+@msg	the clip's audio is not loaded	クリップのオーディオが読み込まれていません。
+@msg	the clips can't land there: past the last track, or on a track that can't hold them	そこにはクリップを配置できません (最後のトラックを超えているか、配置できないトラックです)。
+@msg	the range contains more than 10,000 grid boundaries	範囲内に 10,000 を超えるグリッド境界が含まれています。
+@msg	the sampler has no parameter `{k}`	サンプラーにパラメーター `{k}` はありません。
+@msg	the sampler is not available	サンプラーは利用できません。
+@msg	the scan was stopped	スキャンが停止されました。
+@msg	the selection is empty	選択範囲が空です。
+@msg	the selection is not a looped clip	選択範囲はループクリップではありません。
+@msg	the selection is too short	選択範囲が短すぎます。
+@msg	the selection must cover a clip start, end or the boundary between two clips	選択範囲はクリップの開始点、終了点、または 2 つのクリップの境界を含む必要があります。
+@msg	the session has no Video track	セッションにビデオトラックがありません。
+@msg	the target length must be between 1 sample and {secs} s	目標の長さは 1 サンプル〜{secs} 秒の範囲でなければなりません。
+@msg	the target playlist is the main playlist	対象プレイリストはメインプレイリストです。
+@msg	the track has no instrument	トラックにインストゥルメントがありません。
+@msg	the track has no playlist	トラックにプレイリストがありません。
+@msg	the track's instrument is not the sampler	トラックのインストゥルメントはサンプラーではありません。
+@msg	there is no audio to prepare	準備するオーディオがありません。
+@msg	too many tempo events: use a coarser resolution	テンポイベントが多すぎます。より粗い分解能を使用してください。
+@msg	too much audio to generate in one command	1 回のコマンドで生成するオーディオ量が多すぎます。
+@msg	unknown `group`	不明な `group` です。
+@msg	unknown action `{name}`	不明なアクション `{name}` です。
+@msg	unknown automation param `{name}`	不明なオートメーションパラメーター `{name}` です。
+@msg	unknown bus `{name}`	不明なバス `{name}` です。
+@msg	unknown command `{c}`	不明なコマンド `{c}` です。
+@msg	unknown focus `{name}`	不明なフォーカス `{name}` です。
+@msg	unknown fold_down `{name}` (use "stereo")	不明な `fold_down` `{name}` です ("stereo" を使用してください)。
+@msg	unknown format	不明な形式です。
+@msg	unknown format `{name}`	不明な形式 `{name}` です。
+@msg	unknown grid value or format	不明なグリッド値または形式です。
+@msg	unknown height	不明な高さです。
+@msg	unknown kind `{name}`	不明な種別 `{name}` です。
+@msg	unknown memory location (give `number`, `id` or `name`)	不明なメモリロケーションです (`number`、`id`、または `name` を指定してください)。
+@msg	unknown mode	不明なモードです。
+@msg	unknown mode `{name}`	不明なモード `{name}` です。
+@msg	unknown nudge value or format	不明なナッジ値または形式です。
+@msg	unknown plugin	不明なプラグインです。
+@msg	unknown plugin `{name}`	不明なプラグイン `{name}` です。
+@msg	unknown process `{name}`	不明な処理 `{name}` です。
+@msg	unknown ruler	不明なルーラーです。
+@msg	unknown tool	不明なツールです。
+@msg	unknown track	不明なトラックです。
+@msg	unknown view `{name}`	不明なビュー `{name}` です。
+@msg	unsupported: {why}	非対応です: {why}
+@msg	use F+FF, e.g. 12+08	F+FF 形式で指定してください (例: 12+08)。
+@msg	{name} (video): {why}	{name} (ビデオ): {why}
+@msg	{name}: file is too large to import	{name}: ファイルが大きすぎて読み込めません。
+@msg	{name}: no audio	{name}: オーディオがありません。
+@msg	{name}: too long for a sample (ten minutes of 192 kHz stereo at most)	{name}: サンプルとしては長すぎます (最大 192 kHz ステレオで 10 分まで)。
+@msg	{path} already exists: pass `replace: true` to replace it	{path} はすでに存在します。置き換えるには `replace: true` を指定してください。
+@msg	{path} is not valid Unicode	{path} は有効な Unicode ではありません。
+@msg	{path}: not a SoundCraft track preset	{path}: SoundCraft トラックプリセットではありません。
+@msg	{path}: not a regular file	{path}: 通常のファイルではありません。
+@msg	{path}: too large to import	{path}: 大きすぎて読み込めません。
+@msg	“{name}” would need {reps} loops to fill that; a clip loops at most {max} times	「{name}」で埋めるには {reps} 回のループが必要です。クリップのループ回数は最大 {max} 回までです。
