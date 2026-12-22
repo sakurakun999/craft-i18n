@@ -25,9 +25,14 @@
 	 and 	 と 
 	 frames	 フレーム
 	 seconds	 秒
+	 stops	 ストップ
 	 · {time} left	 · 残り {time}
-	% of all commits	全コミットに占める割合 (%)
 	(Default)	(既定)
+	(RGB) Gamma	(RGB) ガンマ
+	(RGB) Input Black Level	(RGB) 入力黒レベル
+	(RGB) Input White Level	(RGB) 入力白レベル
+	(RGB) Output Black Level	(RGB) 出力黒レベル
+	(RGB) Output White Level	(RGB) 出力白レベル
 	(empty)	(空)
 	(gap)	(ギャップ)
 	(no audio)	(オーディオなし)
@@ -35,19 +40,21 @@
 	(no clips)	(クリップなし)
 	(no sequence)	(シーケンスなし)
 	(no sequences)	(シーケンスなし)
-	(RGB) Gamma	(RGB) ガンマ
-	(RGB) Input Black Level	(RGB) 入力黒レベル
-	(RGB) Input White Level	(RGB) 入力白レベル
-	(RGB) Output Black Level	(RGB) 出力黒レベル
-	(RGB) Output White Level	(RGB) 出力白レベル
 	+ Cmd	+ Cmd
 	+ Opt	+ Opt
 	0 fastest, 8 smallest	0 が最速、8 が最小
+	0. Export Script text	0. スクリプトテキストを書き出し
+	1 frame ({seconds} s)	1 フレーム ({seconds} s)
+	1. Import Text	1. テキストを読み込み
+	1/2	1/2
 	10 Bit Black Point	10 ビットのブラックポイント
 	10 Bit White Point	10 ビットのホワイトポイント
+	10-bit color	10 ビットカラー
 	105mm Prime	105mm 単焦点
+	2. Add clips	2. クリップを追加
 	29.97 fps Drop-Frame	29.97 fps ドロップフレーム
 	29.97 fps Non Drop-Frame	29.97 fps ノンドロップフレーム
+	3. Follow candles	3. キャンドルを追跡
 	32 bit float	32 ビット浮動小数点
 	35mm Prime	35mm 単焦点
 	3D Roll	3D ロール
@@ -55,6 +62,7 @@
 	3D Spin	3D スピン
 	3D Spinback	3D スピンバック
 	4-Color Gradient	4 色グラデーション
+	4. Add marks	4. マークを追加
 	5.1 Media	5.1 メディア
 	5.1 Mixdown Type	5.1 ミックスダウンの種類
 	5.1 panner (drag the puck; double-click: front centre)	5.1 パンナー (ポイントをドラッグ、ダブルクリックで前方中央)
@@ -62,54 +70,82 @@
 	59.94 fps Drop-Frame	59.94 fps ドロップフレーム
 	59.94 fps Non Drop-Frame	59.94 fps ノンドロップフレーム
 	A boxed label with a round pointer; move the label and the pointer follows.	丸いポインター付きのボックス型ラベルです。ラベルを動かすと、ポインターも追従します。
+	A candle shows a take's row coverage. Double-click a candle or thumbnail to open Source; press Space to play.	キャンドルはテイクが対応する行範囲を示します。キャンドルまたはサムネイルをダブルクリックしてソースを開き、Space キーで再生します。
 	A clean-room, pure-Rust non-linear video editor. Part of the ArtCraft family.	Rust だけで書かれた、クリーンルーム設計のノンリニアビデオ編集ソフトです。ArtCraft ファミリーの一員です。
 	A cut sequence with transitions, effects and music	トランジション、エフェクト、音楽を含む編集済みのシーケンス
 	A file dialog is already open	ファイルダイアログはすでに開いています
 	A news-style line that crawls in from the right and leaves at the left.	ニュース風のテキスト行が右から流れ込み、左へ抜けていきます。
+	A range marker needs a positive duration	範囲マーカーには正のデュレーションが必要です
 	A rounded tag that fits its text, with a status dot.	テキストに合わせて大きさが変わる、ステータスドット付きの角丸タグです。
 	A title on a rounded card with a soft shadow.	ソフトなシャドウ付きの角丸カードに載せたタイトルです。
-	AAC Audio	AAC Audio
-	AAC Audio 48 kHz 320 kbps	AAC Audio 48 kHz 320 kbps
+	AAC Audio	AAC オーディオ
+	AAC Audio 48 kHz 320 kbps	AAC オーディオ 48 kHz 320 kbps
 	AAF Export Settings	AAF 書き出し設定
 	AAF…	AAF…
+	AIFF	AIFF
+	AIFF 48 kHz 16-bit	AIFF 48 kHz 16 ビット
+	AIFF, stereo 48 kHz 16-bit PCM	AIFF、ステレオ 48 kHz 16 ビット PCM
+	APV	APV
+	APV 422-10	APV 422-10
+	APV 422-12	APV 422-12
+	ASC CDL	ASC CDL
+	AV1	AV1
+	AV1 1080p Full HD	AV1 1080p フル HD
+	AV1 1920×1080, VBR 1 pass, 14 Mbps target, AAC 320 kbps	AV1 1920×1080、VBR 1 パス、ターゲット 14 Mbps、AAC 320 kbps
+	AV1 2160p 4K Ultra HD	AV1 2160p 4K Ultra HD
+	AV1 3840×2160, VBR 1 pass, 35 Mbps target, AAC 320 kbps	AV1 3840×2160、VBR 1 パス、ターゲット 35 Mbps、AAC 320 kbps
+	AV1 needs a hardware encoder; none was found on this machine, and FilmCraft has no software AV1 encoder yet.	AV1 にはハードウェアエンコーダーが必要ですが、このマシンでは見つかりませんでした。FilmCraft にはソフトウェア AV1 エンコーダーがまだありません。
 	About	バージョン情報
 	About FilmCraft	FilmCraft について
 	Accent Color	アクセントカラー
 	Accessible color contrast	アクセシビリティに配慮したカラーコントラスト
-	Action and Title Safe Areas	アクションセーフ・タイトルセーフエリア
 	Action Safe Area	アクションセーフエリア
+	Action and Title Safe Areas	アクションセーフ・タイトルセーフエリア
 	Action-Safe Margin	アクションセーフの余白
 	Action:	処理:
 	Active Monitor	アクティブなモニター
 	Adaptive ({bpp} bits per pixel)	アダプティブ (1 ピクセルあたり {bpp} ビット)
 	Add	加算
-	Add a timecode row	タイムコードの行を追加
-	Add another shortcut	別のショートカットを追加
+	Add Another Candle	別のテイクを追加
 	Add Audio Submix Track	オーディオサブミックストラックを追加
-	Add audio submix tracks	オーディオサブミックストラックを追加
-	Add audio tracks	オーディオトラックを追加
 	Add Caption at Playhead	再生ヘッドの位置にキャプションを追加
-	Add caption at playhead	再生ヘッドの位置にキャプションを追加
-	Add captions	キャプションを追加
 	Add Chapter Marker…	チャプターマーカーを追加…
+	Add Color Grading to clip	クリップにカラーグレーディングを追加
+	Add Custom Color	カスタムカラーを追加
 	Add Edit	編集点を追加
 	Add Edit to All Tracks	すべてのトラックに編集点を追加
 	Add Flash Cue Marker…	フラッシュキューマーカーを追加…
 	Add Frame Hold	フレームホールドを追加
 	Add Guide…	ガイドを追加…
-	Add keyframe	キーフレームを追加
 	Add Lumetri Color to clip	クリップに Lumetri カラーを追加
 	Add Marker	マーカーを追加
 	Add Marker (M)	マーカーを追加 (M)
-	Add media to your project. Drop files anywhere in the window, or choose a source below.	プロジェクトにメディアを追加します。ウィンドウ内の任意の場所にファイルをドロップするか、下のソースを選択してください。
 	Add New Caption Track…	新規キャプショントラックを追加…
 	Add Property…	プロパティを追加…
 	Add Range Marker	範囲マーカーを追加
 	Add Range Marker to In and Out	イン点からアウト点までの範囲マーカーを追加
-	Add to Favorites	お気に入りに追加
+	Add Script Mark	脚本マークを追加
+	Add Track	トラックを追加
 	Add Tracks	トラックを追加
-	Add tracks automatically when editing source clips onto the Timeline	ソースクリップをタイムラインに配置するとき、トラックを自動的に追加する
 	Add Tracks…	トラックを追加…
+	Add a mark at the Source playhead; cues the selected candle's source if needed	ソースの再生ヘッド位置にマークを追加します。必要に応じて選択中のテイクのソースを頭出しします
+	Add a timecode row	タイムコードの行を追加
+	Add and apply	追加して適用
+	Add another shortcut	別のショートカットを追加
+	Add audio submix tracks	オーディオサブミックストラックを追加
+	Add audio tracks	オーディオトラックを追加
+	Add caption at playhead	再生ヘッドの位置にキャプションを追加
+	Add captions	キャプションを追加
+	Add color	色を追加
+	Add custom color	カスタムカラーを追加
+	Add custom color…	カスタムカラーを追加…
+	Add keyframe	キーフレームを追加
+	Add media to your project. Drop files anywhere in the window, or choose a source below.	プロジェクトにメディアを追加します。ウィンドウ内の任意の場所にファイルをドロップするか、下のソースを選択してください。
+	Add media to your project. Drop files or folders anywhere in the window, or choose a source below.	プロジェクトにメディアを追加します。ウィンドウ内の任意の場所にファイルまたはフォルダーをドロップするか、下のソースを選択してください。
+	Add or edit Page on the selected line	選択した行のページを追加または編集
+	Add or edit Scene on the selected line	選択した行のシーンを追加または編集
+	Add to Favorites	お気に入りに追加
+	Add tracks automatically when editing source clips onto the Timeline	ソースクリップをタイムラインに配置するとき、トラックを自動的に追加する
 	Add video tracks	ビデオトラックを追加
 	Add/Remove Keyframe	キーフレームを追加/削除
 	Added to the export queue	書き出しキューに追加しました
@@ -117,37 +153,38 @@
 	Additive Dissolve	加算ディゾルブ
 	Additive Dissolve (Legacy)	加算ディゾルブ (従来版)
 	Adjust Gain by:	ゲインを調整:
+	Adjust Track Height:	トラックの高さを調整:
 	Adjustment Layer…	調整レイヤー…
 	Adjustments	調整
 	After {name}	{name} の後
 	Aggressive	強め
-	AIFF	AIFF
-	AIFF 48 kHz 16-bit	AIFF 48 kHz 16-bit
-	AIFF, stereo 48 kHz 16-bit PCM	AIFF、ステレオ 48 kHz 16-bit PCM
-	Align and Transform	整列と変形
 	Align Bottom	下揃え
 	Align Center Horizontally	水平方向の中央揃え
 	Align Center Vertically	垂直方向の中央揃え
 	Align Timecode	タイムコードを揃える
+	Align Top	上揃え
+	Align and Transform	整列と変形
 	Align to Grid	グリッドに整列
 	Align to Video Frame	ビデオフレームに整列
 	Align to Video Frame as Group	グループとしてビデオフレームに整列
-	Align Top	上揃え
 	All Cameras	すべてのカメラ
 	All Empty Tracks	すべての空のトラック
 	All Events	すべてのイベント
+	All Intra	All Intra
+	All Panels	すべてのパネル
 	All lines	すべての行
 	All markers are hidden by the colour filter.	色フィルターにより、すべてのマーカーが非表示になっています。
 	All media is online.	すべてのメディアがオンラインです。
-	All Panels	すべてのパネル
-	Allow current tool to change trim type of previously selected edit point	前に選択した編集点のトリムの種類を現在のツールで変更できるようにする
 	Allow Duplicate Media During Project Import	プロジェクトの読み込み時にメディアの重複を許可
-	Allow duplicate media during project import	プロジェクトの読み込み時にメディアの重複を許可する
 	Allow Selection tool to choose Roll and Ripple trims without modifier key	選択ツールで修飾キーなしにロールトリムとリップルトリムを選べるようにする
+	Allow current tool to change trim type of previously selected edit point	前に選択した編集点のトリムの種類を現在のツールで変更できるようにする
+	Allow duplicate media during project import	プロジェクトの読み込み時にメディアの重複を許可する
 	Alpha Adjust	アルファ調整
 	Alpha Blurriness	アルファのぼかし
 	Alpha Channel	アルファチャンネル
 	Alpha Glow	アルファグロー
+	Alternate Drag Speed	代替ドラッグ速度
+	Alternate Slider Position	代替スライダー位置
 	Always Deinterlace	常にインターレース解除
 	Always import embedded CEA-708 closed captions with wide aspect.	埋め込まれた CEA-708 クローズドキャプションを常にワイドアスペクトで読み込む
 	Always override audio tags	オーディオタグを常に上書きする
@@ -161,10 +198,10 @@
 	Amplify	増幅
 	Amplitude	振幅
 	Amplitude and Compression	振幅とコンプレッション
-	An earlier start failed with the default graphics. Updating the graphics driver usually fixes this.	以前の起動がデフォルトのグラフィックで失敗しました。グラフィックドライバーを更新すると、通常は解決します。
+	An earlier start failed with the default graphics. Updating the graphics driver usually fixes this.	前回、既定のグラフィックで起動できませんでした。グラフィックドライバーを更新すると、通常は解決します。
 	Analog	アナログ
 	Analog Delay	アナログディレイ
-	Analyze	分析
+	Analyze	解析
 	Analyze all imported media to search for visuals or audio	読み込んだすべてのメディアを解析して、ビジュアルやオーディオを検索できるようにする
 	Anamorphic	アナモルフィック
 	Anamorphic 2:1 (2.0)	アナモルフィック 2:1 (2.0)
@@ -173,6 +210,7 @@
 	Anchor point	アンカーポイント
 	Anchor to In Point	イン点に固定
 	Anchor to Out Point	アウト点に固定
+	Animate zoom, scrolling and menus	ズーム、スクロール、メニューをアニメーション表示
 	Animated GIF	アニメーション GIF
 	Animated GIF 640×360	アニメーション GIF 640×360
 	Anti-aliasing Quality	アンチエイリアスの品質
@@ -186,38 +224,36 @@
 	Apple ProRes 422 LT	Apple ProRes 422 LT
 	Apple ProRes 422 Proxy	Apple ProRes 422 Proxy
 	Apple ProRes 4444	Apple ProRes 4444
-	Apple ProRes 4444 with Alpha	Apple ProRes 4444 (アルファ付き)
 	Apple ProRes 4444 XQ	Apple ProRes 4444 XQ
+	Apple ProRes 4444 with Alpha	Apple ProRes 4444 (アルファ付き)
 	Application shortcuts work whatever panel has focus	アプリケーションのショートカットは、どのパネルにフォーカスがあっても機能します
-	Apply a cut at each detected cut point	検出したカット点ごとにカットを適用
 	Apply Audio Transition	オーディオトランジションを適用
+	Apply Color Grading Preset	カラーグレーディングプリセットを適用
 	Apply Default Audio Transition	既定のオーディオトランジションを適用
 	Apply Default Transitions	既定のトランジションを適用
-	Apply Default Transitions to Selection	選択範囲に既定のトランジションを適用
+	Apply Default Transitions to Selection	選択項目に既定のトランジションを適用
 	Apply Default Transitions to Selection (Shift+D)	選択項目に既定のトランジションを適用 (Shift+D)
 	Apply Default Video Transition	既定のビデオトランジションを適用
 	Apply Guide Template	ガイドテンプレートを適用
 	Apply Match	マッチを適用
-	Apply to Selected Clips	選択したクリップに適用
 	Apply Video Transition	ビデオトランジションを適用
-	APV	APV
-	APV 422-10	APV 422-10
-	APV 422-12	APV 422-12
-	Are you sure you want to discard your changes to '{file}'?	「{file}」への変更を破棄してもよろしいですか？
-	ASC CDL	ASC CDL
+	Apply a cut at each detected cut point	検出したカット点ごとにカットを適用
+	Apply to Selected Clips	選択したクリップに適用
+	Are you sure you want to discard your changes to '{file}'?	「{file}」への変更を破棄してもよろしいですか?
+	As Shot	撮影時の設定
+	As shot: {temperature} K, tint {tint}	撮影時の設定: {temperature} K、色かぶり補正 {tint}
 	Aspect	アスペクト比
 	Assembly	アセンブリ
 	Assign an audio type to the selection:	選択したクリップにオーディオの種類を割り当て:
 	Assign {key} to {command}	{key} を「{command}」に割り当て
 	Asymmetry	非対称
-	At playback end, return to beginning when restarting playback	最後まで再生した後に再生を再開すると、先頭に戻る
 	At Startup	起動時
 	At Unnumbered Markers	番号なしマーカーの位置に
+	At playback end, return to beginning when restarting playback	最後まで再生した後に再生を再開すると、先頭に戻る
 	Att	アタック
 	Attach Proxies…	プロキシを関連付け…
 	Attack	アタック
 	Attempt to force hardware to document sample rate	ハードウェアをシーケンスのサンプルレートで動作させるよう試みる
-	Audio analysis:	分析するオーディオ:
 	Audio Attributes	オーディオ属性
 	Audio Bitrate	オーディオビットレート
 	Audio Channels…	オーディオチャンネル…
@@ -225,7 +261,6 @@
 	Audio Codec	オーディオコーデック
 	Audio Duration	オーディオの長さ
 	Audio Effects	オーディオエフェクト
-	Audio effects	オーディオエフェクト
 	Audio File Format:	オーディオファイル形式:
 	Audio Format	オーディオ形式
 	Audio Gain	オーディオゲイン
@@ -236,14 +271,11 @@
 	Audio In Point	オーディオのイン点
 	Audio Info	オーディオ情報
 	Audio Meters	オーディオメーター
-	Audio on track {t}	トラック {t} のオーディオ
+	Audio Names	オーディオ名
 	Audio Only	オーディオのみ
-	Audio only	オーディオのみ
 	Audio Options	オーディオオプション
 	Audio Out	オーディオのアウト点
 	Audio Out Point	オーディオのアウト点
-	Audio output failed: playing without sound (check Settings ▸ Audio Hardware)	オーディオ出力に失敗したため、無音で再生しています (「環境設定 ▸ オーディオハードウェア」を確認してください)
-	Audio output is not responding: playing without sound (check Settings ▸ Audio Hardware)	オーディオ出力が応答しないため、無音で再生しています (「環境設定 ▸ オーディオハードウェア」を確認してください)
 	Audio Previews:	オーディオプレビュー:
 	Audio Samples	オーディオサンプル
 	Audio Time Units	オーディオ時間単位
@@ -255,6 +287,14 @@
 	Audio Usage	オーディオの使用状況
 	Audio Waveform	オーディオ波形
 	Audio Waveforms	オーディオ波形
+	Audio analysis:	解析するオーディオ:
+	Audio effects	オーディオエフェクト
+	Audio on track {t}	トラック {t} のオーディオ
+	Audio only	オーディオのみ
+	Audio output failed: playing without sound (check Settings > Audio Hardware)	オーディオ出力に失敗しました。音声なしで再生します (設定 > オーディオハードウェアを確認してください)
+	Audio output failed: playing without sound (check Settings ▸ Audio Hardware)	オーディオ出力に失敗したため、無音で再生しています (「環境設定 ▸ オーディオハードウェア」を確認してください)
+	Audio output is not responding: playing without sound (check Settings > Audio Hardware)	オーディオ出力が応答していません。音声なしで再生します (設定 > オーディオハードウェアを確認してください)
+	Audio output is not responding: playing without sound (check Settings ▸ Audio Hardware)	オーディオ出力が応答しないため、無音で再生しています (「環境設定 ▸ オーディオハードウェア」を確認してください)
 	Audio {n}:	オーディオ {n}:
 	Audio:	オーディオ:
 	Audio…	オーディオ…
@@ -265,10 +305,10 @@
 	Auto Makeup	自動メイクアップ
 	Auto Reframe	自動リフレーム
 	Auto Save	自動保存
-	Auto Save also saves the current project(s)	自動保存時に現在のプロジェクトも保存する
 	Auto Save Now	今すぐ自動保存
+	Auto Save also saves the current project(s)	自動保存時に現在のプロジェクトも保存する
 	Auto Save…	自動保存…
-	Auto Tone Map Media (HDR and log into SDR)	メディアの自動トーンマッピング (HDR と log を SDR に変換)
+	Auto Tone Map Media (HDR and log into SDR)	メディアの自動トーンマッピング (HDR と Log を SDR に変換)
 	Auto tone map media (HDR and log into SDR)	メディアを自動的にトーンマッピングする (HDR と Log を SDR に)
 	Auto-Adjust Multi-Camera Playback Quality	マルチカメラの再生画質を自動調整
 	Auto-Match	自動マッチ
@@ -282,16 +322,15 @@
 	Automate to Sequence	シーケンスに自動配置
 	Automate to Sequence…	シーケンスに自動配置…
 	Automatic Click Remover	クリックノイズ自動除去
+	Automatically Hide Dependent Clips	依存クリップを自動的に非表示にする
+	Automatically Save Every	自動保存の間隔
 	Automatically delete cache files older than	一定期間を過ぎたキャッシュファイルを自動的に削除
 	Automatically delete oldest cache files when cache exceeds	キャッシュが上限を超えたら古いファイルから自動的に削除
-	Automatically Hide Dependent Clips	依存クリップを自動的に非表示にする
 	Automatically refresh growing files	書き込み中のファイルを自動的に更新する
 	Automatically resume playback for growing files in Source Monitor	ソースモニターで書き込み中のファイルの再生を自動的に再開する
-	Automatically Save Every	自動保存の間隔
 	Automatically save projects	プロジェクトを自動保存する
 	Automatically transcribe clips	クリップを自動的に文字起こしする
 	Automation Keyframe Optimization	オートメーションキーフレームの最適化
-	AV1	AV1
 	Average Data Rate	平均データレート
 	Avid DNxHR	Avid DNxHR
 	Avid DNxHR HQ	Avid DNxHR HQ
@@ -299,11 +338,13 @@
 	Avid DNxHR SQ	Avid DNxHR SQ
 	Avid Log Exchange	Avid Log Exchange
 	Avid Log Exchange…	Avid Log Exchange…
-	Avid-style OP-Atom: DNxHR HQ picture file plus one 24-bit 48 kHz PCM file per channel (_A1, _A2…)	Avid 方式の OP-Atom: DNxHR HQ のビデオファイルと、チャンネルごとに 1 つの 24-bit 48 kHz PCM ファイル (_A1、_A2…)
+	Avid-style OP-Atom: DNxHR HQ picture file plus one 24-bit 48 kHz PCM file per channel (_A1, _A2…)	Avid 方式の OP-Atom: DNxHR HQ のビデオファイルと、チャンネルごとに 1 つの 24 ビット 48 kHz PCM ファイル (_A1、_A2…)
+	BMP	BMP
+	BMP Sequence	BMP 連番画像
 	Background Corner Radius	背景の角丸の半径
-	Background fill	背景の塗り
 	Background Opacity	背景の不透明度
 	Background Size	背景のサイズ
+	Background fill	背景の塗り
 	Balanced Voice	バランスの良い音声
 	Band 1	バンド 1
 	Band 2	バンド 2
@@ -333,14 +374,13 @@
 	Bin	ビン
 	Bin From Selection	選択項目からビンを作成
 	Bin: {name}	ビン: {name}
-	Binary assets added	追加したバイナリアセット
 	Binauralizer - Ambisonics	バイノーラライザー - アンビソニックス
 	Bins	ビン
 	Bitrate Encoding	ビットレート方式
 	Bits per Sample:	サンプルあたりのビット数:
-	Black and white with crushed blacks and strong contrast	黒をつぶし、コントラストを強めた白黒
 	Black Input Level	入力黒レベル
 	Black Video…	ブラックビデオ…
+	Black and white with crushed blacks and strong contrast	黒をつぶし、コントラストを強めた白黒
 	Bleach Bypass	銀残し
 	Bleach-bypass style: desaturated with hard contrast	銀残し風: 彩度を抑え、コントラストを強めた色調
 	Blend	ブレンド
@@ -369,8 +409,6 @@
 	Blur Length	ぼかしの長さ
 	Blur Out	ぼかしアウト
 	Blurriness	ぼかしの量
-	BMP	BMP
-	BMP Sequence	BMP 連番画像
 	Bokeh Blur	ボケ風ぼかし
 	Boost	ブースト
 	Boost Vibrance	自然な彩度を強化
@@ -407,7 +445,12 @@
 	Butterworth	バターワース
 	Button Editor	ボタンエディター
 	Bypass	バイパス
-	Cache analysis results for re-use	再利用する解析結果のキャッシュ先
+	CBR	CBR
+	CEA-608	CEA-608
+	CEA-708	CEA-708
+	CQP (constant quantizer)	CQP (固定量子化)
+	CRF (constant quality)	CRF (品質一定)
+	Cache analysis results for re-use	解析結果をキャッシュして再利用する
 	Callout – Pointer	コールアウト – ポインター
 	Callout – Tag	コールアウト – タグ
 	Callouts	コールアウト
@@ -421,43 +464,50 @@
 	Cameras shown in the Multi-Camera view (uncheck to hide).	マルチカメラ表示に含めるカメラです (チェックを外すと非表示になります)。
 	Cancel Dynamic Trim	ダイナミックトリムをキャンセル
 	Cancel Queued Export	キュー内の書き出しをキャンセル
+	Cancel relink	再リンクをキャンセル
 	Cancelled	キャンセル済み
+	Candle Color	テイクの色
+	Candle color	テイクの色
 	Cannot open {dir}: {e}	{dir} を開けません: {e}
+	Cannot read script as UTF-8 text: {error}	脚本を UTF-8 テキストとして読み取れません: {error}
+	Cannot read script: {error}	脚本を読み取れません: {error}
 	Capitalisation	大文字化
-	Caption track options	キャプショントラックのオプション
+	Caption Export Settings	キャプション書き出し設定
+	Caption Track	キャプショントラック
 	Caption Tracks	キャプショントラック
+	Caption track options	キャプショントラックのオプション
 	Captions	キャプション
 	Captions and Graphics	キャプションとグラフィックス
 	Captions…	キャプション…
 	Capture	キャプチャ
 	Capture Format:	キャプチャ形式:
-	Captured and Generated:	キャプチャ・生成メディア:
 	Captured View:	撮影視野:
+	Captured and Generated:	キャプチャ・生成メディア:
 	Caribbean	カリビアン
 	Cathedral	大聖堂
-	CBR	CBR
-	CEA-608	CEA-608
-	CEA-708	CEA-708
 	Cell Pattern	セルパターン
 	Center Align Text	テキストを中央揃え
-	Center align text	テキストを中央揃え
 	Center Channel Pan	センターチャンネルのパン
-	Center Gradient	中央に配置
+	Center Gradient	グラデーションを中央に配置
 	Center Horizontally	水平方向の中央に整列
 	Center Input	センター入力
 	Center Left	左中央
-	Center of Sphere	球の中心
 	Center Out	中央から外へ
 	Center Point (Latitude)	中心点 (緯度)
 	Center Point (Longitude)	中心点 (経度)
 	Center Right	右中央
 	Center Split	中央分割
 	Center Vertically	垂直方向の中央に整列
+	Center align text	テキストを中央揃え
+	Center at Cut	カットの中央
+	Center of Sphere	球の中心
 	Centred credits that roll up from below the frame and leave at the top.	中央揃えのクレジットが画面の下から現れて上へ流れ、上端から抜けていきます。
 	Cents	セント
 	Cerulean	セルリアン
 	Ch. {n}	Ch {n}
 	Change Mask	マスクを変更
+	Change Sequence Settings	シーケンス設定を変更
+	Change the sequence to match the clip's settings?	クリップの設定に合わせてシーケンスを変更しますか?
 	Change to Color	指定色に変更
 	Changes are copied in the background a moment after each edit. If FilmCraft quits unexpectedly, they are offered the next time it starts.	変更内容は、編集のたびに少し遅れてバックグラウンドでコピーされます。FilmCraft が予期せず終了した場合は、次回の起動時に復元できます。
 	Channel Blur	チャンネルぼかし
@@ -466,10 +516,18 @@
 	Channel Volume	チャンネル音量
 	Channel {n}	チャンネル {n}
 	Chaos	カオス
+	Chapter	チャプター
+	Chapter Marker	チャプターマーカー
 	Chebyshev	チェビシェフ
+	Check for Updates…	アップデートを確認…
 	Checker Wipe	チェッカーワイプ
+	Checking for updates…	アップデートを確認中…
 	Chinese	中国語
 	Choke	チョーク
+	Choose Color…	色を選択…
+	Choose a script	脚本を選択
+	Choose color with system picker	システムのピッカーで色を選択
+	Choose linked take ({count})	リンク済みのテイクを選択 ({count})
 	Chorus	コーラス
 	Chorus/Flanger	コーラス/フランジャー
 	Chroma	クロマ
@@ -494,6 +552,7 @@
 	Clear In and Out	イン点とアウト点をクリア
 	Clear Markers	マーカーをクリア
 	Clear Muddiness	こもりを解消
+	Clear Offscreen	画面外指定を解除
 	Clear Out	アウト点をクリア
 	Clear Poster Frame	ポスターフレームをクリア
 	Clear Recent Directories	最近使用したディレクトリをクリア
@@ -503,6 +562,7 @@
 	Click a command's Shortcut cell and press keys to assign it; + adds another shortcut.	コマンドの「ショートカット」セルをクリックしてキーを押すと割り当てられます。+ で別のショートカットを追加できます。
 	Click a key on the keyboard to see its shortcuts	キーボードのキーをクリックすると、割り当てられたショートカットを表示します
 	Click in the Program monitor to place mask points (drag for curves); click the first point or press Enter to close	プログラムモニターをクリックしてマスクのポイントを配置します (ドラッグで曲線)。最初のポイントをクリックするか Enter キーを押すと、マスクが閉じます
+	Click to cue Source; Command/Ctrl-drag to move this mark to another script line	クリックしてソースを頭出し。Command/Ctrl キーを押しながらドラッグすると、このマークを別の脚本行へ移動できます
 	Click to select all clips to the left in all tracks. Shift-click for a single track.	クリックすると、全トラックでクリック位置より左にあるクリップをすべて選択します。Shift+クリックでは 1 つのトラックだけが対象になります。
 	Click to select all clips to the right in all tracks. Shift-click for a single track.	クリックすると、全トラックでクリック位置より右にあるクリップをすべて選択します。Shift+クリックでは 1 つのトラックだけが対象になります。
 	Click to select, or click in empty space and drag to marquee select. Use Shift, Alt, and Ctrl for other options.	クリックで選択します。何もない場所からドラッグすると範囲選択になります。Shift、Alt、Ctrl キーを併用すると、ほかのオプションも使えます。
@@ -518,6 +578,7 @@
 	Clip Keyframes	クリップのキーフレーム
 	Clip Level	クリッピングレベル
 	Clip Marker	クリップマーカー
+	Clip Mismatch Warning	クリップの不一致に関する警告
 	Clip Name	クリップ名
 	Clip Name:	クリップ名:
 	Clip Names	クリップ名
@@ -528,6 +589,7 @@
 	Clip Volume	クリップの音量
 	Clip {n}	クリップ {n}
 	Clip: {name}	クリップ: {name}
+	Clip: {settings}	クリップ: {settings}
 	Clipping	クリッピング
 	Clips	クリップ
 	Clock Wipe	クロックワイプ
@@ -555,6 +617,10 @@
 	Color Correction	カラー補正
 	Color Distortion	色のゆがみ
 	Color Emboss	カラーエンボス
+	Color Grading	カラーグレーディング
+	Color Grading Preset Thumbnails	カラーグレーディングプリセットのサムネイル
+	Color Grading Presets	カラーグレーディングプリセット
+	Color Grading Section	カラーグレーディングセクション
 	Color Key	カラーキー
 	Color Management · {n} item	カラーマネジメント · {n} 項目
 	Color Management · {n} items	カラーマネジメント · {n} 項目
@@ -568,33 +634,37 @@
 	Color To Leave	残す色
 	Color Tolerance	色の許容値
 	Color Wheels & Match	カラーホイールとマッチ
+	Color picker	カラーピッカー
+	Color selected markers	選択したマーカーに色を設定
 	Color/Black	カラー/ブラック
 	Color/Gray	カラー/グレー
 	Colour Space	カラースペース
 	Column order	列の順序
+	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length	Command キー (Mac) または Ctrl キー (Windows) を押しながらドラッグしてテイクの長さを調整
+	Comment Marker	コメントマーカー
 	Comments:	コメント:
-	Company	会社
 	Comparison View	比較表示
 	Complexity	複雑さ
 	Composite In Back	背面に合成
 	Composite In Front	前面に合成
+	Composite Using	合成に使用
+	Composite Video	コンポジットビデオ
 	Composite in Linear Color	リニアカラーで合成
 	Composite on Original	元の画像に合成
 	Composite on the GPU when available	利用可能な場合は GPU で合成
-	Composite Using	合成に使用
-	Composite Video	コンポジットビデオ
 	Compound Blur	複合ぼかし
 	Compression Before Clipping	クリッピング前の圧縮
 	Compression Level	圧縮レベル
 	Compressor	コンプレッサー
 	Configure…	設定…
+	Confirm Same Footage and Relink	同じ映像と確認して再リンク
 	Conflict: {key} is assigned to {commands} ({ctx})	競合: {key} は「{commands}」に割り当てられています ({ctx})
-	Consolidate and Transcode	統合してトランスコード
 	Consolidate Duplicates	重複を統合
+	Consolidate and Transcode	統合してトランスコード
 	Constant Gain	コンスタントゲイン
 	Constant Power	コンスタントパワー
 	Containers	コンテナー
-	Contains:	内容:
+	Contains:	次を含む:
 	Continuous	連続
 	Continuous Bezier	連続ベジェ
 	Contributors	コントリビューター
@@ -603,11 +673,12 @@
 	Convolution Reverb	コンボリューションリバーブ
 	Cool Blue	クールブルー
 	Cool, desaturated and punchy	寒色寄りで彩度を抑えた、メリハリのある色調
-	Copy and Create Proxies	コピーしてプロキシを作成
 	Copy Paste Includes Sequence Markers	コピーと貼り付けにシーケンスマーカーを含める
+	Copy and Create Proxies	コピーしてプロキシを作成
 	Core Width	コアの幅
 	Corner Pin	コーナーピン
 	Corner Radius	角丸の半径
+	Could not check for updates:\n{error}	アップデートを確認できませんでした:\n{error}
 	Couldn't open your web browser	ウェブブラウザーを開けませんでした
 	Count	個数
 	Countdown Sound Cues	カウントダウン音
@@ -616,27 +687,27 @@
 	Crawl Left	左へクロール
 	Crawl Right	右へクロール
 	Create 4-point polygon mask	4 点の多角形マスクを作成
-	Create a bin of subclips from each detected cut point	検出したカット点ごとにサブクリップのビンを作成
-	Create a caption track or import a caption file.	キャプショントラックを作成するか、キャプションファイルを読み込んでください。
-	Create a clip marker at each detected cut point	検出したカット点ごとにクリップマーカーを作成
-	Create captions	キャプションを作成
 	Create Captions from Transcript…	文字起こしからキャプションを作成…
-	Create ellipse mask	楕円マスクを作成
 	Create Folder For Imported Projects	読み込んだプロジェクト用のフォルダーを作成
-	Create folder for imported projects	読み込んだプロジェクト用のフォルダーを作成する
 	Create Multi-Camera Source Sequence	マルチカメラソースシーケンスを作成
 	Create Multi-Camera Source Sequence…	マルチカメラソースシーケンスを作成…
-	Create new caption track	新規キャプショントラックを作成
-	Create new graphic	新規グラフィックを作成
 	Create Proxies	プロキシを作成
 	Create Proxies…	プロキシを作成…
 	Create Search Bin	検索ビンを作成
 	Create Sidecar File	サイドカーファイルを作成
+	Create a bin of subclips from each detected cut point	検出したカット点ごとにサブクリップのビンを作成
+	Create a caption track or import a caption file.	キャプショントラックを作成するか、キャプションファイルを読み込んでください。
+	Create a clip marker at each detected cut point	検出したカット点ごとにクリップマーカーを作成
+	Create a script or import a plain-text script.	脚本を作成するか、プレーンテキストの脚本を読み込んでください。
+	Create captions	キャプションを作成
+	Create ellipse mask	楕円マスクを作成
+	Create folder for imported projects	読み込んだプロジェクト用のフォルダーを作成する
+	Create new caption track	新規キャプショントラックを作成
+	Create new graphic	新規グラフィックを作成
 	Creating {n} proxy file(s)…	{n} 個のプロキシファイルを作成中…
 	Creative	クリエイティブ
 	Creator	作成者
 	Credits	クレジット
-	CRF (constant quality)	CRF (品質一定)
 	Crop	クロップ
 	Crop Less <-> Smooth More	クロップを減らす <-> 滑らかさを増す
 	Cross Displacement	クロスディスプレイスメント
@@ -653,12 +724,13 @@
 	Current duration {seconds} s	現在の長さ {seconds} s
 	Currently: {loc} — {files} file(s), {size}	現在: {loc} — {files} 個のファイル、{size}
 	Cursor	カーソル
-	Curvature	曲率
 	Curves	カーブ
 	Custom ({n} points)	カスタム ({n} ポイント)
 	Custom ({ratio})	カスタム ({ratio})
 	Custom Color	カスタムカラー
+	Custom Color…	カスタムカラー…
 	Custom Setup	カスタム設定
+	Custom Start	カスタム開始位置
 	Cut to Camera 1	カメラ 1 にカット
 	Cut to Camera 2	カメラ 2 にカット
 	Cut to Camera 3	カメラ 3 にカット
@@ -669,11 +741,14 @@
 	Cut to Camera 8	カメラ 8 にカット
 	Cut to Camera 9	カメラ 9 にカット
 	Cutoff	カットオフ
-	Cyan-teal shadows and warm highlights with a little more contrast	シアン寄りのティールのシャドウと暖色のハイライトに、少し強めのコントラスト
+	Cyan-teal shadows and warm highlights with a little more contrast	シアン寄りのティールのシャドウと暖色のハイライト、やや強めのコントラスト
 	Cycle (in Revolutions)	周期 (回転数)
 	Cycle Evolution	展開をループ
 	D1/DV NTSC (0.9091)	D1/DV NTSC (0.9091)
 	D1/DV PAL (1.0940)	D1/DV PAL (1.0940)
+	DPX	DPX
+	DPX Sequence	DPX 連番画像
+	DVCPRO HD (1.5)	DVCPRO HD (1.5)
 	Damping	ダンピング
 	Damping HF	高域ダンピング
 	Damping LF	低域ダンピング
@@ -682,11 +757,18 @@
 	Darkest	最も暗い
 	Date Modified	変更日
 	Day for night: darker, cooler and less saturated	疑似夜景: 暗めで寒色寄り、彩度を抑えた色調
-	days	日
+	DeEss	歯擦音除去
+	DeEsser	ディエッサー
+	DeHum	ハム除去
+	DeHummer	ハムノイズ除去
+	DeNoise	ノイズ除去
+	DeReverb	リバーブ除去
 	Decay	減衰
 	Decay Time (RT60)	残響時間 (RT60)
-	Decoded frames held for the monitors and thumbnails: {used} of {budget}.	モニターとサムネイル用に保持するデコード済みフレームに、{budget} のうち {used} を使用しています。
+	Decode Quality	デコード品質
+	Decoded frames held for the monitors and thumbnails: {used} of {budget}.	モニターとサムネイル用に保持中のデコード済みフレーム: {budget} 中 {used}。
 	Decoders	デコーダー
+	Decouple Edges	端を分離
 	Decrease Audio Tracks Height	オーディオトラックの高さを縮小
 	Decrease Clip Volume	クリップの音量を下げる
 	Decrease Clip Volume Many	クリップの音量を大幅に下げる
@@ -695,21 +777,17 @@
 	Decrease Leading by Five Units	行送りを 5 単位減らす
 	Decrease Leading by One Unit	行送りを 1 単位減らす
 	Decrease Video Tracks Height	ビデオトラックの高さを縮小
-	DeEss	歯擦音除去
-	DeEsser	ディエッサー
 	Default Audio Tracks	既定のオーディオトラック
-	Default clip size:	既定のクリップサイズ:
-	Default closed caption font	既定のクローズドキャプションフォント
 	Default Emoji font	既定の絵文字フォント
 	Default Input	既定の入力
-	Default language	既定の言語
-	Default location	既定の場所
 	Default Media Scaling	既定のメディアスケーリング
 	Default Output	既定の出力
-	Default paragraph direction	既定の段落の方向
+	Default clip size:	既定のクリップサイズ:
+	Default closed caption font	既定のクローズドキャプションフォント
+	Default language	既定の言語
+	Default location	既定の場所
+	Default paragraph direction	既定の段落方向
 	Default subtitle and text font	既定の字幕・テキストフォント
-	DeHum	ハム除去
-	DeHummer	ハムノイズ除去
 	Delay	ディレイ
 	Delay 1	ディレイ 1
 	Delay 2	ディレイ 2
@@ -717,35 +795,42 @@
 	Delay 4	ディレイ 4
 	Delay and Echo	ディレイとエコー
 	Delete Arrangement	配置を削除
-	Delete Audio Tracks	オーディオトラックを削除する
+	Delete Audio Tracks	オーディオトラックを削除
 	Delete Caption Track	キャプショントラックを削除
 	Delete Caption Tracks	キャプショントラックを削除
 	Delete Captions	キャプションを削除
 	Delete Empty Caption Tracks	空のキャプショントラックを削除
-	Delete files older than	次より古いファイルを削除
 	Delete Graphic Layer	グラフィックレイヤーを削除
 	Delete Guide Template	ガイドテンプレートを削除
+	Delete Line	行を削除
+	Delete Mark	マークを削除
+	Delete Marker	マーカーを削除
+	Delete Markers	マーカーを削除
 	Delete Media Cache Files	メディアキャッシュファイルを削除
-	Delete oldest files when the cache exceeds	キャッシュが次のサイズを超えたら古いファイルから削除
 	Delete Preset	プリセットを削除
+	Delete Redoable Actions	やり直し可能な操作を削除
 	Delete Render Files	レンダリングファイルを削除
 	Delete Render Files In to Out	イン点からアウト点までのレンダリングファイルを削除
 	Delete Search Bin	検索ビンを削除
-	Delete selected captions	選択したキャプションを削除
-	Delete this preset	このプリセットを削除
+	Delete Track	トラックを削除
 	Delete Tracks	トラックを削除
 	Delete Tracks…	トラックを削除…
 	Delete Transcript	文字起こしを削除
-	Delete Video Tracks	ビデオトラックを削除する
+	Delete Video Tracks	ビデオトラックを削除
+	Delete files older than	次より古いファイルを削除
+	Delete oldest files when the cache exceeds	キャッシュが次のサイズを超えたら古いファイルから削除
+	Delete selected captions	選択したキャプションを削除
+	Delete selected markers	選択したマーカーを削除
+	Delete the dimmed actions after the current state? They cannot be redone.	現在の状態より後の淡色表示の操作を削除しますか? やり直すことはできません。
+	Delete this preset	このプリセットを削除
 	Deleted preset “{active}”	プリセット「{active}」を削除しました
-	Deleted {n} file(s), {size}.	{n} 個のファイル、{size} を削除しました。
+	Deleted {n} file(s), {size}.	{n} 個のファイル ({size}) を削除しました。
 	Demo Footage	デモ素材
-	Demo footage	デモ素材
 	Demo Project	デモプロジェクト
+	Demo footage	デモ素材
 	Demo project	デモプロジェクト
-	DeNoise	ノイズ除去
+	Demosaic:	デモザイク:
 	Denoise	ノイズ除去
-	DeReverb	リバーブ除去
 	Desaturate	彩度低減
 	Deselect All Project Items	すべてのプロジェクト項目の選択を解除
 	Destination	出力先
@@ -765,14 +850,14 @@
 	Dip to Color	カラーにディップ
 	Dip to White	白にディップ
 	Dip to White (Legacy)	白にディップ (従来版)
+	DirectX 12 only	DirectX 12 のみ
 	Directional	平行光源
 	Directional Blur	方向ぼかし
 	Directional Blur (Legacy)	方向ぼかし (従来版)
-	DirectX 12 only	DirectX 12 のみ
 	Disable video output when in the background	バックグラウンド時はビデオ出力を無効にする
 	Disabled clips	無効なクリップ
-	Discard take	テイクを破棄
 	Discard Unsaved Changes	未保存の変更を破棄
+	Discard take	テイクを破棄
 	Disk space: original {original} · resulting {result} ({n} files)	ディスク容量: 処理前 {original} · 処理後 {result} ({n} ファイル)
 	Disk space: —	ディスク容量: —
 	Disperse	分散
@@ -800,9 +885,9 @@
 	Don't label speakers	話者にラベルを付けない
 	Dot Color	ドットの色
 	Double-click a sequence in the Project panel to open it here.	プロジェクトパネルでシーケンスをダブルクリックすると、ここで開きます。
+	Double-click to edit Page	ダブルクリックしてページを編集
+	Double-click to edit Scene	ダブルクリックしてシーンを編集
 	Download Speech Model	音声認識モデルをダウンロード
-	DPX	DPX
-	DPX Sequence	DPX 連番画像
 	Draft decoding at reduced playback resolution (H.264: faster, some frames less filtered)	再生解像度を下げたときのドラフトデコード (H.264: 高速化、一部のフレームはフィルター処理を軽減)
 	Drag a clip to slide it between its neighbours.	クリップをドラッグすると、前後のクリップの間でスライドします。
 	Drag a clip to slip its source in/out without moving it.	クリップをドラッグすると、位置はそのままでソースのイン点とアウト点をずらします。
@@ -811,6 +896,8 @@
 	Drag an edit point to roll it: the out of one clip and the in of the next move together.	編集点をドラッグしてロールトリムします。前のクリップのアウト点と次のクリップのイン点が一緒に動きます。
 	Drag inward to round the corners	内側にドラッグして角を丸める
 	Drag the edge of a music clip to remix it to the new duration at musically matching beats.	音楽クリップの端をドラッグすると、曲のビートが合う位置で新しい長さにリミックスします。
+	Drag to change script wrapping	ドラッグして脚本の折り返し位置を変更
+	Drag to change the script's left margin	ドラッグして脚本の左余白を変更
 	Drag to scroll the timeline.	ドラッグしてタイムラインをスクロールします。
 	Drag: move · Alt-click: smooth/corner · Cmd-click: delete	ドラッグ: 移動 · Alt+クリック: スムーズ/コーナー · Cmd+クリック: 削除
 	Drag: move · Alt-click: smooth/corner · Ctrl-click: delete	ドラッグ: 移動 · Alt+クリック: スムーズ/コーナー · Ctrl+クリック: 削除
@@ -819,18 +906,21 @@
 	Dry	ドライ
 	Dry Out	ドライ出力
 	Dry Up a Roomy Voice	響きの多い音声をドライに
-	Duck against:	ダッキングのトリガー:
 	Duck Deep Under Dialogue	セリフに合わせて深くダッキング
 	Duck Under Dialogue	セリフに合わせてダッキング
 	Duck Under Voice and Effects	音声と効果音に合わせてダッキング
+	Duck against:	ダッキングのトリガー:
 	Ducking	ダッキング
 	Duration	長さ
+	Duration (frames):	デュレーション (フレーム):
 	Duration:	長さ:
-	DVCPRO HD (1.5)	DVCPRO HD (1.5)
+	Duration: {tc}	長さ: {tc}
 	Dynamic Audio Waveforms	動的なオーディオ波形
 	Dynamic Link	ダイナミックリンク
 	Dynamic Trim Stop	ダイナミックトリムを停止
 	Dynamics Processing	ダイナミクス処理
+	EDL…	EDL…
+	EQ	EQ
 	Early Reflections	初期反射
 	Earthquake	地震
 	Ease In	イーズイン
@@ -855,6 +945,11 @@
 	Edit Caption Text	キャプションのテキストを編集
 	Edit Columns	列を編集
 	Edit Columns…	列を編集…
+	Edit Custom Color	カスタムカラーを編集
+	Edit Line	行を編集
+	Edit Marker	マーカーを編集
+	Edit Markers	マーカーを編集
+	Edit Marker…	マーカーを編集…
 	Edit Narration	ナレーションを編集
 	Edit Offline File	オフラインファイルを編集
 	Edit Offline…	オフラインファイルを編集…
@@ -863,26 +958,29 @@
 	Edit Subclip…	サブクリップを編集…
 	Edit Workspaces	ワークスペースを編集
 	Edit Workspaces…	ワークスペースを編集…
+	Edit color	色を編集
 	Editable properties:	編集可能なプロパティ:
 	Editing Mode:	編集モード:
-	EDL…	EDL…
-	Effect	エフェクト
+	Editing or removing a swatch leaves assigned colors unchanged.	スウォッチを編集または削除しても、既に割り当てられた色は変更されません。
 	Effect Controls	エフェクトコントロール
 	Effect presets	エフェクトプリセット
-	Effects	エフェクト
 	Ellipse	楕円
 	Ellipse Tool	楕円ツール
 	Elliptical	楕円
 	Empty tracks	空のトラック
+	Enable External Video Output	外部ビデオ出力を有効化
+	Enable HSL Secondary	HSL セカンダリを有効にする
+	Enable Mercury Transmit	Mercury Transmit を有効にする
+	Enable ProRes hardware accelerated encoding, if available	利用可能な場合はハードウェアアクセラレーションによる ProRes エンコードを有効にする
+	Enable Remix	リミックスを有効にする
 	Enable clip and XMP metadata linking	クリップと XMP メタデータのリンクを有効にする
 	Enable developer mode	開発者モードを有効にする
 	Enable hardware accelerated decoding (requires restart)	ハードウェアアクセラレーションによるデコードを有効にする (再起動が必要)
-	Enable HSL Secondary	HSL セカンダリを有効にする
+	Enable hardware two-pass / multipass rate control	ハードウェアによる 2 パス / マルチパスレート制御を有効化
 	Enable language auto-detection	言語の自動検出を有効にする
-	Enable Mercury Transmit	Mercury Transmit を有効にする
-	Enable ProRes hardware accelerated encoding, if available	可能な場合は、ハードウェアアクセラレーションによる ProRes エンコードを有効にする
+	Enable lookahead frame analysis	先読みフレーム解析を有効化
 	Enable proxies	プロキシを有効にする
-	Enable Remix	リミックスを有効にする
+	Enable spatial adaptive quantization	空間適応量子化を有効化
 	Enable track for recording	トラックの録音を有効にする
 	Encapsulate	カプセル化
 	Encoder	エンコーダー
@@ -890,49 +988,56 @@
 	End Color	終了色
 	End Credits	エンドクレジット
 	End Credits – Roll	エンドクレジット – ロール
-	End of Ramp	ランプの終了点
 	End Off Screen	画面外で終了
 	End Point	終点
+	End at Cut	カットの末尾
+	End of Ramp	ランプの終了点
 	End:	終了:
+	End: {tc}	終了: {tc}
 	Ends With	後方一致
 	Enhance Speech	音声を強調
+	Enter a positive duration within the supported speed range.	対応する速度範囲内の正のデュレーションを入力してください。
+	Enter a valid HH:MM:SS:FF timecode	有効な HH:MM:SS:FF 形式のタイムコードを入力してください
+	Enter a valid HTTP or HTTPS URL without credentials	認証情報を含まない有効な HTTP または HTTPS の URL を入力してください
+	Enter six hex digits, for example FF80C0.	6 桁の 16 進数を入力してください (例: FF80C0)。
 	Entire Source	ソース全体
-	Enumerate Cameras	カメラの連番
-	EQ	EQ
+	Enumerate Cameras	カメラに連番を付ける
 	Errors Only	エラーのみ
 	Essential Graphics	基本グラフィックス
 	Essential Sound	基本サウンド
-	EssentialSound	エッセンシャルサウンド
+	EssentialSound	基本サウンド
 	Estimated file size: {size}	推定ファイルサイズ: {size}
 	Events	イベント
+	Every frame a keyframe (edit-friendly, larger files)	全フレームをキーフレーム化 (編集しやすいがファイルサイズ大)
 	Evolution	展開
 	Evolution Options	展開オプション
 	Exact name matches only	名前の完全一致のみ
 	Exciter Amount	エキサイター量
 	Exciter Mode	エキサイターモード
 	Exclude Unused Clips	未使用のクリップを除外
-	Existing XMP files written by other applications are left unchanged.	他のアプリケーションが書き込んだ既存の XMP ファイルは変更されません。
+	Existing XMP files written by other applications are left unchanged.	ほかのアプリケーションが書き込んだ既存の XMP ファイルは変更されません。
 	Exit Trim Mode	トリムモードを終了
 	Expand All Tracks	すべてのトラックを展開
 	Expander	エキスパンダー
 	Exponential Fade	指数フェード
 	Export As Motion Graphics Template	モーショングラフィックステンプレートとして書き出し
 	Export As Motion Graphics Template…	モーショングラフィックステンプレートとして書き出し…
-	Export Audio	オーディオを書き出す
-	Export formats	書き出し形式
+	Export Audio	オーディオを書き出し
 	Export Frame	フレームを書き出し
 	Export Frame (Shift+E)	フレームを書き出し (Shift+E)
 	Export Frame: use Export mode (M6)	フレームの書き出し: 書き出しモードを使用してください (M6)
 	Export Markers as CSV…	マーカーを CSV として書き出し…
-	Export presets	書き出しプリセット
 	Export Preset…	プリセットを書き出し…
+	Export formats	書き出し形式
+	Export presets	書き出しプリセット
 	Export the labels to a preset file…	ラベルをプリセットファイルに書き出し…
 	Export: no file chosen (agents: export.presets.export {path, names})	書き出し: ファイルが選択されていません (エージェント: export.presets.export {path, names})
 	Export: no file chosen (agents: shortcuts.export {path})	書き出し: ファイルが選択されていません (エージェント: shortcuts.export {path})
 	Exported graphics template to {path}	グラフィックステンプレートを {path} に書き出しました
+	Exported {path} as {format}, from its file extension	拡張子に基づき {path} を {format} として書き出しました
 	Exporting	書き出し中
 	Exporting {path}	{path} を書き出し中
-	Exposure	露出
+	Exposure:	露光量:
 	Extend Next Edit To Playhead	次の編集点を再生ヘッドまで延長
 	Extend Previous Edit To Playhead	前の編集点を再生ヘッドまで延長
 	Extend Selected Edit to Playhead	選択した編集点を再生ヘッドまで延長
@@ -946,6 +1051,14 @@
 	Extract selected text	選択したテキストを抽出
 	Eyedropper (pick a color from the Program monitor)	スポイト (プログラムモニターから色を取得)
 	Eyedropper: no picture to sample	スポイト: 色を取得できる画像がありません
+	Eyedropper: the clip's effects changed; arm it again	スポイト: クリップのエフェクトが変更されたため、再度有効にしてください
+	FCPXML…	FCPXML…
+	FFT Filter	FFT フィルター
+	FLAC	FLAC
+	FLAC (lossless)	FLAC (ロスレス)
+	FLAC 48 kHz 24-bit	FLAC 48 kHz 24-bit
+	FLAC stores whole-number samples only	FLAC は整数サンプルのみ保存できます
+	FLAC, stereo 48 kHz 24-bit, lossless	FLAC、ステレオ 48 kHz 24-bit、ロスレス
 	Face Detection (protect skin tones)	顔検出 (肌の色を保護)
 	Fade	フェード
 	Fade In	フェードイン
@@ -956,11 +1069,12 @@
 	Failed: {e}	失敗しました: {e}
 	Falloff	減衰
 	Far Away	遠くで
+	Fast (bilinear)	高速 (バイリニア)
+	Fast Timeline Scroll:	高速タイムラインスクロール:
 	Faster Motion	より速い動き
 	Faux Bold	疑似ボールド
 	Faux Italic	疑似イタリック
 	Favorites only	お気に入りのみ
-	FCPXML…	FCPXML…
 	Feedback	フィードバック
 	Feedback 1	フィードバック 1
 	Feedback 2	フィードバック 2
@@ -970,8 +1084,7 @@
 	Feet + Frames 35mm	フィート + フレーム 35mm
 	Female	女性
 	Fewer · More	少なく · 多く
-	FFT Filter	FFT フィルター
-	Field Options	フィールドのオプション
+	Field Options	フィールドオプション
 	Field Options…	フィールドオプション…
 	Field Order	フィールドオーダー
 	File Extension	ファイル拡張子
@@ -981,48 +1094,50 @@
 	File Types Displayed	表示するファイルの種類
 	File…	ファイル…
 	Fill Background	背景を塗りつぶし
+	Fill Clips	クリップを塗りつぶし
 	Fill Color	塗りの色
-	Fill frame	フレームを埋める
 	Fill Left with Right	右チャンネルを左にコピー
 	Fill Point	塗りつぶしの基点
 	Fill Right with Left	左チャンネルを右にコピー
 	Fill Selector	塗りつぶしの基準
-	Fill the slots above first	先に上のスロットを埋めてください
 	Fill Type	塗りの種類
+	Fill frame	フレームを埋める
+	Fill the slots above first	先に上のスロットを埋めてください
 	Film Dissolve	フィルムディゾルブ
 	Film Dissolve (Legacy)	フィルムディゾルブ (従来版)
 	Film Emulation	フィルム再現
 	Film Roll	フィルムロール
-	FilmCraft always composites in linear light	FilmCraft は常にリニアライトで合成します
 	FilmCraft Graphics Template	FilmCraft グラフィックステンプレート
 	FilmCraft Help…	FilmCraft ヘルプ…
+	FilmCraft Project	FilmCraft プロジェクト
+	FilmCraft Updates	FilmCraft のアップデート
+	FilmCraft always composites in linear light	FilmCraft は常にリニアライトで合成します
+	FilmCraft cannot confirm this is the same footage used by linked Script takes.	FilmCraft はリンクされた脚本のテイクと同じ映像であることを確認できません。
 	FilmCraft hit an error	FilmCraft でエラーが発生しました
 	FilmCraft keeps the rest of the RAM free for other applications.	FilmCraft は残りの RAM をほかのアプリケーション用に空けておきます。
-	FilmCraft on getartcraft.com	getartcraft.com の FilmCraft
 	FilmCraft on GitHub	GitHub の FilmCraft
-	FilmCraft Project	FilmCraft プロジェクト
+	FilmCraft on getartcraft.com	getartcraft.com の FilmCraft
 	FilmCraft quit unexpectedly while “{name}” had unsaved changes.	「{name}」に未保存の変更がある状態で FilmCraft が予期せず終了しました。
 	FilmCraft was closed while “{name}” had unsaved changes.	「{name}」に未保存の変更がある状態で FilmCraft が終了しました。
-	Filter and EQ	フィルターと EQ
+	FilmCraft {version} is currently the newest version available.	FilmCraft {version} は現在利用可能な最新バージョンです。
 	Filter Frequency	フィルター周波数
 	Filter Resonance	フィルターレゾナンス
+	Filter and EQ	フィルターと EQ
 	Final Cut Pro XML…	Final Cut Pro XML…
 	Final Delay	最終ディレイ
+	Final Draft export:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).	Final Draft からの書き出し:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt)\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt)
 	Find Edges	輪郭検出
+	Find in Project	プロジェクト内で表示
+	Find in Script	脚本内を検索
 	Find in:	検索場所:
-	first marker	最初のマーカー
 	Fit to frame	フレームに合わせる
-	FLAC	FLAC
-	FLAC (lossless)	FLAC (ロスレス)
-	FLAC 48 kHz 24-bit	FLAC 48 kHz 24-bit
-	FLAC stores whole-number samples only	FLAC は整数サンプルのみ保存できます
-	FLAC, stereo 48 kHz 24-bit, lossless	FLAC、ステレオ 48 kHz 24-bit、ロスレス
 	Flanger	フランジャー
 	Flare	フレア
 	Flare Brightness	フレアの明るさ
 	Flare Center	フレアの中心
 	Flare Color	フレアの色
 	Flash Cue Marker	フラッシュキューマーカー
+	Flash Cue Point	Flash キューポイント
 	Flatten	フラット化
 	Flicker	ちらつき
 	Flicker Removal	フリッカー除去
@@ -1036,9 +1151,10 @@
 	Focus Size	フォーカスのサイズ
 	Fold Motion	フォールドモーション
 	Foldback	フォールドバック
-	Font family	フォントファミリー
 	Font Style	フォントスタイル
+	Font family	フォントファミリー
 	Fonts used in the project:	プロジェクトで使用されているフォント:
+	For color management parameters, go to the Settings tab in the Color Grading panel.	カラーマネジメントのパラメーターは、カラーグレーディングパネルの「設定」タブにあります。
 	For color management parameters, go to the Settings tab in the Lumetri Color panel.	カラーマネジメントのパラメーターは、Lumetri カラーパネルの「設定」タブにあります。
 	Forest	フォレスト
 	Format and size	形式とサイズ
@@ -1047,10 +1163,9 @@
 	Fractal Influence	フラクタルの影響
 	Fractal Type	フラクタルの種類
 	Frame Blending	フレームブレンド
-	Frame cache for monitors and thumbnails	モニターとサムネイル用のフレームキャッシュ
 	Frame Color	フレームの色
 	Frame Count	フレームカウント
-	Frame Hold Options	フレームホールドのオプション
+	Frame Hold Options	フレームホールドオプション
 	Frame Hold Options…	フレームホールドオプション…
 	Frame Layout	フレームレイアウト
 	Frame Rate	フレームレート
@@ -1060,8 +1175,8 @@
 	Frame Size / Rate	フレームサイズ / レート
 	Frame Size:	フレームサイズ:
 	Frame Width	フレームの幅
+	Frame cache for monitors and thumbnails	モニターとサムネイル用のフレームキャッシュ
 	Frames	フレーム
-	frames	フレーム
 	Frames per Still:	静止画あたりのフレーム数:
 	Framing	フレーミング
 	Free draw bezier	ベジェで自由に描画
@@ -1073,20 +1188,24 @@
 	From	変更元
 	From Bin	ビンから
 	From East	右から
-	From file…	ファイルから…
 	From North	上から
 	From Source Monitor	ソースモニターから
 	From Source Monitor, Match Frame	ソースモニターから (マッチフレーム)
 	From South	下から
+	From West	左から
+	From file…	ファイルから…
+	From preset file:	プリセットファイルから:
 	From the Left	左から
 	From the Right	右から
-	From West	左から
 	Front + LFE	フロント + LFE
 	Front + Rear	フロント + リア
 	Front + Rear + LFE	フロント + リア + LFE
 	Front Only	フロントのみ
 	Full screen	全画面表示
 	Fuzz	ファズ
+	GB	GB
+	GPU Rendering	GPU レンダリング
+	GPU acceleration is unavailable; preview renders on the CPU	GPU アクセラレーションを利用できません。プレビューは CPU でレンダリングされます
 	Gain	ゲイン
 	Gamut Warning Color	色域外警告の色
 	Gang to Program	プログラムと連動
@@ -1097,7 +1216,6 @@
 	Gaussian Blur (Legacy)	ガウスぼかし (従来版)
 	Gaussian Blur from 0 to 60 over the last second	最後の 1 秒でガウスぼかしを 0 から 60 に変化
 	Gaussian Blur from 60 to 0 over the first second	最初の 1 秒でガウスぼかしを 60 から 0 に変化
-	GB	GB
 	Generate	生成
 	Generate Audio Waveform	オーディオ波形を生成
 	Generate Ducking Keyframes	ダッキングキーフレームを生成
@@ -1108,6 +1226,7 @@
 	Generating waveform…	波形を生成中…
 	Get Media File Properties for	メディアファイルのプロパティを取得
 	Get Project Notes	プロジェクトメモを取得
+	Get started with Script	スクリプトを始める
 	Ghosts	ゴースト数
 	Glint	きらめき
 	Glitch	グリッチ
@@ -1126,7 +1245,6 @@
 	Go to Next Caption Segment	次のキャプションセグメントへ移動
 	Go to Next Edit Point	次の編集点へ移動
 	Go to Next Edit Point on Any Track	いずれかのトラックの次の編集点へ移動
-	Go to next keyframe	次のキーフレームへ移動
 	Go to Next Marker	次のマーカーへ移動
 	Go to Out	アウト点へ移動
 	Go to Out (Shift+O)	アウト点へ移動 (Shift+O)
@@ -1134,19 +1252,18 @@
 	Go to Previous Caption Segment	前のキャプションセグメントへ移動
 	Go to Previous Edit Point	前の編集点へ移動
 	Go to Previous Edit Point on Any Track	いずれかのトラックの前の編集点へ移動
-	Go to previous keyframe	前のキーフレームへ移動
 	Go to Previous Marker	前のマーカーへ移動
 	Go to Selected Clip End	選択したクリップの終了位置へ移動
 	Go to Selected Clip Start	選択したクリップの開始位置へ移動
 	Go to Sequence End	シーケンスの終了位置へ移動
 	Go to Sequence Start	シーケンスの開始位置へ移動
 	Go to Split	スプリットへ移動
+	Go to next keyframe	次のキーフレームへ移動
+	Go to previous keyframe	前のキーフレームへ移動
 	Golden Dusk	黄金色の夕暮れ
 	Golden Hour	ゴールデンアワー
 	Good	良好
-	GPU acceleration is unavailable; preview renders on the CPU	GPU アクセラレーションを利用できません。プレビューは CPU でレンダリングされます
-	GPU Rendering	GPU レンダリング
-	Grab bag	一覧
+	Grab bag	その他
 	Gradient Angle	グラデーションの角度
 	Gradient End	グラデーションの終点
 	Gradient Layer	グラデーションレイヤー
@@ -1188,10 +1305,23 @@
 	H.264 3840×2160, VBR 1 pass, 60 Mbps target, AAC 320 kbps	H.264 3840×2160、VBR 1 パス、ターゲット 60 Mbps、AAC 320 kbps
 	H.264 3840×2160, VBR 2 pass, 50 Mbps	H.264 3840×2160、VBR 2 パス、50 Mbps
 	H.264 9:16 portrait for short-form social video, scaled to fill, 12 Mbps	SNS ショート動画向けの H.264 9:16 縦型、フレームを埋めるようにスケール、12 Mbps
+	H.264 High 10 (10-bit 4:2:0) at the sequence's size, constant quality CRF 16, AAC 320 kbps; a 10-bit master	H.264 High 10 (10 ビット 4:2:0)、シーケンスサイズ、固定品質 CRF 16、AAC 320 kbps (10 ビットマスター)
+	H.264 High 10 Intra	H.264 High 10 Intra
+	H.264 High 10 Intra (10-bit 4:2:0, every frame a keyframe), CRF 12, AAC 320 kbps; an edit-friendly intermediate	H.264 High 10 Intra (10 ビット 4:2:0、全フレームキーフレーム)、CRF 12、AAC 320 kbps (編集向け中間形式)
+	H.264 High 10 Master	H.264 High 10 マスター
 	H.264 at the sequence's frame size and rate; 0.05 bits per pixel	シーケンスと同じフレームサイズ・フレームレートの H.264、1 ピクセルあたり 0.05 ビット
 	H.264 at the sequence's frame size and rate; 0.1 bits per pixel	シーケンスと同じフレームサイズ・フレームレートの H.264、1 ピクセルあたり 0.1 ビット
 	H.264 at the sequence's frame size and rate; bitrate adapts to the frame size (0.2 bits per pixel)	シーケンスと同じフレームサイズ・フレームレートの H.264、ビットレートはフレームサイズに応じて変化 (1 ピクセルあたり 0.2 ビット)
 	H.265 (HEVC)	H.265 (HEVC)
+	H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none was found on this machine, and FilmCraft has no software H.265 encoder yet. Choose H.264 or ProRes instead.	H.265 (HEVC) にはハードウェアエンコーダー (NVIDIA GPU では NVENC、macOS では VideoToolbox) が必要ですが、このマシンでは見つかりませんでした。また、FilmCraft にはソフトウェアの H.265 エンコーダーがまだありません。H.264 または ProRes を選択してください。
+	HD Anamorphic 1080 (1.333)	HD アナモルフィック 1080 (1.333)
+	HDR	HDR
+	HDR Graphics White (Nits)	HDR グラフィックスのホワイトレベル (Nits)
+	HDR Range	HDR 範囲
+	HDR Specular	HDR スペキュラー
+	HDR White	HDR ホワイト
+	HLS Vectorscope + Histogram	HLS ベクトルスコープ + ヒストグラム
+	HSL Secondary	HSL セカンダリ
 	Half Saturation	彩度半減
 	Handle Frames:	ハンドルフレーム:
 	Hard Clip	ハードクリップ
@@ -1201,20 +1331,20 @@
 	Hardware (AV1 has no software encoder)	ハードウェア (AV1 にはソフトウェアエンコーダーがありません)
 	Hardware (H.265 has no software encoder)	ハードウェア (H.265 にはソフトウェアエンコーダーがありません)
 	Hardware decoding	ハードウェアデコード
-	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API or NVDEC for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	ハードウェアデコード: 「自動」では、対応しているストリームにはシステムのビデオデコーダー (macOS では VideoToolbox、Windows では Media Foundation、Linux では H.264・HEVC 用の VA-API または NVDEC) を使用し、それ以外のストリームや、ハードウェアで失敗した場合は FilmCraft 独自のデコーダーを使用します。すでに開いているメディアは、開き直すまで現在のデコーダーを使い続けます。
-	HD Anamorphic 1080 (1.333)	HD アナモルフィック 1080 (1.333)
-	HDR	HDR
-	HDR Graphics White (Nits)	HDR グラフィックスのホワイトレベル (Nits)
-	HDR Range	HDR 範囲
-	HDR Specular	HDR スペキュラー
-	HDR White	HDR ホワイト
+	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	ハードウェアデコード: 「自動」では、対応しているストリームにはシステムのビデオデコーダー (macOS では VideoToolbox、Windows では Media Foundation、Linux の H.264 と HEVC では VA-API) を使用し、それ以外のストリームやハードウェアデコードに失敗した場合は FilmCraft 独自のデコーダーを使用します。すでに開いているメディアは、開き直すまで現在のデコーダーを使い続けます。
+	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API or NVDEC for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	ハードウェアデコード: 「自動」では、対応しているストリームにはシステムのビデオデコーダー (macOS では VideoToolbox、Windows では Media Foundation、Linux では H.264・HEVC 用の VA-API または NVDEC) を使用し、それ以外のストリームやハードウェアデコードに失敗した場合は FilmCraft 独自のデコーダーを使用します。すでに開いているメディアは、開き直すまで現在のデコーダーを使い続けます。
 	Head	先頭
-	Head and Tail	先頭と末尾
 	Head Size	頭部サイズ
+	Head and Tail	先頭と末尾
 	Heading	見出し
+	Hex	16 進数
+	Hex color	16 進数カラー
 	Hide All Caption Tracks	すべてのキャプショントラックを非表示
 	Hide Back Face	裏面を非表示
-	High contrast with held highlights and deep shadows	ハイライトを保ちつつシャドウを深く沈めた、高コントラストの色調
+	Hide FilmCraft	FilmCraft を隠す
+	Hide Slider	スライダーを隠す
+	High (gradient-corrected)	高品質 (勾配補正)
+	High 10	High 10
 	High Cutoff	高域カットオフ
 	High Frequency Cut	高域カット
 	High Frequency Damping	高域ダンピング
@@ -1224,6 +1354,7 @@
 	High Shelf	ハイシェルフ
 	High Shelf Gain	ハイシェルフゲイン
 	High Tone	高い声
+	High contrast with held highlights and deep shadows	ハイライトを保ちつつシャドウを深く沈めた、高コントラストの色調
 	Highlight	ハイライト
 	Highlight Blue Balance	ハイライトのブルーバランス
 	Highlight Brightness	ハイライトの明るさ
@@ -1234,25 +1365,23 @@
 	Highlight Threshold	ハイライトのしきい値
 	Highlight Tint	ハイライトの色合い
 	Highlights Lightness	ハイライトの明度
+	Highlights: clipped (highlight recovery is not available yet)	ハイライト: 白飛びあり (ハイライト復元はまだ利用できません)
 	Highpass	ハイパス
 	Hindi	ヒンディー語
 	Hindi digits	ヒンディー数字
-	HLS Vectorscope + Histogram	HLS ベクトルスコープ + ヒストグラム
 	Hold	ホールド
 	Hold Filters	フィルターをホールドする
 	Hold On	ホールド位置
 	Horizontal	水平
-	horizontal	水平
 	Horizontal 16:9	横長 16:9
 	Horizontal Alignment	水平方向の整列
-	Horizontal and Vertical	水平と垂直
 	Horizontal Blocks	水平ブロック数
 	Horizontal Decentering	水平方向の偏心
 	Horizontal Displacement	水平ディスプレイスメント
 	Horizontal Flip	左右反転
 	Horizontal Margin	水平方向の余白
+	Horizontal and Vertical	水平と垂直
 	Hover Scrub	ホバースクラブ
-	HSL Secondary	HSL セカンダリ
 	Hue Center	色相の中心
 	Hue Range	色相の範囲
 	Hue Saturation Curves	色相/彩度カーブ
@@ -1262,6 +1391,7 @@
 	Hue vs Sat	色相 vs 彩度
 	I/O Buffer Size	I/O バッファーサイズ
 	Icon View	アイコン表示
+	If it is the same footage, confirm the relink to preserve their marks. Otherwise cancel and replace the takes in Script.	同じ映像なら再リンクを確認してマークを保持してください。異なる場合はキャンセルし、脚本でテイクを置き換えてください。
 	Ignore Alpha	アルファを無視
 	Ignore Audio	オーディオを無視
 	Ignore Hours	時間の桁を無視
@@ -1271,32 +1401,39 @@
 	Image Overlay	画像のオーバーレイ
 	Image Sequence	連番画像
 	Immersive Video	イマーシブビデオ
+	Import Captions…	キャプションを読み込み…
+	Import From	読み込み元
+	Import Image Sequence…	連番画像を読み込み…
+	Import Presets…	プリセットを読み込み…
+	Import Text…	テキストを読み込み…
 	Import a preset file…	プリセットファイルを読み込み…
 	Import as Image Sequence	連番画像として読み込む
 	Import captions file…	キャプションファイルを読み込み…
-	Import From	読み込み元
 	Import from Media Browser	メディアブラウザーから読み込み
-	Import Image Sequence…	連番画像を読み込み…
 	Import numbered stills as image sequences	連番の静止画を画像シーケンスとして読み込む
-	Import Presets…	プリセットを読み込み…
 	Import: no file chosen (agents: export.presets.import {path})	読み込み: ファイルが選択されていません (エージェント: export.presets.import {path})
 	Import: no file chosen (agents: shortcuts.import {path})	読み込み: ファイルが選択されていません (エージェント: shortcuts.import {path})
+	Imported {n} preset(s)	{n} 件のプリセットを読み込みました
+	Imported {n} preset(s); not imported: {error}	{n} 件のプリセットを読み込みました。読み込めなかった項目: {error}
+	Imported {n} preset(s); {skipped} skipped	{n} 件のプリセットを読み込みました ({skipped} 件スキップ)
+	Imported {n} preset(s); {skipped} skipped, {warnings} with unsupported parameters	{n} 件のプリセットを読み込みました ({skipped} 件スキップ、{warnings} 件に未対応パラメーターあり)
+	Imported {n} preset(s); {warnings} with unsupported parameters	{n} 件のプリセットを読み込みました ({warnings} 件に未対応パラメーターあり)
 	Imported “{name}”	「{name}」を読み込みました
 	Impulse	インパルス
 	In	イン
-	in	イン
-	In a Room	部屋の中で
 	In Point	イン点
 	In Points	イン点
+	In a Room	部屋の中で
 	In the Media Cache	メディアキャッシュ内
 	In the project	プロジェクト内
 	In/Out Duration	イン/アウト間の長さ
+	In:	イン点:
 	In: {name}	イン: {name}
 	Include Alpha Channel	アルファチャンネルを含める
-	Include captions on import	読み込み時にキャプションを含める
 	Include Handles:	ハンドルを含める:
 	Include Preview Files	プレビューファイルを含める
 	Include Proxies	プロキシを含める
+	Include captions on import	読み込み時にキャプションを含める
 	Incoming	次のクリップ
 	Increase Audio Tracks Height	オーディオトラックの高さを拡大
 	Increase Clip Volume	クリップの音量を上げる
@@ -1316,9 +1453,10 @@
 	Input Boost	入力ブースト
 	Input LUT	入力 LUT
 	Insert (,)	挿入 (,)
-	Insert and overwrite sequences as nests or individual clips	シーケンスをネストまたは個別のクリップとして挿入・上書き
 	Insert Edit	挿入編集
 	Insert Frame Hold Segment	フレームホールドセグメントを挿入
+	Insert Line Below	下に行を挿入
+	Insert and overwrite sequences as nests or individual clips	シーケンスをネストまたは個別のクリップとして挿入・上書き
 	Inset	インセット
 	Inside Color	内側の色
 	Install Motion Graphics Template (.fcgt)	モーショングラフィックステンプレートをインストール (.fcgt)
@@ -1331,10 +1469,11 @@
 	Interpret Footage	素材を解釈
 	Interpret Footage…	素材を解釈…
 	Intro Duration	イントロの長さ
+	Invalid duration: {error}	無効なデュレーション: {error}
 	Inverse Falloff	減衰を反転
 	Invert Alpha	アルファを反転
 	Invert Blur	ぼかしを反転
-	Invert Fill	塗りつぶしを反転
+	Invert Fill	塗りを反転
 	Invert Gradient	グラデーションを反転
 	Invert Left	左の位相を反転
 	Invert Right	右の位相を反転
@@ -1347,13 +1486,15 @@
 	Iris Rotation	アイリスの回転
 	Iris Round	円形アイリス
 	Iris Shape	アイリスの形状
-	JetBrains Mono	JetBrains Mono
-	Join the ArtCraft Discord (discord.gg/artcraft)	ArtCraft の Discord に参加 (discord.gg/artcraft)
-	Join Through Edits	スルー編集点を結合
 	JPEG	JPEG
 	JPEG Sequence	JPEG 連番画像
+	JetBrains Mono	JetBrains Mono
+	Join Through Edits	スルー編集点を結合
+	Join the ArtCraft Discord (discord.gg/artcraft)	ArtCraft の Discord に参加 (discord.gg/artcraft)
+	Jump to {caption} label	{caption} ラベルへ移動
 	Kaleidoscope	万華鏡
-	Keep a recovery copy of unsaved changes	未保存の変更の復旧用コピーを保持する
+	Keep Existing Settings	現在の設定を維持
+	Keep a recovery copy of unsaved changes	未保存の変更の復元用コピーを保持する
 	Key	キー
 	Key Color	キーカラー
 	Key Frame Distance	キーフレーム間隔
@@ -1361,21 +1502,22 @@
 	Keyboard: US	キーボード: US 配列
 	Keyboard: US (macOS)	キーボード: US 配列 (macOS)
 	Keying	キーイング
+	LUT	LUT
 	Label Color Presets	ラベルカラープリセット
 	Label Colors	ラベルカラー
 	Label Defaults	既定のラベル
 	Label speakers	話者にラベルを付ける
 	Labels…	ラベル…
 	Language	表示言語
-	Large blocks resolving to the picture over the first second	最初の 1 秒で大きなブロックから元の画像に変化
-	Large centred title, accent rule and subtitle.	中央に大きなタイトルを置き、アクセントの罫線とサブタイトルを添えたデザインです。
 	Large Hall	大きなホール
 	Large Trim Offset	大幅トリムのオフセット
 	Large Volume Adjustment	大幅な音量調整
+	Large blocks resolving to the picture over the first second	最初の 1 秒で大きなブロックから元の画像に変化
+	Large centred title, accent rule and subtitle.	中央に大きなタイトルを置き、アクセントの罫線とサブタイトルを添えたデザインです。
 	Larger	大きく
 	Last auto-save {a}	前回の自動保存 {a}
-	Last auto-save {a} · last recovery copy {j}	前回の自動保存 {a} · 前回の復旧用コピー {j}
-	Last recovery copy {j}	前回の復旧用コピー {j}
+	Last auto-save {a} · last recovery copy {j}	前回の自動保存 {a} · 前回の復元用コピー {j}
+	Last recovery copy {j}	前回の復元用コピー {j}
 	Latch	ラッチ
 	Lavender	ラベンダー
 	Layer Name	レイヤー名
@@ -1386,6 +1528,8 @@
 	Left Align Text	テキストを左揃え
 	Left align text	テキストを左揃え
 	Left channel to device output	左チャンネルを割り当てるデバイス出力
+	Left click is reserved for controlling the application and cannot be assigned.	左クリックはアプリの操作用に予約されているため割り当てできません。
+	Left margin	左余白
 	Left to Right	左から右へ
 	Left to right	左から右
 	Legacy	従来版
@@ -1396,8 +1540,8 @@
 	Levels	レベル
 	Lift	リフト
 	Lift (;)	リフト (;)
+	Lift Shadows	シャドウの持ち上げ
 	Lift selected text	選択したテキストをリフト
-	Lift Shadows	シャドウを持ち上げ
 	Lifted blacks, softer contrast, muted colour	黒を浮かせ、コントラストを弱めた、くすんだ色調
 	Ligatures	合字
 	Light 1	光源 1
@@ -1418,13 +1562,14 @@
 	Limiter Release	リミッターのリリース
 	Limiter Threshold	リミッターのしきい値
 	Line Thickness	線の太さ
+	Line {current} of {total}	{total} 行中 {current} 行目
 	Linear	リニア
 	Linear Dodge (Add)	覆い焼き (リニア) - 加算
-	Linear keyframe thinning	リニアキーフレームの間引き
 	Linear Ramp	リニアランプ
-	Linear to Log	リニアからログ
 	Linear Wipe	リニアワイプ
 	Linear Wipe (Legacy)	リニアワイプ (従来版)
+	Linear keyframe thinning	リニアキーフレームの間引き
+	Linear to Log	リニアからログ
 	Link Channels	チャンネルをリンク
 	Link Media	メディアをリンク
 	Link Media…	メディアをリンク…
@@ -1432,7 +1577,8 @@
 	Linked Selection	リンクされた選択
 	Linked {n} clip(s)	{n} 個のクリップをリンクしました
 	Liquid Distortion	液状ゆがみ
-	Loaded “{name}”	「{name}」をロードしました
+	List Color Grading Presets	カラーグレーディングプリセットを一覧表示
+	Loaded “{name}”	「{name}」を読み込みました
 	Local Drives	ローカルドライブ
 	Local Projects	ローカルプロジェクト
 	Locate…	場所を指定…
@@ -1445,6 +1591,8 @@
 	Look	ルック
 	Look LUT	ルック LUT
 	Look-Ahead Time	先読み時間
+	Lookahead	先読み
+	Looks for a newer FilmCraft release and offers to update.	FilmCraft の新しいリリースを確認し、アップデートを案内します。
 	Loop	ループ
 	Loop marked range	マークした範囲をループ
 	Looping GIF, 640×360 at 15 fps	ループする GIF、640×360、15 fps
@@ -1464,10 +1612,8 @@
 	Lower Third – Rule	ロワーサード – 罫線
 	Lower Third – Slab	ロワーサード – 帯
 	Lower Thirds	ロワーサード
-	lowest (V1…)	最下段 (V1…)
 	Lowpass	ローパス
 	Luma	輝度
-	Luma and Chroma	輝度とクロマ
 	Luma Curve	輝度カーブ
 	Luma Fade	輝度フェード
 	Luma Key	輝度キー
@@ -1475,19 +1621,36 @@
 	Luma Min	最小輝度
 	Luma Min / Max	輝度の最小 / 最大
 	Luma Source	輝度のソース
+	Luma and Chroma	輝度とクロマ
 	Luma vs Sat	輝度 vs 彩度
 	Lumetri	Lumetri
 	Lumetri Color	Lumetri カラー
 	Lumetri Presets	Lumetri プリセット
 	Lumetri Scopes	Lumetri スコープ
 	Luminance Threshold	輝度のしきい値
-	LUT	LUT
+	MB	MB
+	MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT OR Apache-2.0。フォント: Inter、Noto Serif、JetBrains Mono (SIL OFL 1.1)。
+	MP3	MP3
+	MP3 48 kHz 320 kbps	MP3 48 kHz 320 kbps
+	MPEG audio (.mp3), joint stereo 48 kHz at 320 kbps	MPEG オーディオ (.mp3)、ジョイントステレオ 48 kHz、320 kbps
+	MPEG-4 audio (.m4a), stereo 48 kHz AAC-LC at 320 kbps	MPEG-4 オーディオ (.m4a)、ステレオ 48 kHz AAC-LC 320 kbps
+	MXF OP-Atom	MXF OP-Atom
+	MXF OP-Atom DNxHR (Avid)	MXF OP-Atom DNxHR (Avid)
+	MXF OP1a	MXF OP1a
+	MXF OP1a DNxHR HQ	MXF OP1a DNxHR HQ
+	MXF OP1a H.264	MXF OP1a H.264
+	MXF OP1a ProRes 422 HQ	MXF OP1a ProRes 422 HQ
+	MXF OP1a, DNxHR HQ (8-bit 4:2:2), 24-bit 48 kHz PCM, start timecode	MXF OP1a、DNxHR HQ (8 ビット 4:2:2)、24 ビット 48 kHz PCM、開始タイムコード付き
+	MXF OP1a, H.264 High long GOP (0.3 bits per pixel), 24-bit 48 kHz PCM	MXF OP1a、H.264 High ロング GOP (1 ピクセルあたり 0.3 ビット)、24 ビット 48 kHz PCM
+	MXF OP1a, ProRes 422 HQ, 24-bit 48 kHz PCM, start timecode	MXF OP1a、ProRes 422 HQ、24 ビット 48 kHz PCM、開始タイムコード付き
+	MXF export writes integer PCM only	MXF 書き出しは整数 PCM のみに対応しています
 	Magnify	拡大鏡
 	Magnify (Legacy)	拡大鏡 (従来版)
 	Main	メイン
 	Main (8-bit)	メイン (8 ビット)
 	Main (8-bit; Main 10 for HDR sequences)	メイン (8 ビット、HDR シーケンスではメイン 10)
 	Main 10 (10-bit, HDR)	メイン 10 (10 ビット、HDR)
+	Maintain Audio Pitch	オーディオのピッチを維持
 	Maintain pitch while shuttling	シャトル再生時にピッチを維持する
 	Major Radius	長半径
 	Make Offline	オフラインに設定
@@ -1498,6 +1661,8 @@
 	Make {n} selected clip(s) offline. Their clips show the offline slate until you link them again.	選択した {n} 個のクリップをオフラインにします。再びリンクするまで、クリップにはオフライン画面が表示されます。
 	Makeup	メイクアップ
 	Male	男性
+	Manage Colors	色を管理
+	Manage Colors…	色を管理…
 	Manage Guides	ガイドを管理
 	Manage Guides…	ガイドを管理…
 	Manage Saved View Presets	保存した表示プリセットを管理
@@ -1509,12 +1674,17 @@
 	Mark In	イン点をマーク
 	Mark In (Hover Scrub)	イン点をマーク (ホバースクラブ)
 	Mark In (I)	イン点をマーク (I)
+	Mark Offscreen	画面外に指定
 	Mark Out	アウト点をマーク
 	Mark Out (Hover Scrub)	アウト点をマーク (ホバースクラブ)
 	Mark Out (O)	アウト点をマーク (O)
 	Mark Selection	選択範囲をマーク
 	Mark Split	スプリットをマーク
+	Mark or clear the selected candle rows as off-screen	選択したテイクの行の画面外指定を設定または解除
 	Marker	マーカー
+	Marker Color:	マーカーの色:
+	Marker changed or was removed. Reopen it to continue.	マーカーが変更または削除されました。続行するには開き直してください。
+	Marker owner is unavailable	マーカーの参照元が利用できません
 	Markers	マーカー
 	Mask Only	マスクのみ
 	Master Amplitude	マスター振幅
@@ -1522,15 +1692,15 @@
 	Master volume: use the Audio Track Mixer	マスター音量はオーディオトラックミキサーで調整してください
 	Master · {name}	マスター · {name}
 	Mastering	マスタリング
-	Match file properties:	照合するファイルのプロパティ:
 	Match Frame	マッチフレーム
-	Match frame sets in point	マッチフレームでイン点を設定する
 	Match Playhead	再生ヘッドに合わせる
 	Match Source	ソースに合わせる
 	Match Source ({seq_sr} Hz)	ソースに合わせる ({seq_sr} Hz)
 	Match Source – Adaptive High Bitrate	ソースに合わせる – アダプティブ高ビットレート
 	Match Source – Adaptive Low Bitrate	ソースに合わせる – アダプティブ低ビットレート
 	Match Source – Adaptive Medium Bitrate	ソースに合わせる – アダプティブ中ビットレート
+	Match file properties:	照合するファイルのプロパティ:
+	Match frame sets in point	マッチフレームでイン点を設定する
 	Match {n} of {total}	{total} 件中 {n} 件目
 	Match:	一致条件:
 	Matches	一致
@@ -1542,7 +1712,6 @@
 	Maximize Frame	パネルを最大化
 	Maximize or Restore Active Frame	アクティブなパネルを最大化 / 元に戻す
 	Maximize or Restore Frame Under Cursor	カーソル下のパネルを最大化 / 元に戻す
-	Maximum	最大値
 	Maximum Amplitude	最大振幅
 	Maximum Bit Depth	最大ビット深度
 	Maximum Bitrate	最大ビットレート
@@ -1552,12 +1721,11 @@
 	Maximum Reduction	最大低減量
 	Maximum Render Quality	最高レンダリング画質
 	Maximum Scale	最大スケール
-	MB	MB
+	Maximum Zoom Level	最大ズームレベル
 	Media	メディア
 	Media Analysis	メディア解析
 	Media Analysis & Transcription	メディア解析と文字起こし
-	Media Analysis & Transcription…	メディア分析と文字起こし…
-	Media analysis and transcriptions will be cached in the Media Cache folder. Reanalysis won't be required if the media is imported into another project on this computer.	メディアの解析結果と文字起こしは、メディアキャッシュフォルダーにキャッシュされます。このコンピューター上の別のプロジェクトにメディアを読み込んだ場合でも、再解析は必要ありません。
+	Media Analysis & Transcription…	メディア解析と文字起こし…
 	Media Browser	メディアブラウザー
 	Media Browser Settings	メディアブラウザーの設定
 	Media Cache	メディアキャッシュ
@@ -1565,32 +1733,33 @@
 	Media Cache Files	メディアキャッシュファイル
 	Media Cache Management	メディアキャッシュの管理
 	Media Cache…	メディアキャッシュ…
-	Media colour space (from file metadata): {detected}	メディアのカラースペース (ファイルのメタデータから): {detected}
 	Media Duration	メディアの長さ
 	Media End	メディア終了
 	Media File	メディアファイル
-	Media files are deleted	メディアファイルを削除する
-	Media files remain on disk	メディアファイルをディスクに残す
-	Media missing	メディアが見つかりません
 	Media Name:	メディア名:
 	Media Source Channels	メディアソースのチャンネル
 	Media Start	メディア開始
-	Media Start:	メディアの開始:
+	Media Start:	メディア開始:
 	Media Time	メディア時間
 	Media Timecode	メディアのタイムコード
 	Media Type	メディアの種類
+	Media analysis and transcriptions will be cached in the Media Cache folder. Reanalysis won't be required if the media is imported into another project on this computer.	メディアの解析結果と文字起こしは、メディアキャッシュフォルダーにキャッシュされます。このコンピューター上の別のプロジェクトにメディアを読み込んだ場合でも、再解析は必要ありません。
+	Media colour space (from file metadata): {detected}	メディアのカラースペース (ファイルのメタデータから取得): {detected}
+	Media files are deleted	メディアファイルを削除する
+	Media files remain on disk	メディアファイルをディスクに残す
+	Media missing	メディアが見つかりません
 	MediaBrowser	メディアブラウザー
 	MediaCache	メディアキャッシュ
 	Media…	メディア…
 	Medium Room	中くらいの部屋
-	Memory	メモリー
-	Memory…	メモリー…
+	Memory	メモリ
+	Memory…	メモリ…
 	Merge Captions	キャプションを結合
 	Merge Clips	クリップを結合
 	Merge Clips…	クリップを結合…
 	Merge selected captions	選択したキャプションを結合
+	Merged PRs	マージ済み PR
 	Merged clip created	結合クリップを作成しました
-	Merged PRs	マージされた PR
 	Metadata & Timecode Burn-in	メタデータとタイムコードの焼き込み
 	Metadata Display	メタデータ表示
 	Metadata Display…	メタデータ表示…
@@ -1603,15 +1772,13 @@
 	Midtone Red Balance	中間調のレッドバランス
 	Midtones Lightness	中間調の明度
 	Milliseconds	ミリ秒
-	milliseconds	ミリ秒
 	Minimize All Tracks	すべてのトラックを最小化
 	Minimum time	最小時間
 	Minimum time interval thinning	最小時間間隔での間引き
 	Minor Radius	短半径
-	minute(s)	分
 	Mirror Alternate	交互にミラー
+	Mirror Sliders:	スライダーをミラーリング:
 	Missing font replacement	見つからないフォントの代替
-	MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT OR Apache-2.0。フォント: Inter、Noto Serif、JetBrains Mono (SIL OFL 1.1)。
 	Miter join	とがった角
 	Miter limit	マイター制限
 	Mix	ミックス
@@ -1647,7 +1814,8 @@
 	Move All Audio Targets Up	すべてのオーディオターゲットを上へ移動
 	Move All Video Targets Down	すべてのビデオターゲットを下へ移動
 	Move All Video Targets Up	すべてのビデオターゲットを上へ移動
-	Move clips to the lowest track possible	クリップをできるだけ下のトラックへ移動
+	Move Left	左へ移動
+	Move Right	右へ移動
 	Move Selection Down	選択を下に移動
 	Move Selection End	選択を末尾に移動
 	Move Selection Home	選択を先頭に移動
@@ -1656,50 +1824,40 @@
 	Move Selection Page Up	選択を 1 ページ上に移動
 	Move Selection Right	選択を右に移動
 	Move Selection Up	選択を上に移動
+	Move clips to the lowest track possible	クリップをできるだけ下のトラックへ移動
 	Move source clips to Processed Clips bin	ソースクリップを「Processed Clips」ビンに移動
 	Movie	ムービー
 	Movie (audio and video)	ムービー (オーディオとビデオ)
 	Movies, audio and stills from disk	ディスク上のムービー、オーディオ、静止画
-	MPEG-4 audio (.m4a), stereo 48 kHz AAC-LC at 320 kbps	MPEG-4 オーディオ (.m4a)、ステレオ 48 kHz AAC-LC 320 kbps
 	Multi-Camera	マルチカメラ
 	Multi-Camera Audio Follows Video	マルチカメラでオーディオをビデオに追従させる
 	Multi-Camera Layout	マルチカメラのレイアウト
 	Multi-Camera Record	マルチカメラ記録
-	Multi-Camera Record off	マルチカメラ記録: オフ
-	Multi-Camera Record on	マルチカメラ記録: オン
 	Multi-Camera Record On/Off (0)	マルチカメラ記録のオン/オフ (0)
 	Multi-Camera Record On/Off Toggle	マルチカメラ記録のオン/オフを切り替え
+	Multi-Camera Record off	マルチカメラ記録: オフ
+	Multi-Camera Record on	マルチカメラ記録: オン
 	Multi-Camera Selection Top Down	マルチカメラの選択を上から順に
-	Multi-camera source sequence with {n} camera(s)	マルチカメラソースシーケンス (カメラ {n} 台)
 	Multi-Camera View	マルチカメラ表示
+	Multi-camera source sequence with {n} camera(s)	マルチカメラソースシーケンス (カメラ {n} 台)
 	Multiband Compressor	マルチバンドコンプレッサー
 	Multicam	マルチカメラ
 	Multichannel Mono Media	マルチチャンネルのモノラルメディア
+	Multipass	マルチパス
 	Multiple Clips Selected	複数のクリップを選択中
 	Multiplexer	マルチプレクサー
 	Multitap Delay	マルチタップディレイ
 	Music	音楽
 	Mute	ミュート
-	Mute input during timeline recording	タイムラインでの録音中は入力をミュートする
 	Mute Send	センドをミュート
-	MXF export writes integer PCM only	MXF 書き出しは整数 PCM のみです
-	MXF OP-Atom	MXF OP-Atom
-	MXF OP-Atom DNxHR (Avid)	MXF OP-Atom DNxHR (Avid)
-	MXF OP1a	MXF OP1a
-	MXF OP1a DNxHR HQ	MXF OP1a DNxHR HQ
-	MXF OP1a H.264	MXF OP1a H.264
-	MXF OP1a ProRes 422 HQ	MXF OP1a ProRes 422 HQ
-	MXF OP1a, DNxHR HQ (8-bit 4:2:2), 24-bit 48 kHz PCM, start timecode	MXF OP1a、DNxHR HQ (8-bit 4:2:2)、24-bit 48 kHz PCM、開始タイムコード付き
-	MXF OP1a, H.264 High long GOP (0.3 bits per pixel), 24-bit 48 kHz PCM	MXF OP1a、H.264 High ロング GOP (1 ピクセルあたり 0.3 ビット)、24-bit 48 kHz PCM
-	MXF OP1a, ProRes 422 HQ, 24-bit 48 kHz PCM, start timecode	MXF OP1a、ProRes 422 HQ、24-bit 48 kHz PCM、開始タイムコード付き
+	Mute input during timeline recording	タイムラインでの録音中は入力をミュートする
 	My Shortcuts	マイショートカット
 	My Templates	マイテンプレート
-	Name (A–Z)	名前 (A–Z)
-	Name and role on a coloured slab that widens with the name.	名前の長さに合わせて幅が広がる色付きの帯に、名前と肩書きを表示します。
 	Name Color	名前の色
-	Name over a thin rule that always matches the name's width.	名前の下に、常に名前と同じ幅の細い罫線を引きます。
 	Name Overlay	名前のオーバーレイ
 	Name Size	名前のサイズ
+	Name and role on a coloured slab that widens with the name.	名前の長さに合わせて幅が広がる色付きの帯に、名前と肩書きを表示します。
+	Name over a thin rule that always matches the name's width.	名前の下に、常に名前と同じ幅の細い罫線を引きます。
 	Narrow	狭い
 	Navigate to End of Segment	セグメントの末尾へ移動
 	Navigate to Next Line	次の行へ移動
@@ -1730,35 +1888,42 @@
 	New Text	新規テキスト
 	New Text Layer	新規テキストレイヤー
 	New {format} track	新規 {format} トラック
+	Next Multi-Camera Page	次のマルチカメラページ
 	Next in Sequence	シーケンス内の次
 	Next in Track	トラック内の次
-	Next Multi-Camera Page	次のマルチカメラページ
+	Next match (Enter)	次の一致 (Enter)
 	Next to original media files	元のメディアファイルと同じ場所
 	Next to the media	メディアと同じ場所
 	Next to the original media, in a Proxies folder	元のメディアと同じ場所の Proxies フォルダー
+	Next: {name}	次: {name}
 	Night	夜
 	Night Exterior	夜の屋外
+	No Fields (Progressive Scan)	フィールドなし (プログレッシブスキャン)
+	No Motion	動きなし
+	No Scroll	スクロールなし
 	No background jobs.	バックグラウンドジョブはありません。
 	No candidates yet — Search a folder or Locate the file.	候補はまだありません。フォルダーを検索するか、ファイルの場所を指定してください。
 	No captions on this track. Press + to add one at the playhead.	このトラックにはキャプションがありません。+ を押すと、再生ヘッドの位置に追加できます。
-	no Chinese font is installed on this system; the interface stays in English	このシステムには中国語フォントがインストールされていないため、表示は英語のままです
 	No contributor data was built into this copy.	このビルドにはコントリビューターのデータが含まれていません。
 	No effects	エフェクトはありません
 	No events.	イベントはありません。
 	No export preset named `{name}`	「{name}」という名前の書き出しプリセットはありません
-	No Fields (Progressive Scan)	フィールドなし (プログレッシブスキャン)
-	no GPU adapter: the CPU compositor is used	GPU アダプターがありません: CPU コンポジターを使用します
-	no Japanese font is installed on this system; the interface stays in English	このシステムには日本語フォントがインストールされていないため、表示は英語のままです
-	no Korean font is installed on this system; the interface stays in English	このシステムには韓国語フォントがインストールされていないため、表示は英語のままです
+	No markers	マーカーはありません
 	No markers. Press M to add one.	マーカーはありません。M キーを押すと追加できます。
+	No matches	一致なし
 	No matching captions.	一致するキャプションはありません。
+	No matching markers	一致するマーカーはありません
+	No matching text.	一致するテキストはありません。
 	No model credits were built into this copy.	このビルドにはモデルのクレジットが含まれていません。
-	No Motion	動きなし
 	No multi-camera clip at the playhead	再生ヘッドの位置にマルチカメラクリップがありません
 	No plugins are installed. Changes will take effect the next time you start FilmCraft.	プラグインはインストールされていません。変更は次回 FilmCraft の起動時に反映されます。
+	No presets folder: the app has no data directory	プリセットフォルダーがありません: アプリのデータディレクトリが設定されていません
+	No saved colors	保存した色はありません
 	No saved guide templates.	保存されたガイドテンプレートはありません。
-	No Scroll	スクロールなし
+	No sequence open	シーケンスが開かれていません
+	No source clip open	ソースクリップが開かれていません
 	No templates match.	一致するテンプレートはありません。
+	No text graphics in this sequence. Add text with the Type tool.	このシーケンスにテキストグラフィックはありません。テキストツールでテキストを追加してください。
 	Noise & Grain	ノイズ・グレイン
 	Noise (Legacy)	ノイズ (従来版)
 	Noise Level	ノイズレベル
@@ -1768,13 +1933,12 @@
 	Normalize All Peaks to:	すべてのピークをノーマライズ:
 	Normalize Max Peak to:	最大ピークをノーマライズ:
 	Normalize Mix Track	ミックストラックをノーマライズ
-	Normalize Mix Track to:	ミックストラックのノーマライズ値:
+	Normalize Mix Track to:	ミックストラックをノーマライズ:
 	Normalize Mix Track…	ミックストラックをノーマライズ…
-	not available in this session	このセッションでは利用できません
-	Not matched yet	まだマッチしていません
 	Not Now	後で
-	Not supported by FilmCraft's encoders yet	FilmCraft のエンコーダーはまだ対応していません
-	Not supported in FilmCraft yet	FilmCraft ではまだサポートされていません
+	Not matched yet	まだマッチしていません
+	Not supported by FilmCraft's encoders yet	FilmCraft のエンコーダーではまだ対応していません
+	Not supported in FilmCraft yet	FilmCraft ではまだ対応していません
 	Notch 1	ノッチ 1
 	Notch 2	ノッチ 2
 	Notch 3	ノッチ 3
@@ -1783,6 +1947,7 @@
 	Notch 6	ノッチ 6
 	Notch Filter	ノッチフィルター
 	Notch Width	ノッチ幅
+	Notes	メモ
 	Notes for this project: to-dos, instructions, frame numbers… Saved with the project.	このプロジェクトのメモ: やること、指示、フレーム番号など… プロジェクトと一緒に保存されます。
 	Nothing found with that name.	その名前に一致するものは見つかりませんでした。
 	Nothing is assigned to this key	このキーには何も割り当てられていません
@@ -1800,21 +1965,24 @@
 	Nudge Selected Object to right by one	選択したオブジェクトを 1 単位右へ微調整
 	Nudge Selected Object up by five	選択したオブジェクトを 5 単位上へ微調整
 	Nudge Selected Object up by one	選択したオブジェクトを 1 単位上へ微調整
-	Nudge Volume +1dB	音量を +1dB 微調整
-	Nudge Volume +3dB	音量を +3dB 微調整
-	Nudge Volume -1dB	音量を -1dB 微調整
-	Nudge Volume -3dB	音量を -3dB 微調整
+	Nudge Volume +1dB	音量を +1 dB 微調整
+	Nudge Volume +3dB	音量を +3 dB 微調整
+	Nudge Volume -1dB	音量を -1 dB 微調整
+	Nudge Volume -3dB	音量を -3 dB 微調整
+	Number Of Echoes	エコーの数
 	Number of Audio Clips:	オーディオクリップ数:
 	Number of Channels:	チャンネル数:
-	Number Of Echoes	エコーの数
 	Number of Harmonics	倍音の数
-	Numbered BMP stills (24-bit)	連番 BMP 静止画 (24-bit)
-	Numbered DPX stills (10-bit RGB)	連番 DPX 静止画 (10-bit RGB)
+	Numbered BMP stills (24-bit)	連番 BMP 静止画 (24 ビット)
+	Numbered DPX stills (10-bit RGB)	連番 DPX 静止画 (10 ビット RGB)
 	Numbered JPEG stills (quality 90)	連番 JPEG 静止画 (品質 90)
-	Numbered OpenEXR stills (half float, linear, uncompressed)	連番 OpenEXR 静止画 (16-bit 浮動小数点、リニア、非圧縮)
+	Numbered OpenEXR stills (half float, linear, uncompressed)	連番 OpenEXR 静止画 (16 ビット浮動小数点、リニア、非圧縮)
 	Numbered PNG stills at the sequence's frame size	シーケンスと同じフレームサイズの連番 PNG 静止画
-	Numbered Targa stills (24-bit, uncompressed)	連番 Targa 静止画 (24-bit、非圧縮)
-	Numbered TIFF stills (RGB, 8-bit)	連番 TIFF 静止画 (RGB、8-bit)
+	Numbered TIFF stills (RGB, 8-bit)	連番 TIFF 静止画 (RGB、8 ビット)
+	Numbered Targa stills (24-bit, uncompressed)	連番 Targa 静止画 (24 ビット、非圧縮)
+	OMF Export Settings	OMF 書き出し設定
+	OMF Title:	OMF タイトル:
+	OMF…	OMF…
 	Obsolete	旧式
 	Offline All	すべてオフライン
 	Offline File…	オフラインファイル…
@@ -1822,46 +1990,48 @@
 	Offset Audio by:	オーディオのオフセット:
 	Offset From	開始オフセット
 	Offset To	終了オフセット
-	OMF Export Settings	OMF 書き出し設定
-	OMF Title:	OMF タイトル:
-	OMF…	OMF…
 	Omni	全方向光源
 	On Original Image	元の画像上
 	On Transparent	透明背景上
 	Opacity 0 → 100 % over the first second	最初の 1 秒で不透明度を 0 → 100 % に変化
 	Opacity 100 → 0 % over the last second	最後の 1 秒で不透明度を 100 → 0 % に変化
-	Open a sequence to export	書き出すシーケンスを開いてください
-	Open a sequence to see its transcript	文字起こしを表示するにはシーケンスを開いてください
-	Open a sequence to work with captions	キャプションを扱うにはシーケンスを開いてください
 	Open Air	屋外
 	Open Bin	ビンを開く
 	Open Demo Project	デモプロジェクトを開く
+	Open In Source Monitor	ソースモニターで開く
+	Open Ingest Settings	取り込み設定を開く
+	Open Link	リンクを開く
+	Open Most Recent	前回のプロジェクトを開く
+	Open Presets Folder	プリセットフォルダーを開く
+	Open Project…	プロジェクトを開く…
+	Open Script	脚本を開く
+	Open Search	検索を開く
+	Open a sequence to export	書き出すシーケンスを開いてください
+	Open a sequence to search its graphics	グラフィックを検索するにはシーケンスを開いてください
+	Open a sequence to see its transcript	文字起こしを表示するにはシーケンスを開いてください
+	Open a sequence to work with captions	キャプションを扱うにはシーケンスを開いてください
 	Open in New Tab	新しいタブで開く
 	Open in New Window	新しいウィンドウで開く
-	Open in new window	新しいウィンドウで開く
 	Open in Place	その場で開く
-	Open in place	その場で開く
-	Open In Source Monitor	ソースモニターで開く
 	Open in Source Monitor	ソースモニターで開く
 	Open in Timeline	タイムラインで開く
-	Open Ingest Settings	取り込み設定を開く
-	Open Most Recent	前回のプロジェクトを開く
+	Open in new window	新しいウィンドウで開く
+	Open in place	その場で開く
 	Open new tab	新しいタブで開く
-	Open Project…	プロジェクトを開く…
-	Open Search	検索を開く
-	Open this address in your browser yourself:	このアドレスをご自身でブラウザーで開いてください：
-	Opened {url}	{url} を開きました
+	Open this address in your browser yourself:	このアドレスをブラウザーで直接開いてください:
 	OpenEXR	OpenEXR
 	OpenEXR Sequence	OpenEXR 連番画像
-	Opens in your web browser: {url}	ウェブブラウザーで開きます：{url}
-	Opens up the shadows	シャドウを明るくします
 	OpenTimelineIO…	OpenTimelineIO…
+	Opened {url}	{url} を開きました
+	Opens in your web browser: {url}	ウェブブラウザーで開きます: {url}
+	Opens this address in your web browser	このアドレスを Web ブラウザーで開きます
+	Opens up the shadows	シャドウを明るくします
 	Optical Flow	オプティカルフロー
+	Options:	オプション:
 	Order	オーダー
 	Ordering:	並び順:
 	Orientation	向き
 	Out	アウト
-	out	アウト
 	Out Point	アウト点
 	Out Points	アウト点
 	Out: {name}	アウト: {name}
@@ -1869,6 +2039,7 @@
 	Outgoing	前のクリップ
 	Output Gain	出力ゲイン
 	Output Mapping	出力マッピング
+	Output color space: scene-linear Rec. 709	出力色空間: シーンリニア Rec. 709
 	Outro Duration	アウトロの長さ
 	Outside Color	外側の色
 	Overflow	オーバーフロー
@@ -1878,6 +2049,9 @@
 	Overwrite (.)	上書き (.)
 	Overwrite Edit	上書き編集
 	Overwrite with Current View	現在の表示で上書き
+	PNG	PNG
+	PNG Sequence	PNG 連番画像
+	PNG or JPEG file	PNG または JPEG ファイル
 	Page Peel	ページピール
 	Page Scroll	ページスクロール
 	Page Turn	ページめくり
@@ -1891,8 +2065,8 @@
 	Pan	パン
 	Pan (Y Axis)	パン (Y 軸)
 	Pan / balance (drag; double-click: centre)	パン / バランス (ドラッグで調整、ダブルクリックで中央)
-	Panel shortcuts override application shortcuts while that panel has focus	パネルのショートカットは、そのパネルにフォーカスがある間、アプリケーションのショートカットより優先されます
 	Panel Wipe	パネルワイプ
+	Panel shortcuts override application shortcuts while that panel has focus	パネルのショートカットは、そのパネルにフォーカスがある間、アプリケーションのショートカットより優先されます
 	Panels	パネル数
 	Panner	パンナー
 	Panner - Ambisonics	パンナー - アンビソニックス
@@ -1906,6 +2080,7 @@
 	Paste Attributes	属性を貼り付け
 	Paste Attributes…	属性を貼り付け…
 	Paste Insert	挿入して貼り付け
+	Pasted text exceeds the 4 MiB limit.	貼り付けたテキストが 4 MiB の上限を超えています。
 	Path Points	パスのポイント
 	Path: {path}	パス: {path}
 	Pause Media Encoder queue during playback	再生中は Media Encoder のキューを一時停止する
@@ -1923,6 +2098,7 @@
 	Phosphor Color	蛍光体の色
 	Photocopy	コピー機風
 	Photocopy Color	コピー機風 (カラー)
+	PiP 35% Upper Right	PiP 35% 右上
 	Picture-in-picture: 35 % scale in the upper right	ピクチャーインピクチャー: スケール 35 % で右上に配置
 	Pillow	ピロー
 	Pin All	すべて固定
@@ -1931,24 +2107,25 @@
 	Pin Vertical	垂直方向を固定
 	Pinned Edges	固定する辺
 	Pinning	固定
-	PiP 35% Upper Right	PiP 35% 右上
 	Pitch Shifter	ピッチシフター
 	Pixel Aspect Ratio:	ピクセルアスペクト比:
 	Place files dropped onto the Timeline directly on the Timeline	タイムラインにドロップしたファイルをタイムラインに直接配置
 	Placement	配置
 	Placement:	配置:
+	Plain text .txt supported.	プレーンテキストの .txt ファイルに対応しています。
+	Plain-text script	プレーンテキストの脚本
 	Plate	プレート
 	Plateau Wipe	プラトーワイプ
 	Plateaus	プラトー数
 	Plates	プレート
-	Play after rendering previews	プレビューのレンダリング後に再生する
 	Play Around	前後を再生
 	Play Around Edit (Space loops, Shift+K once)	編集点の前後を再生 (Space でループ、Shift+K で 1 回)
+	Play In to Out	イン点からアウト点まで再生
+	Play In to Out with Preroll/Postroll	プリロール/ポストロール付きでイン点からアウト点まで再生
+	Play Source	ソースを再生
+	Play after rendering previews	プレビューのレンダリング後に再生する
 	Play audio while scrubbing in Source and Program Monitors	ソースモニターとプログラムモニターでのスクラブ中にオーディオを再生する
 	Play from Playhead to Out Point	再生ヘッドからアウト点まで再生
-	Play In to Out	イン点からアウト点まで再生
-	Play In to Out with Preroll/Postroll	プリロール/ポストロール付きでインからアウトまで再生
-	Play Source	ソースを再生
 	Play-Stop Toggle (Space)	再生/停止を切り替え (Space)
 	Play/Stop	再生/停止
 	Playback	再生
@@ -1956,13 +2133,12 @@
 	Playback starts the pre-roll before the playhead (or the In point); with In/Out marked, recording punches in and out there.	再生は、再生ヘッド (またはイン点) のプリロール分手前から始まります。イン点とアウト点を設定している場合は、その位置でパンチイン・パンチアウトして録音します。
 	Playback…	再生…
 	Playhead	再生ヘッド
+	Playhead Centering	再生ヘッドの中央寄せ
+	Playhead Centering Range	再生ヘッドの中央寄せ範囲
 	Playhead position determines trim monitor loop playback	トリムモニターのループ再生で再生ヘッドの位置を基準にする
 	Playhead:	再生ヘッド:
 	Plugins	プラグイン
 	Plugins…	プラグイン…
-	PNG	PNG
-	PNG or JPEG file	PNG または JPEG ファイル
-	PNG Sequence	PNG 連番画像
 	Podcast Voice	ポッドキャスト向けの声
 	Point 1	ポイント 1
 	Point 1 Color	ポイント 1 の色
@@ -1989,6 +2165,7 @@
 	Pop Motion	ポップモーション
 	Position & Rotation	位置・回転
 	Position Amount	移動量
+	Position Indicator	位置インジケーター
 	Position, Scale & Rotation	位置・スケール・回転
 	Position, Scale, Rotation	位置・スケール・回転
 	Position: bottom	位置: 下
@@ -2000,19 +2177,24 @@
 	Posterize	ポスタライズ
 	Posterize Time	時間のポスタライズ
 	Postroll	ポストロール
-	pre 	プリ 
 	Pre-Delay	プリディレイ
 	Pre-Fader	プリフェーダー
 	Pre-roll:	プリロール:
 	Preroll	プリロール
 	Presence Lift	プレゼンスを強調
 	Preserve Scale	スケールを保持
+	Preset library is up to date	プリセットライブラリは最新です
+	Preset library updated	プリセットライブラリを更新しました
+	Preset library updated: {imported} loaded, {removed} removed	プリセットライブラリを更新しました: {imported} 件読み込み、{removed} 件削除
 	Preset name	プリセット名
 	Preview Area	プレビューエリア
 	Preview File Format:	プレビューファイル形式:
-	Previous in Sequence	シーケンス内の前
-	Previous in Track	トラック内の前
 	Previous Multi-Camera Page	前のマルチカメラページ
+	Previous in Sequence	シーケンス内の前の項目
+	Previous in Track	トラック内の前の項目
+	Previous match (Shift+Enter)	前の一致 (Shift+Enter)
+	Previous: {name}	前: {name}
+	Prioritise Audio	オーディオを優先
 	ProcAmp	プロセスアンプ
 	Processing Options	処理オプション
 	Program	プログラム
@@ -2020,6 +2202,7 @@
 	Progress	進行状況
 	Project	プロジェクト
 	Project Auto Save:	プロジェクトの自動保存:
+	Project Colors	プロジェクトカラー
 	Project Manager	プロジェクトマネージャー
 	Project Manager: writing {path}	プロジェクトマネージャー: {path} を書き込み中
 	Project Manager…	プロジェクトマネージャー…
@@ -2028,9 +2211,9 @@
 	Project Settings	プロジェクト設定
 	Project View Preset {n}	プロジェクト表示プリセット {n}
 	Project: {name}	プロジェクト: {name}
+	ProjectPanel	プロジェクトパネル
 	Projecting cap	突き出た端
 	Projection:	投影法:
-	ProjectPanel	プロジェクトパネル
 	Projects	プロジェクト
 	Project…	プロジェクト…
 	Protect Highlights	ハイライトを保護
@@ -2043,6 +2226,7 @@
 	Push (Legacy)	プッシュ (従来版)
 	Q	Q
 	Quality (CRF)	品質 (CRF)
+	Quantizer (QP)	量子化値 (QP)
 	Queue ({n})	キュー ({n})
 	Quick Export	クイック書き出し
 	Quick Export: open a sequence first	クイック書き出し: 先にシーケンスを開いてください
@@ -2061,16 +2245,21 @@
 	QuickTime, ProRes 4444 (4:4:4), 24-bit 48 kHz PCM	QuickTime、ProRes 4444 (4:4:4)、24-bit 48 kHz PCM
 	QuickTime, ProRes 4444 XQ (4:4:4), 24-bit 48 kHz PCM	QuickTime、ProRes 4444 XQ (4:4:4)、24-bit 48 kHz PCM
 	Quit FilmCraft	FilmCraft を終了
+	RAM reserved for other applications	他のアプリケーション用に確保する RAM
+	RGB Curves	RGB カーブ
+	RGB Split	RGB 分割
+	RGB-White	RGB (白)
+	RGBA Channels	RGBA チャンネル
 	Radial Blur	放射状ぼかし
 	Radial Ramp	放射状ランプ
 	Radial Wipe	放射状ワイプ
 	Radial Wipe (Legacy)	放射状ワイプ (従来版)
 	Radio Announcer	ラジオアナウンサー
 	Radio Voice	ラジオ風の声
-	RAM reserved for other applications	他のアプリケーション用に確保する RAM
 	Ramp	ランプ
 	Ramp Shape	ランプの形状
 	Random Seed	ランダムシード
+	Range marker	範囲マーカー
 	Rate Stretch Tool	レートストレッチツール
 	Ratio	レシオ
 	Ray	光線
@@ -2080,7 +2269,9 @@
 	Rays Only	光線のみ
 	Razor Tool	カミソリツール
 	Read	読み取り
-	Ready	準備完了
+	Read Video Scopes	ビデオスコープを読み取り
+	Reattach this candle's source first.	先にこのキャンドルのソースを再接続してください。
+	Rebind to Selected Project Clip	選択したプロジェクトクリップに再割り当て
 	Rec. 2100	Rec. 2100
 	Rec. 601	Rec. 601
 	Rec. 709	Rec. 709
@@ -2088,13 +2279,15 @@
 	Recent Directories	最近使用したディレクトリ
 	Recognize when different speakers are talking	話者の切り替わりを認識
 	Reconnect Full Resolution Media…	フル解像度メディアに再接続…
+	Reconnect every matching candle in all scripts. Matching footage keeps its marks; other replacements require review.	すべてのスクリプト内の一致するキャンドルを再接続します。一致するフッテージはマークを維持し、その他の置き換えは確認が必要です。
+	Reconnected {count} Script candle(s)	{count} 件のスクリプトキャンドルを再接続しました
 	Record	記録
 	Record (voice-over on the record-enabled track)	録音 (録音が有効なトラックにナレーションを収録)
 	Recorded {n} multi-camera cut(s)	{n} 個のマルチカメラカットを記録しました
 	Recording voice-over…	ナレーションを録音中…
 	Recover Unsaved Changes	未保存の変更を復元
-	Recover unsaved changes from {when}?	{when} の未保存の変更を復元しますか？
 	Recover Unsaved Changes…	未保存の変更を復元…
+	Recover unsaved changes from {when}?	{when} の未保存の変更を復元しますか?
 	Recovery copy: {dir}	復旧用コピー: {dir}
 	Red Blurriness	赤のぼかし
 	Red Curve	レッドカーブ
@@ -2105,7 +2298,7 @@
 	Red-Const	赤-定数
 	Red-Green	赤-緑
 	Red-Red	赤-赤
-	Reduce Axis	低減の対象
+	Reduce Axis	低減する軸
 	Reduce By	減衰量
 	Reduce Interlace Flicker	インターレースのちらつきを軽減
 	Reduce Reverb	リバーブを軽減
@@ -2123,12 +2316,13 @@
 	Reframe Offset	リフレームのオフセット
 	Reframe Zoom	リフレームのズーム
 	Refresh Changed Media	変更されたメディアを更新
-	Refresh growing Files Every	書き込み中のファイルの更新間隔
 	Refresh Project	プロジェクトを更新
 	Refresh Sort Order	並べ替え順を更新
+	Refresh growing Files Every	書き込み中のファイルの更新間隔
 	Rel	リリース
 	Release	リリース
 	Release Time	リリース時間
+	Relink canceled; Script marks were preserved.	再リンクをキャンセルしました。脚本のマークは保持されました。
 	Relink others automatically	他のクリップを自動的に再リンク
 	Remaining	残り時間
 	Remix	リミックス
@@ -2136,67 +2330,77 @@
 	Remix Properties…	リミックスのプロパティ…
 	Remix Tool	リミックスツール
 	Remixed to {seconds} s	{seconds} s にリミックスしました
-	Remixing music to a target duration is not available yet. Trim the clip and add a crossfade instead.	音楽を目標の長さにリミックスする機能は、まだ利用できません。代わりにクリップをトリムして、クロスフェードを追加してください。
+	Remixing music to a target duration is not available yet. Trim the clip and add a crossfade instead.	音楽を目標の長さにリミックスする機能は、まだ利用できません。代わりにクリップをトリミングして、クロスフェードを追加してください。
 	Remove Attributes	属性を削除
 	Remove Attributes…	属性を削除…
 	Remove Audio from AV Clip	AV クリップからオーディオを削除
+	Remove Custom Color	カスタムカラーを削除
 	Remove Effect	エフェクトを削除
 	Remove Filler Words	フィラーワードを削除
-	Remove filler words	フィラーワードを削除
 	Remove Fringe	フリンジを除去
-	Remove from Favorites	お気に入りから削除
-	Remove keyframe	キーフレームを削除
-	Remove Media Cache Files	メディアキャッシュファイルの削除
+	Remove Media Cache Files	メディアキャッシュファイルを削除
 	Remove Pauses	無音部分を削除
 	Remove Row	行を削除
 	Remove Send	センドを削除
 	Remove Unused	未使用の項目を削除
-	Render at Maximum Depth	最大深度でレンダリングする
+	Remove filler words	フィラーワードを削除
+	Remove from Favorites	お気に入りから削除
+	Remove keyframe	キーフレームを削除
+	Remove saved color	保存した色を削除
 	Render Audio	オーディオをレンダリング
-	Render audio clip effects	オーディオクリップのエフェクトをレンダリングする
-	Render audio when rendering video	ビデオのレンダリング時にオーディオもレンダリングする
 	Render Edit in Audition files to:	Audition で編集するファイルのレンダリング先:
 	Render Effects In to Out	イン点からアウト点までのエフェクトをレンダリング
 	Render In to Out	イン点からアウト点までをレンダリング
 	Render Selection	選択範囲をレンダリング
+	Render at Maximum Depth	最大深度でレンダリングする
+	Render audio clip effects	オーディオクリップのエフェクトをレンダリングする
+	Render audio when rendering video	ビデオのレンダリング時にオーディオもレンダリングする
 	Rendered preview	レンダリング済みプレビュー
 	Renderer:	レンダラー:
 	Rendering:	レンダリング:
 	Repair	修復
 	Repeat Edge Pixels	エッジピクセルを繰り返す
 	Replace Color	置換後の色
+	Replace File	ファイルを置き換え
 	Replace Fonts in Projects	プロジェクト内のフォントを置換
 	Replace Fonts in Projects…	プロジェクト内のフォントを置換…
 	Replace With Clip	クリップで置換
 	Replace With Clip From Source Monitor	ソースモニターのクリップで置換
+	Replace and Clear Marks	置き換えてマークを消去
+	Replace matching candles and clear their marks?	一致するキャンドルを置き換えてマークをクリアしますか?
+	Replace take?	テイクを置き換えますか?
+	Replace the take and clear its marks?	テイクを置き換えてマークを消去しますか?
 	Replaced {n} font uses	{n} 箇所のフォントを置換しました
 	Replicate	レプリケート
 	Report an issue	問題を報告
 	Reset All Parameters	すべてのパラメーターをリセット
 	Reset Duration	長さをリセット
 	Reset Effect	エフェクトをリセット
+	Reset Interface Zoom	インターフェースのズームをリセット
 	Reset Parameter	パラメーターをリセット
+	Reset to As Shot	撮影時の設定にリセット
 	Reset to Grid	グリッドにリセット
 	Reset to Saved Layout	保存したレイアウトにリセット
 	Resize floating panel	フローティングパネルのサイズを変更
 	Responsive Design - Position	レスポンシブデザイン - 位置
 	Responsive Design - Time	レスポンシブデザイン - 時間
+	Responsive Design – Time remaps the graphic's layer keyframes; clip effects like Opacity and Motion keep media time	「レスポンシブデザイン – 時間」はグラフィックのレイヤーキーフレームをリマップし、不透明度やモーションなどのクリップエフェクトはメディア時間を維持します
 	Restore Arrangement	配置を復元
 	Restore Captions from Source Clip	ソースクリップからキャプションを復元
 	Restore Frame	パネルを元に戻す
-	Restore open sequences when opening projects	プロジェクトを開くときに、開いていたシーケンスを復元する
 	Restore Original	元の状態に復元
 	Restore View Preset	表示プリセットを復元
 	Restore Workspace	ワークスペースを復元
+	Restore open sequences when opening projects	プロジェクトを開くときに、開いていたシーケンスを復元する
 	Restrict Trims To Subclip Boundaries	トリムをサブクリップの範囲内に制限する
 	Resulting Project	処理後のプロジェクト
 	Retro	レトロ
-	Reveal in Project	プロジェクトで表示
 	Reveal Log Files…	ログファイルを表示…
 	Reveal Nested Sequence	ネストされたシーケンスを表示
 	Reveal Original Image	元の画像を表示
 	Reveal Project in Finder…	Finder でプロジェクトを表示…
 	Reveal Sequence in Project	プロジェクトでシーケンスを表示
+	Reveal in Project	プロジェクトで表示
 	Reverb	リバーブ
 	Reverb Amount	リバーブ量
 	Reverse Field Dominance	フィールドオーダーを反転する
@@ -2204,28 +2408,26 @@
 	Reverse Speed	逆再生する
 	Reverse the order	順序を反転
 	Revert Remix	リミックスを元に戻す
-	Revert to the preset's colors and names	プリセットのカラーと名前に戻す
-	RGB Curves	RGB カーブ
-	RGB Split	RGB 分割
-	RGB-White	RGB (白)
-	RGBA Channels	RGBA チャンネル
+	Revert to the preset's colors and names	プリセットの色と名前に戻す
+	Review Script marks	脚本のマークを確認
 	Right - Left	右 - 左
 	Right - Right	右 - 右
 	Right Align Text	テキストを右揃え
 	Right align text	テキストを右揃え
 	Right channel to device output	右チャンネルを割り当てるデバイス出力
+	Right click is reserved for opening slider settings and cannot be assigned.	右クリックはスライダー設定を開くために予約されているため割り当てできません。
 	Right to left	右から左
 	Ripple Delete	リップル削除
 	Ripple Delete Head Frame	先頭フレームをリップル削除
 	Ripple Edit Tool	リップル編集ツール
 	Ripple Edit, Shifting Trailing Clips	後続のクリップをずらしてリップル編集する
 	Ripple Sequence Markers	シーケンスマーカーをリップル
-	Ripple trim adds edits to keep both sides of trim in sync	リップルトリムで編集点を追加し、トリムの両側の同期を保つ
 	Ripple Trim In	リップルトリム (イン)
 	Ripple Trim Next Edit to Playhead	次の編集点を再生ヘッドまでリップルトリム
 	Ripple Trim Out	リップルトリム (アウト)
 	Ripple Trim Previous Edit to Playhead	前の編集点を再生ヘッドまでリップルトリム
-	Role	肩書き
+	Ripple trim adds edits to keep both sides of trim in sync	リップルトリムで編集点を追加し、トリムの両側の同期を保つ
+	Role	役割
 	Roll	ロール
 	Roll (Z Axis)	ロール (Z 軸)
 	Roll Edit	ロール編集
@@ -2243,29 +2445,33 @@
 	Rule Color	罫線の色
 	Rusty	さびた
 	Rusty Color	さびた (カラー)
-	Safe graphics mode: {mode}	セーフグラフィックモード: {mode}
+	SFX	効果音
+	SMPTE HD bars with 1 kHz reference tone	1 kHz 基準トーン付きの SMPTE HD カラーバー
 	Safe Margins	セーフマージン
+	Safe graphics mode: {mode}	セーフグラフィックモード: {mode}
 	Same as Project	プロジェクトと同じ
 	Sample Rate	サンプルレート
 	Sample Rate:	サンプルレート:
 	Sat vs Sat	彩度 vs 彩度
-	Saturation at 50 %	彩度 50 %
 	Saturation Min	最小彩度
+	Saturation at 50 %	彩度 50 %
 	Save .cfa and .pek media cache files next to original media files when possible	可能な場合は、.cfa と .pek のメディアキャッシュファイルを元のメディアファイルと同じ場所に保存する
 	Save All	すべて保存
 	Save Arrangement	配置を保存
 	Save Arrangement…	配置を保存…
 	Save As New View Preset	新規表示プリセットとして保存
-	Save as New Workspace…	新規ワークスペースとして保存…
 	Save Changes to this Workspace	このワークスペースへの変更を保存
-	Save changes to “{project_name}” before closing?	閉じる前に「{project_name}」への変更を保存しますか？
-	Save current settings as:	現在の設定を次の名前で保存:
 	Save Current View Preset	現在の表示をプリセットとして保存
 	Save Guides as Template	ガイドをテンプレートとして保存
 	Save Guides as Template…	ガイドをテンプレートとして保存…
 	Save Preset	プリセットを保存
-	Save preset as:	保存するプリセット名:
 	Save Project	プロジェクトを保存
+	Save as New Workspace…	新規ワークスペースとして保存…
+	Save changes to “{project_name}” before closing?	閉じる前に「{project_name}」への変更を保存しますか?
+	Save color	色を保存
+	Save current settings as:	現在の設定を次の名前で保存:
+	Save preset as:	保存するプリセット名:
+	Save your .txt file as UTF-8 plain text, then choose Import Text… above. Or choose New to write a script.	.txt ファイルを UTF-8 プレーンテキストとして保存し、上の「テキストを読み込み…」を選択してください。新規作成でスクリプトを書くこともできます。
 	Saved as a FilmCraft graphics template (.fcgt) in your templates folder.	テンプレートフォルダーに FilmCraft グラフィックステンプレート (.fcgt) として保存されます。
 	Saved preset “{name}”	プリセット「{name}」を保存しました
 	Saved template {path}	テンプレートを保存しました: {path}
@@ -2278,44 +2484,48 @@
 	Scale From	開始スケール
 	Scale Height	高さのスケール
 	Scale Match	スケール合わせ
-	Scale motion effects proportionally when changing frame size	フレームサイズの変更時にモーションエフェクトを比例してスケールする
 	Scale To	終了スケール
 	Scale To Fill	埋まるように拡大・縮小
 	Scale To Fit	収まるように拡大・縮小
+	Scale Width	幅のスケール
+	Scale motion effects proportionally when changing frame size	フレームサイズの変更時にモーションエフェクトを比例してスケールする
 	Scale to Frame Size	フレームサイズに合わせてスケール
 	Scale to frame size	フレームサイズに合わせてスケール
-	Scale Width	幅のスケール
 	Scan Lines	走査線
+	Scan Presets Folder	プリセットフォルダーをスキャン
 	Scene	シーン
 	Scene Edit Detection	シーン編集の検出
 	Scene Edit Detection: analysing in the background (see Progress)	シーン編集の検出: バックグラウンドで分析中 (進行状況を参照)
-	Scene Edit Detection…	シーンの編集点を検出…
+	Scene Edit Detection…	シーン編集の検出…
 	Scene:	シーン:
 	Scientific Filter	サイエンティフィックフィルター
 	Scratch disk location for Captured Audio	キャプチャしたオーディオのスクラッチディスクの場所
+	Script	脚本
+	Script Thumbnail Back	脚本サムネイルを戻す
+	Script Thumbnail Forward	脚本サムネイルを進める
+	Script help	スクリプトのヘルプ
+	Script section copied	脚本の範囲をコピーしました
+	Script settings	脚本の設定
+	Script text exceeds the 4 MiB import limit	脚本のテキストが 4 MiB の読み込み上限を超えています
+	Script text needs room for five leading setup lines	脚本の先頭に準備用の 5 行を追加する余地がありません
+	Scroll Track Rows:	トラック行をスクロール:
 	Search Bin	検索ビン
 	Search commands or keys	コマンドまたはキーを検索
 	Search effects	エフェクトを検索
 	Search fields	フィールドを検索
 	Search in:	検索場所:
+	Search markers	マーカーを検索
+	Search name, notes, author	名前、メモ、作成者を検索
 	Search presets	プリセットを検索
 	Search templates	テンプレートを検索
+	Search text	テキストを検索
 	Search:	検索対象:
-	second(s)	秒
 	Seconds	秒
-	seconds	秒
+	Segmentation Marker	セグメンテーションマーカー
 	Segments	セグメント数
 	Segments:	セグメント:
-	Select a clip to grade	クリップを選択すると、グレーディングできます
-	Select a clip to see its properties	クリップを選択すると、プロパティを表示します
-	Select a clip to view its metadata.	クリップを選択すると、メタデータを表示します。
-	Select a graphic clip, or use the Type tool (T) on the Program monitor	グラフィッククリップを選択するか、プログラムモニターでテキストツール (T) を使用してください
-	Select a layer to edit its properties.	レイヤーを選択すると、プロパティを編集できます。
 	Select All Matching	一致するクリップをすべて選択
 	Select All Project Items	すべてのプロジェクト項目を選択
-	Select an item to preview it	プレビューする項目を選択してください
-	Select audio clips to edit them here	オーディオクリップを選択すると、ここで編集できます
-	Select audio clips, then click a preset to apply it.	オーディオクリップを選択し、プリセットをクリックして適用します。
 	Select Camera 1	カメラ 1 を選択
 	Select Camera 2	カメラ 2 を選択
 	Select Camera 3	カメラ 3 を選択
@@ -2327,7 +2537,6 @@
 	Select Camera 9	カメラ 9 を選択
 	Select Clip at Playhead	再生ヘッドの位置のクリップを選択
 	Select Find Box	検索ボックスを選択
-	Select items to clear	消去する項目を選択してください
 	Select Label Group	ラベルグループを選択
 	Select Next Clip	次のクリップを選択
 	Select Next Graphic	次のグラフィックを選択
@@ -2337,6 +2546,21 @@
 	Select Previous Graphic	前のグラフィックを選択
 	Select Previous Layer	前のレイヤーを選択
 	Select Previous Panel	前のパネルを選択
+	Select a candle row, find the matching frame in Source, then click the diamond Mark button in Script. Click a mark to return to that frame.	キャンドルの行を選択し、ソースで該当フレームを見つけてスクリプトのひし形マークボタンをクリックします。マークをクリックするとそのフレームに戻ります。
+	Select a clip to grade	クリップを選択すると、グレーディングできます
+	Select a clip to see its properties	クリップを選択すると、プロパティが表示されます
+	Select a clip to view its metadata.	クリップを選択すると、メタデータが表示されます。
+	Select a graphic clip, or use the Type tool (T) on the Program monitor	グラフィッククリップを選択するか、プログラムモニターでテキストツール (T) を使用してください
+	Select a layer to edit its properties.	レイヤーを選択すると、プロパティを編集できます。
+	Select all	すべて選択
+	Select all visible markers	表示中のマーカーをすべて選択
+	Select an item to preview it	プレビューする項目を選択してください
+	Select audio clips to edit them here	オーディオクリップを選択すると、ここで編集できます
+	Select audio clips, then click a preset to apply it.	オーディオクリップを選択し、プリセットをクリックして適用します。
+	Select items to clear	消去する項目を選択してください
+	Select one available media clip, subclip, or multicamera source in Project first.	先にプロジェクトパネルで利用可能なメディアクリップ、サブクリップ、またはマルチカメラソースを 1 つ選択してください。
+	Select one clip (or a linked clip) in the Timeline, or one item in the Project panel, to rename	名前を変更するには、タイムラインでクリップ (またはリンククリップ) を 1 つ、またはプロジェクトパネルで項目を 1 つ選択してください
+	Select rows, then drag a clip from the Project panel onto the selection.	行を選択し、プロジェクトパネルからクリップを選択範囲へドラッグします。
 	Select to Next Line	次の行まで選択
 	Select to Next Word	次の単語まで選択
 	Select to Previous Line	前の行まで選択
@@ -2344,9 +2568,9 @@
 	Select to Segment End	セグメントの末尾まで選択
 	Select to Segment Start	セグメントの先頭まで選択
 	Selected: {command}	選択中: {command}
-	Selection as FilmCraft Project…	選択項目を FilmCraft プロジェクトとして書き出し…
 	Selection Follows Playhead	選択範囲が再生ヘッドに追従
 	Selection Order	選択順
+	Selection as FilmCraft Project…	選択項目を FilmCraft プロジェクトとして書き出し…
 	Selection…	選択項目…
 	Semi-tones	半音
 	Send exports here with Send to Queue, then start the queue.	「キューに送信」で書き出しをここに追加してから、キューを開始してください。
@@ -2360,30 +2584,35 @@
 	Sequence Color Management	シーケンスのカラーマネジメント
 	Sequence From Clip	クリップからシーケンスを作成
 	Sequence Name	シーケンス名
-	Sequence name	シーケンス名
 	Sequence Name:	シーケンス名:
 	Sequence Settings	シーケンス設定
 	Sequence Settings…	シーケンス設定…
 	Sequence Time	シーケンス時間
 	Sequence Timecode	シーケンスのタイムコード
+	Sequence name	シーケンス名
 	Sequence, {w}x{h}, {fps} fps, {rate} Hz	シーケンス、{w}x{h}、{fps} fps、{rate} Hz
+	Sequence: {name}	シーケンス: {name}
+	Sequence: {settings}	シーケンス: {settings}
 	Sequences	シーケンス
 	Sequence…	シーケンス…
 	Sequentially	順番に
 	Set Comparison Reference	比較の基準を設定
 	Set Creative Look	クリエイティブのルックを設定
-	Set focus on the Timeline when performing Insert/Overwrite edits	挿入/上書き編集の実行時にタイムラインにフォーカスを移す
 	Set Gain to:	ゲインを設定:
 	Set Input LUT	入力 LUT を設定
+	Set Playhead	再生ヘッドを設定
 	Set Poster Frame	ポスターフレームを設定
 	Set Project Panel View	プロジェクトパネルの表示を設定
-	Set the reference to the playhead	参照位置を再生ヘッドに設定
 	Set Timecode:	タイムコードを設定:
-	Set to frame size	フレームサイズに設定
 	Set Transition Duration	トランジションの長さを設定
+	Set Work Area Bar In Point	ワークエリアバーのイン点を設定
+	Set Work Area Bar Out Point	ワークエリアバーのアウト点を設定
+	Set as Default Transition	既定のトランジションに設定
+	Set focus on the Timeline when performing Insert/Overwrite edits	挿入/上書き編集の実行時にタイムラインにフォーカスを移す
+	Set selected candle rows to the current color; right-click for palette	選択したテイクの行に現在の色を設定。右クリックでパレットを表示
+	Set the reference to the playhead	参照位置を再生ヘッドに設定
+	Set to frame size	フレームサイズに設定
 	Setting	設定
-	Settings	Settings
-	SFX	効果音
 	Shadow Angle	シャドウの角度
 	Shadow Blue Balance	シャドウのブルーバランス
 	Shadow Blur	シャドウのぼかし
@@ -2405,43 +2634,49 @@
 	Sharpen Amount	シャープの量
 	Shift Center To	中心の移動先
 	Shift clips that overlap trim point during ripple trimming	リップルトリム時に、トリムポイントに重なるクリップをずらす
+	Shortcut unavailable	ショートカットは利用できません
 	Shot	ショット
 	Shot/Take:	ショット/テイク:
 	Show "Project:" and "Bin:" in Project panel tab	プロジェクトパネルのタブに「プロジェクト:」と「ビン:」を表示
 	Show Active Caption Tracks Only	アクティブなキャプショントラックのみ表示
 	Show All Caption Tracks	すべてのキャプショントラックを表示
 	Show All Marker Colors	すべての色のマーカーを表示
+	Show Audio Names	オーディオ名を表示
 	Show Audio Waveform	オーディオ波形を表示
 	Show Clip Mismatch Warning dialog	クリップの不一致警告ダイアログを表示
-	Show clip names	クリップ名を表示
 	Show Dot	ドットを表示
-	Show durations	長さを表示
+	Show Duplicate Frame Markers	重複フレームマーカーを表示
 	Show Event Indicator	イベントインジケーターを表示
-	Show finished jobs	終了したジョブを表示
 	Show Focus Area	フォーカス範囲を表示
-	Show graphs	グラフを表示
 	Show Home	ホームを表示
-	Show in the Preset menu	プリセットメニューに表示
 	Show Keyframes	キーフレームを表示
-	Show Mask	マスク表示
 	Show Mask Tracker Preview	マスクトラッカーのプレビューを表示
 	Show Multi-Camera Preview Monitor	マルチカメラプレビューモニターを表示
 	Show Next Screen	次の画面を表示
 	Show Only Noise	ノイズのみ表示
 	Show Open Dialog	「開く」ダイアログを表示
-	Show or hide {color} markers	{color} のマーカーの表示/非表示
 	Show Previous Screen	前の画面を表示
 	Show Program Transcript	プログラムの文字起こしを表示
 	Show Project Load Error Dialog	プロジェクトの読み込みエラーダイアログを表示
 	Show Rich Tool Tips	詳細なツールヒントを表示
 	Show Role	肩書きを表示
 	Show Rulers	ルーラーを表示
-	Show system compatibility issues at startup	起動時にシステムの互換性の問題を表示
-	Show the presets folder	プリセットフォルダーを表示
 	Show Through Edits	スルー編集点を表示
 	Show Transport Controls	トランスポートコントロールを表示
+	Show Video Names	ビデオ名を表示
 	Show Video Thumbnails	ビデオのサムネイルを表示
+	Show Whole Timeline	タイムライン全体を表示
 	Show Workspace Reset Warning dialog on double click	ダブルクリック時にワークスペースのリセット警告ダイアログを表示
+	Show clip names	クリップ名を表示
+	Show durations	長さを表示
+	Show finished jobs	終了したジョブを表示
+	Show graphs	グラフを表示
+	Show in the Preset menu	プリセットメニューに表示
+	Show line numbers	行番号を表示
+	Show or hide {color} markers	{color} マーカーの表示/非表示
+	Show row colors	行の色を表示
+	Show system compatibility issues at startup	起動時にシステムの互換性の問題を表示
+	Show the presets folder	プリセットフォルダーを表示
 	Show {n}	{n} を表示
 	Show/Hide Effects and Sends	エフェクトとセンドの表示/非表示
 	Show/Hide Tracks	トラックの表示/非表示
@@ -2461,13 +2696,12 @@
 	Simple Notch Filter	簡易ノッチフィルター
 	Simple Parametric EQ	簡易パラメトリック EQ
 	Simple Text	シンプルテキスト
-	Simplify Sequence	シーケンスを単純化
+	Simplify Sequence	シーケンスを簡略化
 	Simplify Sequence…	シーケンスを簡略化…
 	Single-band Compressor	シングルバンドコンプレッサー
 	Sinusoidal	正弦波
 	Six procedural 1080p clips with sound	サウンド付きの 1080p クリップ 6 本 (プロシージャル生成)
 	Size / Opacity	サイズ / 不透明度
-	Skew	傾斜
 	Skew Axis	傾斜の軸
 	Slab Color	帯の色
 	Slats	羽根の数
@@ -2479,11 +2713,14 @@
 	Slide Clip Selection Right Five Frames	選択したクリップを 5 フレーム右へスライド
 	Slide Clip Selection Right One Frame	選択したクリップを 1 フレーム右へスライド
 	Slide Tool	スライドツール
+	Slider Minimap	スライダーミニマップ
 	Slip Clip Selection Left Five Frames	選択したクリップを 5 フレーム左へスリップ
 	Slip Clip Selection Left One Frame	選択したクリップを 1 フレーム左へスリップ
 	Slip Clip Selection Right Five Frames	選択したクリップを 5 フレーム右へスリップ
 	Slip Clip Selection Right One Frame	選択したクリップを 1 フレーム右へスリップ
 	Slip Tool	スリップツール
+	Slip: {offset} frame	スリップ: {offset} フレーム
+	Slip: {offset} frames	スリップ: {offset} フレーム
 	Slope	スロープ
 	Slow	低速
 	Slower Motion	より遅い動き
@@ -2492,13 +2729,14 @@
 	Smart Limit	スマート制限
 	Smart Tools	スマートツール
 	Smooth	スムーズ
+	Smooth Animations	アニメーションを滑らかにする
 	Smooth Motion	滑らかな動き
 	Smooth Scroll	スムーズスクロール
-	SMPTE HD bars with 1 kHz reference tone	1 kHz 基準トーン付きの SMPTE HD カラーバー
 	Snap in Program Monitor	プログラムモニターでスナップ
 	Snap in Timeline	タイムラインでスナップ
 	Snap in Timeline (S)	タイムラインでスナップ (S)
 	Snap playhead in Timeline when Snap is enabled	スナップが有効なときにタイムラインで再生ヘッドをスナップする
+	Snap to Tracks	トラックにスナップ
 	Snap to grid	グリッドにスナップ
 	Social Vertical 1080×1920	SNS 縦型 1080×1920
 	Soft Clamp	ソフトクランプ
@@ -2508,7 +2746,6 @@
 	Soft Wipe	ソフトワイプ
 	Soften	ソフト化
 	Soften Harshness	きつさを和らげる
-	software rendering	ソフトウェアレンダリング
 	Solid	べた塗り
 	Solid Colors	単色
 	Solo	ソロ
@@ -2516,17 +2753,21 @@
 	Something went wrong while drawing the window. Your project is still open; save it to be safe.	ウィンドウの描画中に問題が発生しました。プロジェクトは開いたままです。念のため保存してください。
 	Sort Icons	アイコンを並べ替え
 	Sort Order	並べ替え順
-	Source channels the selected audio clips play:	選択したオーディオクリップで再生するソースチャンネル:
 	Source In/Out	ソースのイン/アウト
+	Source In/Out is only 1 frame. Choose Entire Source to export the whole sequence.	ソースのイン点/アウト点の範囲が 1 フレームしかありません。シーケンス全体を書き出すには「ソース全体」を選択してください。
 	Source Play/Stop	ソースの再生/停止
 	Source Point	ソースポイント
 	Source Settings	ソース設定
 	Source Settings…	ソース設定…
 	Source Text	ソーステキスト
 	Source Timecode	ソースタイムコード
+	Source channels the selected audio clips play:	選択したオーディオクリップで再生するソースチャンネル:
 	Source · {name}	ソース · {name}
 	Source:	ソース:
+	Source: {name}	ソース: {name}
+	Source: {name} (shared source markers)	ソース: {name} (共有ソースマーカー)
 	Spacer	スペーサー
+	Spatial AQ	空間 AQ
 	Speaker	話者
 	Speaker Angle	スピーカー角度
 	Speaker Labeling	話者のラベル付け
@@ -2554,25 +2795,27 @@
 	Square Pixels (1.0)	正方形ピクセル (1.0)
 	Stabilization	手ぶれ補正
 	Stabilize Only	手ぶれ補正のみ
-	Stabilize, Crop	手ぶれ補正、クロップ
-	Stabilize, Crop, Auto-scale	手ぶれ補正、クロップ、自動スケール
+	Stabilize, Crop	手ぶれ補正、切り抜き
+	Stabilize, Crop, Auto-scale	手ぶれ補正、切り抜き、自動スケール
 	Stabilize, Synthesize Edges	手ぶれ補正、エッジを合成
 	Stack	スタック
 	Stack Clips	クリップをスタック
 	Stages	ステージ数
 	Star Wipe	星形ワイプ
 	Start Angle	開始角度
-	Start at 0	0 から開始
-	Start at 1	1 から開始
 	Start Color	開始色
 	Start Export Queue	書き出しキューを開始
-	Start of Ramp	ランプの開始点
 	Start Off Screen	画面外から開始
 	Start Point	始点
 	Start Queue	キューを開始
 	Start Voice-over Recording	ナレーションの録音を開始
+	Start at 0	0 から開始
+	Start at 1	1 から開始
+	Start at Cut	カットの先頭
+	Start of Ramp	ランプの開始点
 	Start with an Empty Project	空のプロジェクトで開始
 	Start:	開始:
+	Start: {tc}	開始: {tc}
 	Starting Intensity	開始時の強さ
 	Static Plates	静止プレート
 	Steel Blue	スチールブルー
@@ -2600,16 +2843,16 @@
 	Stop Export Queue	書き出しキューを停止
 	Stop Multi-Camera Recording	マルチカメラの記録を停止
 	Stop Source	ソースを停止
-	Stop tracking	トラッキングを停止
 	Stop Voice-over Recording	ナレーションの録音を停止
+	Stop tracking	トラッキングを停止
 	Stopband Attenuation	阻止帯域減衰量
-	Straight Color	カラーのみ
-	Stretch Gradient to Fit	全体に合わせて伸縮
+	Straight Color	ストレートカラー
+	Stretch Gradient to Fit	グラデーションを伸縮して合わせる
 	Stretch Map to Fit	マップを伸縮して合わせる
 	Stretch To Fill	引き伸ばして埋める
-	Stretch to Fit Frame	フレームに合わせて伸縮
 	Stretch Width or Height	幅または高さの伸縮
 	Stretch Wipe	引き伸ばしワイプ
+	Stretch to Fit Frame	フレームに合わせて伸縮
 	Stripe	ストライプ
 	Stripes	ストライプ数
 	Strobe Color	ストロボの色
@@ -2624,24 +2867,24 @@
 	Stroke Color	線の色
 	Stroke Density	ストロークの密度
 	Stroke Length (secs)	ストロークの長さ (秒)
-	Stroke line cap	線の端の形状
-	Stroke line join	線の角の形状
 	Stroke Only	ストロークのみ
 	Stroke Randomness	ストロークのランダムさ
 	Stroke Type	線の位置
 	Stroke Width	線の幅
+	Stroke line cap	線の端の形状
+	Stroke line join	線の角の形状
 	Studio Reverb	スタジオリバーブ
+	SubRip Subtitle (.srt)	SubRip 字幕 (.srt)
 	Subclip End	サブクリップの終了
 	Subclip Start	サブクリップの開始
 	Subclip: {name}	サブクリップ: {name}
-	SubRip Subtitle (.srt)	SubRip 字幕 (.srt)
 	Subspace Warp	サブスペースワープ
 	Sum multichannel outputs to mono in Source Monitor	ソースモニターでマルチチャンネル出力をモノラルにミックスダウンする
 	Super Narrow	極めて狭い
 	Surface Gloss	表面の光沢
 	Surface Material	表面の材質
 	Surround Reverb	サラウンドリバーブ
-	Swap	左右入れ替え
+	Swap	入れ替え
 	Swap Channels	チャンネルを入れ替え
 	Switch Audio	オーディオを切り替え
 	Swivel	スイベル
@@ -2655,7 +2898,12 @@
 	System Compatibility Report…	システム互換性レポート…
 	System Default	システムの既定
 	System Language	システムの言語
+	System color picker unavailable: {error}	システムのカラーピッカーを利用できません: {error}
+	TIFF	TIFF
+	TIFF Sequence	TIFF 連番画像
+	TV Power	TV 電源
 	Tag Color	タグの色
+	Take	テイク
 	Tan	タン
 	Tape	テープ
 	Tape Name	テープ名
@@ -2675,6 +2923,7 @@
 	Technical	テクニカル
 	Telephone	電話風
 	Teletext	テレテキスト
+	Temperature:	色温度:
 	Template Name:	テンプレート名:
 	Template Properties	テンプレートのプロパティ
 	Temporal Interpolation	時間補間
@@ -2686,29 +2935,36 @@
 	Text Layer Type	テキストレイヤーの種類
 	Text Properties	テキストのプロパティ
 	Text Styling	テキストのスタイル
+	Text size	文字サイズ
 	Text to Speech	テキスト読み上げ
 	TextPanel	テキストパネル
-	The default graphics are used from the next start.	次回の起動からデフォルトのグラフィックが使用されます。
+	The clip's effects changed while the LUT was chosen; the LUT was not set.	LUT の選択中にクリップのエフェクトが変更されたため、LUT は設定されませんでした。
+	The control server is disabled: FILMCRAFT_CONTROL_TOKEN must contain 64 random hex characters (see docs/control-protocol.md)	制御サーバーは無効です: FILMCRAFT_CONTROL_TOKEN には 64 文字のランダムな 16 進数文字列を指定する必要があります (docs/control-protocol.md を参照)
+	The default graphics are used from the next start.	次回の起動時から既定のグラフィックが使用されます。
 	The language changed but could not be saved: {e}	表示言語は変更されましたが、保存できませんでした: {e}
 	The media cache holds render previews of unsaved projects and other files FilmCraft can recreate. Deleting them is always safe; FilmCraft rebuilds them as needed.	メディアキャッシュには、未保存のプロジェクトのレンダリングプレビューなど、FilmCraft が再作成できるファイルが保存されています。これらはいつ削除しても問題ありません。FilmCraft が必要に応じて再構築します。
 	The project had not been saved yet.	このプロジェクトはまだ保存されていませんでした。
 	The selected clips have different audio types. Assign one type to edit them together.	選択したクリップはオーディオの種類が異なります。1 つの種類を割り当てると、まとめて編集できます。
 	The sequence has no caption track.	このシーケンスにはキャプショントラックがありません。
 	This build has no speech-to-text; import a transcript with transcript.set.	このビルドには音声認識機能がありません。transcript.set で文字起こしを読み込んでください。
+	This clip does not match the sequence settings.	このクリップはシーケンス設定と一致しません。
+	This replacement could be different footage. Old script marks would point to the wrong frames.	置き換える映像が異なる可能性があります。既存の脚本マークが誤ったフレームを指すおそれがあります。
+	This shortcut is already assigned. Open Keyboard Shortcuts to review it.	このショートカットは既に割り当てられています。キーボードショートカットを開いて確認してください。
+	This updates every matching candle in all scripts.	すべてのスクリプト内の一致するキャンドルが更新されます。
 	Thr	しきい値
-	Thumbnail controls for all pointing devices	すべてのポインティングデバイスでサムネイルを操作
 	Thumbnail Size Next	次のサムネイルサイズ
 	Thumbnail Size Previous	前のサムネイルサイズ
 	Thumbnail View	サムネイル表示
+	Thumbnail controls for all pointing devices	すべてのポインティングデバイスでサムネイルを操作
+	Thumbnail size	サムネイルのサイズ
 	Thumbnails show effects applied	サムネイルに適用済みのエフェクトを表示
 	Ticker – Crawl	ティッカー – クロール
-	TIFF	TIFF
-	TIFF Sequence	TIFF 連番画像
-	Tile Gradient	タイル状に配置
+	Tile Gradient	グラデーションをタイル状に配置
 	Tilt (X Axis)	チルト (X 軸)
-	Time and Pitch	時間とピッチ
 	Time Interpolation	時間補間
 	Time Remapping	タイムリマップ
+	Time and Pitch	時間とピッチ
+	Time is outside the supported range	時間が対応範囲外です
 	Timebase:	タイムベース:
 	Timecode Conversion	タイムコード変換
 	Timecode Overlay	タイムコードのオーバーレイ
@@ -2717,9 +2973,11 @@
 	Timeline Display Settings	タイムライン表示設定
 	Timeline Mouse Scrolling	タイムラインのマウススクロール
 	Timeline Playback Auto-Scrolling	タイムライン再生時の自動スクロール
+	Timeline Slider Settings	タイムラインスライダー設定
 	Timeline: (no sequences)	タイムライン: (シーケンスなし)
 	Timeline…	タイムライン…
 	Tint	色合い
+	Tint:	色かぶり補正:
 	Title Color	タイトルの色
 	Title Safe Area	タイトルセーフエリア
 	Title Size	タイトルのサイズ
@@ -2731,12 +2989,13 @@
 	Toggle All Source Audio	すべてのソースオーディオを切り替え
 	Toggle All Source Video	すべてのソースビデオを切り替え
 	Toggle All Video Targets	すべてのビデオターゲットを切り替え
-	Toggle animation	アニメーションのオン / オフを切り替え
 	Toggle Audio During Scrubbing	スクラブ中のオーディオを切り替え
+	Toggle Color Grading Section	カラーグレーディングセクションを表示/非表示
 	Toggle Full Screen	全画面表示を切り替え
-	Toggle Mute for All Targeted Audio Tracks	ターゲット設定されたすべてのオーディオトラックのミュートを切り替え
+	Toggle Mute for All Targeted Audio Tracks	ターゲット設定済みのすべてのオーディオトラックのミュートを切り替え
 	Toggle Proxies	プロキシを切り替え
-	Toggle Solo for All Targeted Audio Tracks	ターゲット設定されたすべてのオーディオトラックのソロを切り替え
+	Toggle Script Offscreen	脚本の画面外指定を切り替え
+	Toggle Solo for All Targeted Audio Tracks	ターゲット設定済みのすべてのオーディオトラックのソロを切り替え
 	Toggle Source/Program Monitor Focus	ソース/プログラムモニターのフォーカスを切り替え
 	Toggle Target Audio 1	オーディオ 1 のターゲットを切り替え
 	Toggle Target Audio 2	オーディオ 2 のターゲットを切り替え
@@ -2754,19 +3013,22 @@
 	Toggle Target Video 6	ビデオ 6 のターゲットを切り替え
 	Toggle Target Video 7	ビデオ 7 のターゲットを切り替え
 	Toggle Target Video 8	ビデオ 8 のターゲットを切り替え
-	Toggle Track Output for All Targeted Video Tracks	ターゲット設定されたすべてのビデオトラックの出力を切り替え
+	Toggle Track Output for All Targeted Video Tracks	ターゲット設定済みのすべてのビデオトラックの出力を切り替え
 	Toggle Trim Type	トリムの種類を切り替え
 	Toggle View	表示を切り替え
+	Toggle animation	アニメーションのオン/オフを切り替え
 	Tone	トーン
 	Top Center	上中央
 	Total Duration	全体の長さ
 	Touch	タッチ
+	Track Color	トラックのカラー
 	Track Fx Editor	トラック Fx エディター
 	Track Keyframes	トラックのキーフレーム
 	Track Matte Key	トラックマットキー
 	Track Select Backward Tool	後方トラック選択ツール
 	Track Select Forward Tool	前方トラック選択ツール
 	Track Selected Mask	選択したマスクをトラッキング
+	Track Slider Settings	トラックスライダー設定
 	Track selected mask backward	選択したマスクを逆方向にトラッキング
 	Track selected mask backward 1 frame	選択したマスクを 1 フレーム逆方向にトラッキング
 	Track selected mask forward	選択したマスクを順方向にトラッキング
@@ -2774,29 +3036,28 @@
 	Track type	トラックの種類
 	Tracking method: {method}	トラッキング方法: {method}
 	Tracks	トラック
-	tracks	トラック
 	Transcode	トランスコード
 	Transcribe	文字起こし
 	Transcribe Sequence	シーケンスを文字起こし
-	Transcribe sequence	シーケンスを文字起こし
 	Transcribe Sequence…	シーケンスを文字起こし…
+	Transcribe sequence	シーケンスを文字起こし
 	Transcribe…	文字起こし…
 	Transcript	文字起こし
 	Transcription	文字起こし
 	Transcription preferences	文字起こしの設定
-	Transformers	変形
+	Transformers	トランスフォーマー
 	Transience	トランジェント
 	Transition Completion	トランジションの完了率
 	Transition Softness	トランジションの柔らかさ
 	Transitions	トランジション
 	Transmit Multi-Camera View	マルチカメラ表示を送出
 	Transparency	透明度
+	Transparency Grid	透明グリッド
 	Transparent Video…	透明ビデオ…
 	Trash	汚し
 	Travel Motion	トラベルモーション
 	Treble	高音
 	Trim	トリム
-	Trim audio files	オーディオファイルをトリムする
 	Trim Backward	後方へトリム
 	Trim Backward Many	後方へ複数フレームトリム
 	Trim Edit	トリム編集
@@ -2806,6 +3067,7 @@
 	Trim Next Edit to Playhead	次の編集点を再生ヘッドまでトリム
 	Trim Out	トリム (アウト)
 	Trim Previous Edit to Playhead	前の編集点を再生ヘッドまでトリム
+	Trim audio files	オーディオファイルをトリムする
 	Trimming	トリム
 	Trim…	トリム…
 	True Peak Limit	トゥルーピークの上限
@@ -2817,7 +3079,6 @@
 	Turbulent Smooth	乱流 (滑らか)
 	Turbulent Smoother	乱流 (より滑らか)
 	Turn on animation and add keyframe	アニメーションをオンにしてキーフレームを追加
-	TV Power	TV 電源
 	Tweed	ツイード
 	Twirl (Legacy)	渦巻き (従来版)
 	Twirl Center	渦巻きの中心
@@ -2826,9 +3087,13 @@
 	Type a shortcut… (Esc cancels)	ショートカットを入力… (Esc でキャンセル)
 	UI Scale	UI のスケール
 	UI:	UI:
+	URL	URL
 	Ultra Key	ウルトラキー
 	Uncompressed (PCM)	非圧縮 (PCM)
 	Undock Panel	パネルのドッキングを解除
+	Unhide Slider	スライダーを表示
+	Unhide Timeline Slider	タイムラインスライダーを表示
+	Unhide Track Slider	トラックスライダーを表示
 	Uniform Scale	縦横比を固定
 	Uniform Spacing	等間隔
 	Universal Counting Leader…	ユニバーサルカウントリーダー…
@@ -2839,13 +3104,14 @@
 	Unstack	スタックを解除
 	Unstack Clips	クリップのスタックを解除
 	Untagged	タグなし
+	Untitled Script	名称未設定の脚本
 	Untitled Workspace	名称未設定のワークスペース
 	Up One Level	上の階層へ移動
 	Up one level	上の階層へ移動
-	Update it at least every	更新間隔の上限
 	Update Metadata	メタデータを更新
 	Update Metadata…	メタデータを更新…
-	Update timeline dynamically during ripple edits.	リップル編集中にタイムラインを動的に更新する
+	Update it at least every	更新間隔の上限
+	Update timeline dynamically during ripple edits.	リップル編集中にタイムラインを動的に更新する。
 	Upgrade Caption to Graphic	キャプションをグラフィックに変換
 	Upgrade to Source Graphic	ソースグラフィックに変換
 	Upper First	上位フィールド優先
@@ -2853,94 +3119,21 @@
 	Upper Left	左上
 	Upper Right	右上
 	Use Color Noise	カラーノイズを使用
-	Use Default Graphics	デフォルトのグラフィックを使用
+	Use Default Graphics	既定のグラフィックを使用
 	Use Effect Shutter Angle	エフェクトのシャッター角度を使用
 	Use End Color	終了色を使用
 	Use File	ファイルに従う
-	Use file metadata	ファイルのメタデータを使用
 	Use Glow Color	グローの色を使用
 	Use Maximum Render Quality	最高レンダリング画質を使用する
 	Use Media Source	メディアソースを使用
-	Use the file's timecode	ファイルのタイムコードを使用する
 	Use Tint Color	色合いを使用
+	Use file metadata	ファイルのメタデータを使用
+	Use the file's timecode	ファイルのタイムコードを使用する
 	User Order	ユーザー定義の順序
 	Utility	ユーティリティ
-	Validate Content Credentials on import	読み込み時にコンテンツクレデンシャルを検証する
-	Variations:	バリエーション:
 	VBR, 1 pass	VBR、1 パス
 	VBR, 2 pass	VBR、2 パス
-	Vectorscope (YUV)	ベクトルスコープ (YUV)
-	Vectorscope + Waveform YC	ベクトルスコープ + YC 波形
-	Vectorscope HLS	ベクトルスコープ HLS
-	Vectorscope Targets	ベクトルスコープのターゲット
-	Vectorscope YUV	ベクトルスコープ YUV
-	Velocity	速度
-	Venetian Blinds	ベネチアンブラインド
-	Vertical	垂直
-	vertical	垂直
-	Vertical 4:5	縦長 4:5
-	Vertical 9:16	縦長 9:16
-	Vertical Blocks	垂直ブロック数
-	Vertical Decentering	垂直方向の偏心
-	Vertical Displacement	垂直ディスプレイスメント
-	Vertical Flip	上下反転
-	Vertical Margin	垂直方向の余白
-	Vertical Text	縦書き
-	Very Narrow	とても狭い
 	VHS Damage	VHS ダメージ
-	Video 1	ビデオ 1
-	Video 2	ビデオ 2
-	Video 3	ビデオ 3
-	Video 4	ビデオ 4
-	Video 5	ビデオ 5
-	Video 6	ビデオ 6
-	Video 7	ビデオ 7
-	Video 8	ビデオ 8
-	Video and Audio	ビデオとオーディオ
-	Video and Audio Waveform Split	ビデオとオーディオ波形の分割表示
-	Video and Waveform	ビデオと波形
-	Video Attributes	ビデオ属性
-	Video Codec	ビデオコーデック
-	Video Duration	ビデオの長さ
-	Video Effects	ビデオエフェクト
-	Video effects	ビデオエフェクト
-	Video Frame	ビデオフレーム
-	Video In	ビデオのイン点
-	Video In Point	ビデオのイン点
-	Video Info	ビデオ情報
-	Video Limiter	ビデオリミッター
-	Video Only	ビデオのみ
-	Video Options	ビデオオプション
-	Video Out	ビデオのアウト点
-	Video Out Point	ビデオのアウト点
-	Video Previews	ビデオプレビュー
-	Video Previews:	ビデオプレビュー:
-	Video Rendering and Playback	ビデオのレンダリングと再生
-	Video Thumbnails	ビデオサムネイル
-	Video Tracks	ビデオトラック
-	Video Transition Default Duration	ビデオトランジションの既定の長さ
-	Video Transitions	ビデオトランジション
-	Video Usage	ビデオの使用状況
-	Video Usage: {vu}  Audio Usage: {au}	ビデオ使用: {vu}  オーディオ使用: {au}
-	Video {n}:	ビデオ {n}:
-	Video:	ビデオ:
-	Vignette	ビネット
-	Vimeo 1080p Full HD	Vimeo 1080p Full HD
-	Vimeo 2160p 4K Ultra HD	Vimeo 2160p 4K Ultra HD
-	Vocal Booth	ボーカルブース
-	Vocal Enhancer	ボーカルエンハンサー
-	Voice in a Hall	ホールに響く声
-	Voice-over Record	ナレーションを録音
-	Voice-over record (right-click: Voice-Over Record Settings…)	ナレーションを録音 (右クリック: ナレーション録音設定…)
-	Voice-Over Record Settings	ナレーション録音設定
-	Voice-Over Record Settings…	ナレーション録音設定…
-	Voice-over recorded: {p}	ナレーションを録音しました: {p}
-	Voice-over recording stopped (nothing recorded)	ナレーションの録音を停止しました (何も録音されていません)
-	Voice-over take discarded	ナレーションのテイクを破棄しました
-	Voiceover	ナレーション
-	Volume	音量
-	Volume (drag; double-click: 0 dB)	音量 (ドラッグで調整、ダブルクリックで 0 dB)
-	Volumetric Rays	ボリューメトリック光線
 	VR Blur	VR ぼかし
 	VR Chroma Leaks	VR クロマリーク
 	VR Chromatic Aberrations	VR 色収差
@@ -2961,18 +3154,92 @@
 	VR Rotate Sphere	VR 球面の回転
 	VR Sharpen	VR シャープ
 	VR Spherical Blur	VR 球面ぼかし
+	Validate Content Credentials on import	読み込み時にコンテンツクレデンシャルを検証する
+	Variations:	バリエーション:
+	Vectorscope (YUV)	ベクトルスコープ (YUV)
+	Vectorscope + Waveform YC	ベクトルスコープ + YC 波形
+	Vectorscope HLS	ベクトルスコープ HLS
+	Vectorscope Targets	ベクトルスコープのターゲット
+	Vectorscope YUV	ベクトルスコープ YUV
+	Velocity	速度
+	Venetian Blinds	ベネチアンブラインド
+	Vertical	垂直
+	Vertical 4:5	縦長 4:5
+	Vertical 9:16	縦長 9:16
+	Vertical Blocks	垂直ブロック数
+	Vertical Decentering	垂直方向の偏心
+	Vertical Displacement	垂直ディスプレイスメント
+	Vertical Flip	上下反転
+	Vertical Margin	垂直方向の余白
+	Vertical Text	縦書き
+	Very Narrow	とても狭い
+	Video 1	ビデオ 1
+	Video 2	ビデオ 2
+	Video 3	ビデオ 3
+	Video 4	ビデオ 4
+	Video 5	ビデオ 5
+	Video 6	ビデオ 6
+	Video 7	ビデオ 7
+	Video 8	ビデオ 8
+	Video Attributes	ビデオ属性
+	Video Codec	ビデオコーデック
+	Video Duration	ビデオの長さ
+	Video Effects	ビデオエフェクト
+	Video Frame	ビデオフレーム
+	Video In	ビデオのイン点
+	Video In Point	ビデオのイン点
+	Video Info	ビデオ情報
+	Video Limiter	ビデオリミッター
+	Video Names	ビデオ名
+	Video Only	ビデオのみ
+	Video Options	ビデオオプション
+	Video Out	ビデオのアウト点
+	Video Out Point	ビデオのアウト点
+	Video Previews	ビデオプレビュー
+	Video Previews:	ビデオプレビュー:
+	Video Rendering and Playback	ビデオのレンダリングと再生
+	Video Scopes	ビデオスコープ
+	Video Thumbnails	ビデオサムネイル
+	Video Tracks	ビデオトラック
+	Video Transition Default Duration	ビデオトランジションの既定の長さ
+	Video Transitions	ビデオトランジション
+	Video Usage	ビデオの使用状況
+	Video Usage: {vu}  Audio Usage: {au}	ビデオ使用: {vu}  オーディオ使用: {au}
+	Video and Audio	ビデオとオーディオ
+	Video and Audio Waveform Split	ビデオとオーディオ波形の分割表示
+	Video and Waveform	ビデオと波形
+	Video effects	ビデオエフェクト
+	Video {n}:	ビデオ {n}:
+	Video:	ビデオ:
+	Vignette	ビネット
+	Vimeo 1080p Full HD	Vimeo 1080p Full HD
+	Vimeo 2160p 4K Ultra HD	Vimeo 2160p 4K Ultra HD
+	Vocal Booth	ボーカルブース
+	Vocal Enhancer	ボーカルエンハンサー
+	Voice in a Hall	ホールに響く声
+	Voice-Over Record Settings	ナレーション録音設定
+	Voice-Over Record Settings…	ナレーション録音設定…
+	Voice-over Record	ナレーションを録音
+	Voice-over record (right-click: Voice-Over Record Settings…)	ナレーションを録音 (右クリック: ナレーション録音設定…)
+	Voice-over recorded: {p}	ナレーションを録音しました: {p}
+	Voice-over recording stopped (nothing recorded)	ナレーションの録音を停止しました (何も録音されていません)
+	Voice-over take discarded	ナレーションのテイクを破棄しました
+	Voiceover	ナレーション
+	Volume	音量
+	Volume (drag; double-click: 0 dB)	音量 (ドラッグで調整、ダブルクリックで 0 dB)
+	Volumetric Rays	ボリューメトリック光線
+	WAV, stereo 48 kHz 16-bit PCM	WAV、ステレオ 48 kHz 16-bit PCM
+	WAV, stereo 48 kHz 24-bit PCM	WAV、ステレオ 48 kHz 24-bit PCM
 	Warm Film	ウォームフィルム
-	Warm highlights, brown shadows	暖色のハイライト、茶色のシャドウ
 	Warm Negative	暖色ネガ
-	Warm print stock with gentle roll-off	なだらかなロールオフを持つ、暖かみのあるプリントフィルム調
 	Warm Room	温かみのある部屋
 	Warm Tint	暖かい色合い
 	Warm Voice	温かみのある声
+	Warm highlights, brown shadows	暖色のハイライト、茶色のシャドウ
+	Warm print stock with gentle roll-off	ロールオフがなだらかな、暖かみのあるプリントフィルム調
 	Warm, soft late-afternoon light	夕方の暖かく柔らかな光
 	Warnings and Errors	警告とエラー
 	Warp Stabilizer	ワープスタビライザー
-	WAV, stereo 48 kHz 16-bit PCM	WAV、ステレオ 48 kHz 16-bit PCM
-	WAV, stereo 48 kHz 24-bit PCM	WAV、ステレオ 48 kHz 24-bit PCM
 	Wave	ウェーブ
 	Wave Height	波の高さ
 	Wave Speed	波の速度
@@ -2988,85 +3255,121 @@
 	Waveform Type	波形の種類
 	Wavelength	波長
 	Web & Social	Web・SNS
+	Web Link	Web リンク
 	WebVTT (.vtt)	WebVTT (.vtt)
 	Wet Out	ウェット出力
 	When Opening a Project	プロジェクトを開くとき
+	When enabled, GIF transparency is on/off: alpha below 128 is transparent; 128 and above is opaque.	有効にすると GIF の透過はオン/オフの 2 値になり、アルファ値が 128 未満は透明、128 以上は不透明になります。
 	Whip	ウィップ
 	Whip (Legacy)	ウィップ (従来版)
 	Whisper base (balanced)	Whisper base (バランス重視)
 	Whisper small (most accurate)	Whisper small (最高精度)
 	Whisper tiny (fastest)	Whisper tiny (最速)
+	White Balance	ホワイトバランス
 	White Input Level	入力白レベル
+	White balance:	ホワイトバランス:
 	White/Black	ホワイト/ブラック
 	Whites	ホワイト
-	Wide gamut color (composite in BT.2020)	広色域カラー (BT.2020 で合成)
 	Wide Outdoor	広い屋外
+	Wide gamut color (composite in BT.2020)	広色域カラー (BT.2020 で合成)
 	Widener	ワイドナー
 	Wiggle	ウィグル
 	Wipe	ワイプ
 	Wipe Angle	ワイプの角度
-	with:	置換後:
 	Without keyframes	キーフレームなし
 	Wonder Glow	ワンダーグロー
 	Work Area	ワークエリア
+	Work Area Bar	ワークエリアバー
 	Working Color Space	作業用カラースペース
 	Working Color Space:	作業用カラースペース:
 	Wrap Back	折り返し
+	Wrap margin	折り返し位置
 	Write	書き込み
 	Write Automation	オートメーションを書き込み
+	Write XMP ID to files on import	読み込み時に XMP ID をファイルに書き込む
 	Write clip markers to XMP	クリップマーカーを XMP に書き込む
 	Write keyframes	キーフレームを書き込み
 	Write the metadata of the selected clip(s) ({n}) to XMP files next to their media?	選択したクリップ ({n} 個) のメタデータを、メディアと同じ場所にある XMP ファイルに書き込みますか？
-	Write XMP ID to files on import	読み込み時に XMP ID をファイルに書き込む
 	Write-on	手書き
 	X Rotation	X 軸回転
 	Y Rotation	Y 軸回転
 	YC	YC
 	YC no Chroma	YC (クロマなし)
+	YUV	YUV
 	Yellow-green highlights and blue-lifted shadows from crossed channel curves	チャンネルカーブを交差させた、黄緑のハイライトと青く浮いたシャドウ
 	YouTube 1080p Full HD	YouTube 1080p Full HD
 	YouTube 2160p 4K Ultra HD	YouTube 2160p 4K Ultra HD
-	YUV	YUV
 	Z Position	Z 位置
 	Z Rotation	Z 軸回転
-	ZIP (1 scan line)	ZIP（1 スキャンライン）
-	ZIP (16 scan lines)	ZIP（16 スキャンライン）
+	ZIP (1 scan line)	ZIP (1 スキャンライン)
+	ZIP (16 scan lines)	ZIP (16 スキャンライン)
 	Zoom Amount	ズーム量
 	Zoom Blur	ズームぼかし
+	Zoom In:	拡大:
+	Zoom Out:	縮小:
 	Zoom Program Monitor to 100%	プログラムモニターを 100% にズーム
 	Zoom Program Monitor to Fit	プログラムモニターを画面に合わせてズーム
 	Zoom Source Monitor to 100%	ソースモニターを 100% にズーム
 	Zoom Source Monitor to Fit	ソースモニターを画面に合わせてズーム
 	Zoom Strength	ズームの強さ
+	Zoom Timeline:	タイムラインをズーム:
 	Zoom to Sequence	シーケンス全体にズーム
+	at the media limit	メディアの端
+	days	日
+	first marker	最初のマーカー
+	frames	フレーム
+	horizontal	水平
+	in	イン
+	integrated GPU	内蔵 GPU
+	lowest (V1…)	最下段 (V1…)
+	milliseconds	ミリ秒
+	minute(s)	分
+	no Chinese font is installed on this system; the interface stays in English	このシステムには中国語フォントがインストールされていないため、表示は英語のままです
+	no GPU adapter: the CPU compositor is used	GPU アダプターがありません: CPU コンポジターを使用します
+	no Japanese font is installed on this system; the interface stays in English	このシステムには日本語フォントがインストールされていないため、表示は英語のままです
+	no Korean font is installed on this system; the interface stays in English	このシステムには韓国語フォントがインストールされていないため、表示は英語のままです
+	not available in this session	このセッションでは利用できません
+	out	アウト
+	pre 	プリ 
+	second(s)	秒
+	seconds	秒
+	software rendering	ソフトウェアレンダリング
+	tracks	トラック
+	vertical	垂直
+	with:	置換後:
 	{active} (modified)	{active} (変更あり)
 	{category} · My Template	{category} · マイテンプレート
 	{codec} · {rate} Hz · {n} channel(s)	{codec} · {rate} Hz · {n} チャンネル
+	{count} selected	{count} 件選択中
+	{current} of {count}	{count} 件中 {current} 件目
 	{first} - Merged	{first} - 結合済み
 	{first} Multicam	{first} マルチカメラ
 	{fps} fps · {n} frames queued	{fps} fps · {n} フレーム待機中
+	{frames} frames ({seconds} s)	{frames} フレーム ({seconds} s)
 	{f} (missing)	{f} (見つかりません)
 	{key} can't be used as a shortcut	{key} はショートカットに使用できません
 	{mode} · no clip	{mode} · クリップなし
 	{mode} · no sequence	{mode} · シーケンスなし
-	{name} (copy)	{name} (コピー)
 	{name} (Modified)	{name} (変更あり)
 	{name} (Simplified)	{name} (単純化済み)
+	{name} (copy)	{name} (コピー)
 	{name} (user)	{name} (ユーザー)
 	{name} - Edited	{name} - 編集済み
 	{name} Selection.fcproj	{name} 選択項目.fcproj
+	{name} already exists, so nothing was exported. To replace it, choose it in the save dialog.	{name} は既に存在するため、書き出しは行いませんでした。置き換える場合は、保存ダイアログから選択してください。
+	{n} Color	{n} の色
+	{n} Font	{n} のフォント
+	{n} Position	{n} の位置
+	{n} Script-linked clip(s) still need review. Select each remaining source to relink.	脚本にリンクされたクリップ {n} 件は確認が必要です。残りの各ソースを選択して再リンクしてください。
+	{n} Size	{n} のサイズ
 	{n} clip(s) can't find their media. Locate them, search a folder, or leave them offline.	{n} 個のクリップのメディアが見つかりません。場所を指定するか、フォルダーを検索するか、オフラインのままにしてください。
 	{n} clip(s) selected.	{n} 個のクリップが選択されています。
 	{n} clip(s) selected; the clip on the reference track stays put.	{n} 個のクリップを選択中。基準トラックのクリップは移動しません。
 	{n} clip(s): {names}	{n} 個のクリップ: {names}
-	{n} Color	{n} の色
 	{n} editable properties	{n} 個の編集可能なプロパティ
-	{n} Font	{n} のフォント
 	{n} items	{n} 項目
-	{n} Position	{n} の位置
 	{n} s ago	{n} 秒前
 	{n} sessions have unsaved changes:	{n} 件のセッションに未保存の変更があります:
-	{n} Size	{n} のサイズ
 	{n}. (empty)	{n}. (空き)
 	{panel} Panel	{panel} パネル
 	{panel} — coming in a later milestone	{panel} — 今後のマイルストーンで実装予定
@@ -3077,98 +3380,9 @@
 	{sel} of {total} items selected	{total} 項目中 {sel} 項目を選択中
 	{tc}  Chapter	{tc}  チャプター
 	{total} items	{total} 項目
+	“{file}” already exists in “{folder}”. Do you want to replace it?	「{file}」は「{folder}」に既に存在します。置き換えますか?
 	● Recording	● 録音中
 	✓ Enable	✓ 有効
 	✔ matches	✔ 一致
 	✔ same file	✔ 同じファイル
 	✖ different file	✖ 別のファイル
-	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	ハードウェアデコード: 「自動」では、対応しているストリームにはシステムのビデオデコーダー (macOS では VideoToolbox、Windows では Media Foundation、Linux の H.264 と HEVC では VA-API) を使用し、それ以外のストリームや、ハードウェアが失敗した場合は FilmCraft 独自のデコーダーを使用します。すでに開いているメディアは、開き直すまで現在のデコーダーを使い続けます。
-	Hide FilmCraft	FilmCraft を隠す
-	Animate zoom, scrolling and menus	ズーム、スクロール、メニューをアニメーション表示
-	Audio output failed: playing without sound (check Settings > Audio Hardware)	オーディオ出力に失敗しました。音声なしで再生します (設定 > オーディオハードウェアを確認してください)
-	Audio output is not responding: playing without sound (check Settings > Audio Hardware)	オーディオ出力が応答していません。音声なしで再生します (設定 > オーディオハードウェアを確認してください)
-	AV1 needs a hardware encoder; none was found on this machine, and FilmCraft has no software AV1 encoder yet.	AV1 にはハードウェアエンコーダーが必要ですが、このマシンでは見つかりませんでした。FilmCraft にはソフトウェア AV1 エンコーダーがまだありません。
-	Delete Redoable Actions	やり直し可能な操作を削除
-	Delete the dimmed actions after the current state? They cannot be redone.	現在の状態より後の淡色表示の操作を削除しますか？やり直すことはできません。
-	Duration: {tc}	長さ: {tc}
-	End: {tc}	終了: {tc}
-	H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none was found on this machine, and FilmCraft has no software H.265 encoder yet. Choose H.264 or ProRes instead.	H.265 (HEVC) にはハードウェアエンコーダー (NVIDIA GPU では NVENC、macOS では VideoToolbox) が必要ですが、このマシンでは見つかりませんでした。また、FilmCraft にはソフトウェアの H.265 エンコーダーがまだありません。H.264 または ProRes を選択してください。
-	No matching text.	一致するテキストはありません。
-	No text graphics in this sequence. Add text with the Type tool.	このシーケンスにテキストグラフィックはありません。テキストツールでテキストを追加してください。
-	Open a sequence to search its graphics	シーケンスを開いてグラフィックを検索します
-	Reset Interface Zoom	インターフェースのズームをリセット
-	Show Duplicate Frame Markers	重複フレームマーカーを表示
-	Start: {tc}	開始: {tc}
-	Track Color	トラックのカラー
-	Transparency Grid	透明グリッド
-	Work Area Bar	ワークエリアバー
-
-# FilmCraft Script window
-	Script	スクリプト
-	Open Script	スクリプトを開く
-	Find in Script	スクリプト内を検索
-	Take	テイク
-	Add Script Mark	脚本マークを追加
-	Script Thumbnail Back	脚本サムネイルを戻す
-	Script Thumbnail Forward	脚本サムネイルを進める
-	Toggle Script Offscreen	脚本の画面外指定を切り替え
-	Add Another Candle	別のテイクを追加
-	Add a mark at the Source playhead; cues the selected candle's source if needed	ソースの再生ヘッド位置にマークを追加します。必要に応じて選択中のテイクのソースを開きます
-	Add or edit Page on the selected line	選択した行のページを追加または編集
-	Add or edit Scene on the selected line	選択した行のシーンを追加または編集
-	Candle Color	テイクの色
-	Candle color	テイクの色
-	Cannot read script as UTF-8 text: {error}	脚本をUTF-8テキストとして読み取れません: {error}
-	Cannot read script: {error}	脚本を読み取れません: {error}
-	Choose a script	脚本を選択
-	Choose linked take ({count})	リンク済みのテイクを選択（{count}）
-	Clear Offscreen	画面外指定を解除
-	Click to cue Source; Command/Ctrl-drag to move this mark to another script line	クリックしてソースを頭出し。Command/Ctrlキーを押しながらドラッグすると、このマークを別の脚本行へ移動できます
-	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length	Commandキー（Mac）またはCtrlキー（Windows）を押しながらドラッグしてテイクの長さを調整
-	Create a script or import a plain-text script.	脚本を作成するか、プレーンテキストの脚本を読み込んでください。
-	Delete Line	行を削除
-	Delete Mark	マークを削除
-	Double-click to edit Page	ダブルクリックしてページを編集
-	Double-click to edit Scene	ダブルクリックしてシーンを編集
-	Drag to change script wrapping	ドラッグして脚本の折り返し位置を変更
-	Drag to change the script's left margin	ドラッグして脚本の左余白を変更
-	Edit Line	行を編集
-	Find in Project	プロジェクト内で表示
-	Import Text…	テキストを読み込み…
-	Insert Line Below	下に行を挿入
-	Jump to {caption} label	{caption}ラベルへ移動
-	Left margin	左余白
-	Mark Offscreen	画面外に指定
-	Mark or clear the selected candle rows as off-screen	選択したテイクの行を画面外に指定または解除
-	Move Left	左へ移動
-	Move Right	右へ移動
-	Next match (Enter)	次の一致（Enter）
-	No matches	一致なし
-	Plain text .txt supported.	プレーンテキストの .txt ファイルに対応しています。
-	Plain-text script	プレーンテキストの脚本
-	Previous match (Shift+Enter)	前の一致（Shift+Enter）
-	Replace and Clear Marks	置き換えてマークを消去
-	Replace take?	テイクを置き換えますか？
-	Replace the take and clear its marks?	テイクを置き換えてマークを消去しますか？
-	Script section copied	脚本の範囲をコピーしました
-	Script settings	脚本の設定
-	Script text exceeds the 4 MiB import limit	脚本のテキストが4 MiBの読み込み上限を超えています
-	Script text needs room for five leading setup lines	脚本の先頭に準備用の5行を追加する余地がありません
-	Search text	テキストを検索
-	Set selected candle rows to the current color; right-click for palette	選択したテイクの行に現在の色を設定。右クリックでパレットを表示
-	Show line numbers	行番号を表示
-	Show row colors	行の色を表示
-	Text size	文字サイズ
-	This replacement could be different footage. Old script marks would point to the wrong frames.	置き換える映像が異なる可能性があります。既存の脚本マークが誤ったフレームを指すおそれがあります。
-	Thumbnail size	サムネイルのサイズ
-	Untitled Script	名称未設定の脚本
-	Wrap margin	折り返し位置
-	{current} of {count}	{count}件中{current}件目
-	Line {current} of {total}	{total}行中{current}行目
-	Cancel relink	再リンクをキャンセル
-	Confirm Same Footage and Relink	同じ映像と確認して再リンク
-	FilmCraft cannot confirm this is the same footage used by linked Script takes.	FilmCraft はリンクされた脚本のテイクと同じ映像であることを確認できません。
-	If it is the same footage, confirm the relink to preserve their marks. Otherwise cancel and replace the takes in Script.	同じ映像なら再リンクを確認してマークを保持してください。異なる場合はキャンセルし、脚本でテイクを置き換えてください。
-	Relink canceled; Script marks were preserved.	再リンクをキャンセルしました。脚本のマークは保持されました。
-	Review Script marks	脚本のマークを確認
-	{n} Script-linked clip(s) still need review. Select each remaining source to relink.	脚本にリンクされたクリップ {n} 件は確認が必要です。残りの各ソースを選択して再リンクしてください。

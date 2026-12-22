@@ -1,0 +1,229 @@
+	 stops
+	0. Export Script text
+	1 frame ({seconds} s)
+	1. Import Text
+	1/2
+	10-bit color
+	2. Add clips
+	3. Follow candles
+	4. Add marks
+	A candle shows a take's row coverage. Double-click a candle or thumbnail to open Source; press Space to play.
+	A range marker needs a positive duration
+	AV1 1080p Full HD
+	AV1 1920×1080, VBR 1 pass, 14 Mbps target, AAC 320 kbps
+	AV1 2160p 4K Ultra HD
+	AV1 3840×2160, VBR 1 pass, 35 Mbps target, AAC 320 kbps
+	Add Color Grading to clip
+	Add Custom Color
+	Add Track
+	Add and apply
+	Add color
+	Add custom color
+	Add custom color…
+	Add media to your project. Drop files or folders anywhere in the window, or choose a source below.
+	Adjust Track Height:
+	All Intra
+	Alternate Drag Speed
+	Alternate Slider Position
+	Apply Color Grading Preset
+	As Shot
+	As shot: {temperature} K, tint {tint}
+	Audio Names
+	CQP (constant quantizer)
+	Caption Export Settings
+	Caption Track
+	Center at Cut
+	Change Sequence Settings
+	Change the sequence to match the clip's settings?
+	Chapter
+	Chapter Marker
+	Check for Updates…
+	Checking for updates…
+	Choose Color…
+	Choose color with system picker
+	Clip Mismatch Warning
+	Clip: {settings}
+	Color Grading
+	Color Grading Preset Thumbnails
+	Color Grading Presets
+	Color Grading Section
+	Color picker
+	Color selected markers
+	Comment Marker
+	Could not check for updates:\n{error}
+	Custom Color…
+	Custom Start
+	Decode Quality
+	Decouple Edges
+	Delete Marker
+	Delete Markers
+	Delete Track
+	Delete selected markers
+	Demosaic:
+	Duration (frames):
+	Edit Custom Color
+	Edit Marker
+	Edit Markers
+	Edit Marker…
+	Edit color
+	Editing or removing a swatch leaves assigned colors unchanged.
+	Enable External Video Output
+	Enable hardware two-pass / multipass rate control
+	Enable lookahead frame analysis
+	Enable spatial adaptive quantization
+	End at Cut
+	Enter a positive duration within the supported speed range.
+	Enter a valid HH:MM:SS:FF timecode
+	Enter a valid HTTP or HTTPS URL without credentials
+	Enter six hex digits, for example FF80C0.
+	Every frame a keyframe (edit-friendly, larger files)
+	Exported {path} as {format}, from its file extension
+	Exposure:
+	Eyedropper: the clip's effects changed; arm it again
+	Fast (bilinear)
+	Fast Timeline Scroll:
+	Fill Clips
+	FilmCraft Updates
+	FilmCraft {version} is currently the newest version available.
+	Final Draft export:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).
+	Flash Cue Point
+	For color management parameters, go to the Settings tab in the Color Grading panel.
+	From preset file:
+	Get started with Script
+	H.264 High 10 (10-bit 4:2:0) at the sequence's size, constant quality CRF 16, AAC 320 kbps; a 10-bit master
+	H.264 High 10 Intra
+	H.264 High 10 Intra (10-bit 4:2:0, every frame a keyframe), CRF 12, AAC 320 kbps; an edit-friendly intermediate
+	H.264 High 10 Master
+	Hex
+	Hex color
+	Hide Slider
+	High (gradient-corrected)
+	High 10
+	Highlights: clipped (highlight recovery is not available yet)
+	Import Captions…
+	Imported {n} preset(s)
+	Imported {n} preset(s); not imported: {error}
+	Imported {n} preset(s); {skipped} skipped
+	Imported {n} preset(s); {skipped} skipped, {warnings} with unsupported parameters
+	Imported {n} preset(s); {warnings} with unsupported parameters
+	In:
+	Invalid duration: {error}
+	Keep Existing Settings
+	Left click is reserved for controlling the application and cannot be assigned.
+	List Color Grading Presets
+	Lookahead
+	Looks for a newer FilmCraft release and offers to update.
+	MP3
+	MP3 48 kHz 320 kbps
+	MPEG audio (.mp3), joint stereo 48 kHz at 320 kbps
+	Maintain Audio Pitch
+	Manage Colors
+	Manage Colors…
+	Marker Color:
+	Marker changed or was removed. Reopen it to continue.
+	Marker owner is unavailable
+	Maximum Zoom Level
+	Mirror Sliders:
+	Multipass
+	Next: {name}
+	No markers
+	No matching markers
+	No presets folder: the app has no data directory
+	No saved colors
+	No sequence open
+	No source clip open
+	Notes
+	Open Link
+	Open Presets Folder
+	Opens this address in your web browser
+	Options:
+	Output color space: scene-linear Rec. 709
+	Pasted text exceeds the 4 MiB limit.
+	Playhead Centering
+	Playhead Centering Range
+	Position Indicator
+	Preset library is up to date
+	Preset library updated
+	Preset library updated: {imported} loaded, {removed} removed
+	Previous: {name}
+	Prioritise Audio
+	Project Colors
+	Quantizer (QP)
+	Range marker
+	Read Video Scopes
+	Reattach this candle's source first.
+	Rebind to Selected Project Clip
+	Reconnect every matching candle in all scripts. Matching footage keeps its marks; other replacements require review.
+	Reconnected {count} Script candle(s)
+	Remove Custom Color
+	Remove saved color
+	Replace File
+	Replace matching candles and clear their marks?
+	Reset to As Shot
+	Responsive Design – Time remaps the graphic's layer keyframes; clip effects like Opacity and Motion keep media time
+	Right click is reserved for opening slider settings and cannot be assigned.
+	Save color
+	Save your .txt file as UTF-8 plain text, then choose Import Text… above. Or choose New to write a script.
+	Scan Presets Folder
+	Script help
+	Scroll Track Rows:
+	Search markers
+	Search name, notes, author
+	Segmentation Marker
+	Select a candle row, find the matching frame in Source, then click the diamond Mark button in Script. Click a mark to return to that frame.
+	Select all
+	Select all visible markers
+	Select one available media clip, subclip, or multicamera source in Project first.
+	Select one clip (or a linked clip) in the Timeline, or one item in the Project panel, to rename
+	Select rows, then drag a clip from the Project panel onto the selection.
+	Sequence: {name}
+	Sequence: {settings}
+	Set Playhead
+	Set Work Area Bar In Point
+	Set Work Area Bar Out Point
+	Set as Default Transition
+	Shortcut unavailable
+	Show Audio Names
+	Show Video Names
+	Show Whole Timeline
+	Slider Minimap
+	Slip: {offset} frame
+	Slip: {offset} frames
+	Smooth Animations
+	Snap to Tracks
+	Source In/Out is only 1 frame. Choose Entire Source to export the whole sequence.
+	Source: {name}
+	Source: {name} (shared source markers)
+	Spatial AQ
+	Start at Cut
+	System color picker unavailable: {error}
+	Temperature:
+	The clip's effects changed while the LUT was chosen; the LUT was not set.
+	The control server is disabled: FILMCRAFT_CONTROL_TOKEN must contain 64 random hex characters (see docs/control-protocol.md)
+	This clip does not match the sequence settings.
+	This shortcut is already assigned. Open Keyboard Shortcuts to review it.
+	This updates every matching candle in all scripts.
+	Time is outside the supported range
+	Timeline Slider Settings
+	Tint:
+	Toggle Color Grading Section
+	Track Slider Settings
+	URL
+	Unhide Slider
+	Unhide Timeline Slider
+	Unhide Track Slider
+	Video Names
+	Video Scopes
+	Web Link
+	When enabled, GIF transparency is on/off: alpha below 128 is transparent; 128 and above is opaque.
+	White Balance
+	White balance:
+	Zoom In:
+	Zoom Out:
+	Zoom Timeline:
+	at the media limit
+	integrated GPU
+	{count} selected
+	{frames} frames ({seconds} s)
+	{name} already exists, so nothing was exported. To replace it, choose it in the save dialog.
+	“{file}” already exists in “{folder}”. Do you want to replace it?
